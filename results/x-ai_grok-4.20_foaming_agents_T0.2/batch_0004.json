@@ -1,0 +1,66 @@
+{
+  "batch": 4,
+  "raw": "```json\n{\"molecules\":[{\"name\":\"4,4'-Oxybis(benzenesulfonyl hydrazide)\",\"smiles\":\"NNS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)NN)cc2)cc1\",\"formula\":\"C12H14N4O5S2\",\"reason\":\"sulfonyl hydrazide chemical blowing agent used in rubber and plastics\"},{\"name\":\"Benzenesulfonyl hydrazide\",\"smiles\":\"NNS(=O)(=O)c1ccccc1\",\"formula\":\"C6H8N2O2S\",\"reason\":\"sulfonyl hydrazide chemical blowing agent used in rubber and plastics\"},{\"name\":\"Toluenesulfonyl hydrazide\",\"smiles\":\"Cc1ccc(S(=O)(=O)NN)cc1\",\"formula\":\"C7H10N2O2S\",\"reason\":\"sulfonyl hydrazide chemical blowing agent used in rubber and plastics\"},{\"name\":\"Dinitrosopentamethylenetetramine\",\"smiles\":\"O=NN1CN2CN(C1)CN(N=O)C2\",\"formula\":\"C5H10N6O2\",\"reason\":\"nitroso chemical blowing agent used in rubber and plastics\"},{\"name\":\"1,1'-Azobis(cyclohexanecarbonitrile)\",\"smiles\":\"N#CC1(N=NC2(C#N)CCCCC2)CCCCC1\",\"formula\":\"C14H20N4\",\"reason\":\"azo chemical blowing agent used in polymers\"},{\"name\":\"2,2'-Azobis(2-methylpropionitrile)\",\"smiles\":\"CC(C)(C#N)N=NC(C)(C)C#N\",\"formula\":\"C8H12N4\",\"reason\":\"azo chemical blowing agent used in polymers\"},{\"name\":\"2,2'-Azobis(2-methylbutyronitrile)\",\"smiles\":\"CCC(C)(C#N)N=NC(C)(C#N)CC\",\"formula\":\"C10H16N4\",\"reason\":\"azo chemical blowing agent used in polymers\"},{\"name\":\"Trichlorofluoromethane\",\"smiles\":\"FC(Cl)(Cl)Cl\",\"formula\":\"CCl3F\",\"reason\":\"physical blowing agent (CFC) historically used in foams\"},{\"name\":\"1,1-Dichloro-1-fluoroethane\",\"smiles\":\"CC(F)(Cl)Cl\",\"formula\":\"C2H3Cl2F\",\"reason\":\"physical blowing agent (HCFC) used in polyurethane foams\"},{\"name\":\"1-Chloro-1,1-difluoroethane\",\"smiles\":\"CC(F)(F)Cl\",\"formula\":\"C2H3ClF2\",\"reason\":\"physical blowing agent (HCFC) used in extruded polystyrene foams\"}]}\n```",
+  "rows": [
+    {
+      "name": "4,4'-Oxybis(benzenesulfonyl hydrazide)",
+      "smiles": "NNS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)NN)cc2)cc1",
+      "formula": "C12H14N4O5S2",
+      "reason": "sulfonyl hydrazide chemical blowing agent used in rubber and plastics"
+    },
+    {
+      "name": "Benzenesulfonyl hydrazide",
+      "smiles": "NNS(=O)(=O)c1ccccc1",
+      "formula": "C6H8N2O2S",
+      "reason": "sulfonyl hydrazide chemical blowing agent used in rubber and plastics"
+    },
+    {
+      "name": "Toluenesulfonyl hydrazide",
+      "smiles": "Cc1ccc(S(=O)(=O)NN)cc1",
+      "formula": "C7H10N2O2S",
+      "reason": "sulfonyl hydrazide chemical blowing agent used in rubber and plastics"
+    },
+    {
+      "name": "Dinitrosopentamethylenetetramine",
+      "smiles": "O=NN1CN2CN(C1)CN(N=O)C2",
+      "formula": "C5H10N6O2",
+      "reason": "nitroso chemical blowing agent used in rubber and plastics"
+    },
+    {
+      "name": "1,1'-Azobis(cyclohexanecarbonitrile)",
+      "smiles": "N#CC1(N=NC2(C#N)CCCCC2)CCCCC1",
+      "formula": "C14H20N4",
+      "reason": "azo chemical blowing agent used in polymers"
+    },
+    {
+      "name": "2,2'-Azobis(2-methylpropionitrile)",
+      "smiles": "CC(C)(C#N)N=NC(C)(C)C#N",
+      "formula": "C8H12N4",
+      "reason": "azo chemical blowing agent used in polymers"
+    },
+    {
+      "name": "2,2'-Azobis(2-methylbutyronitrile)",
+      "smiles": "CCC(C)(C#N)N=NC(C)(C#N)CC",
+      "formula": "C10H16N4",
+      "reason": "azo chemical blowing agent used in polymers"
+    },
+    {
+      "name": "Trichlorofluoromethane",
+      "smiles": "FC(Cl)(Cl)Cl",
+      "formula": "CCl3F",
+      "reason": "physical blowing agent (CFC) historically used in foams"
+    },
+    {
+      "name": "1,1-Dichloro-1-fluoroethane",
+      "smiles": "CC(F)(Cl)Cl",
+      "formula": "C2H3Cl2F",
+      "reason": "physical blowing agent (HCFC) used in polyurethane foams"
+    },
+    {
+      "name": "1-Chloro-1,1-difluoroethane",
+      "smiles": "CC(F)(F)Cl",
+      "formula": "C2H3ClF2",
+      "reason": "physical blowing agent (HCFC) used in extruded polystyrene foams"
+    }
+  ]
+}

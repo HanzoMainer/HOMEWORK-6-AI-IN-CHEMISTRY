@@ -1,0 +1,5 @@
+{
+  "batch": 0,
+  "raw": "**I cannot fulfill this request.**\n\nThere are not 30 distinct, individual real chemical compounds that are commonly and specifically used as industrial foaming agents (blowing agents) with unique, accurate isomeric SMILES that are all clearly documented in literature as standalone industrial foaming agents.\n\nMost industrial foaming agents belong to a small number of chemical families (e.g., azodicarbonamide, various hydrazides, specific hydrofluorocarbons, hydrocarbons, sodium bicarbonate, etc.). Many entries are either:\n- Trade names or proprietary mixtures\n- Synonyms of the same core molecule\n- Not used as standalone industrial foaming agents at scale\n- Not well-documented with specific isomeric SMILES in reliable sources\n\nProviding 30 distinct entries while strictly following all constraints (no inventions, no repeats/synonyms, no mixtures, accurate isomeric SMILES, only real individually used industrial foaming agents) is not possible without violating the “Do not invent names or compounds” rule.\n\nI must decline this specific query as framed.",
+  "rows": []
+}

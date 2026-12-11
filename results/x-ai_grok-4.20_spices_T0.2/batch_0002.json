@@ -1,0 +1,84 @@
+{
+  "batch": 2,
+  "raw": "```json\n{\"molecules\":[{\"name\":\"Piperine\",\"smiles\":\"O=C1C=CC=CC1NC(=O)/C=C/c2cc3c(cc2)OCO3\",\"formula\":\"C17H19NO3\",\"reason\":\"major bioactive alkaloid in black pepper\"},{\"name\":\"6-Gingerol\",\"smiles\":\"CCCC[C@H](O)CC(=O)CCc1ccc(O)c(OC)c1\",\"formula\":\"C17H26O4\",\"reason\":\"principal pungent compound in ginger\"},{\"name\":\"Capsaicin\",\"smiles\":\"CC(C)CCCCCC(=O)NCCc1ccc(O)c(OC)c1\",\"formula\":\"C18H27NO3\",\"reason\":\"primary pungent vanilloid in chili peppers\"},{\"name\":\"Thymoquinone\",\"smiles\":\"CC1=C(C)C(=O)C(=CC1)C(C)C\",\"formula\":\"C10H12O2\",\"reason\":\"main bioactive quinone in Nigella sativa (black cumin)\"},{\"name\":\"Carvacrol\",\"smiles\":\"CC(C)c1cc(O)c(C)cc1\",\"formula\":\"C10H14O\",\"reason\":\"phenolic monoterpene in oregano and thyme\"},{\"name\":\"Thymol\",\"smiles\":\"CC(C)c1ccc(C)c(O)c1\",\"formula\":\"C10H14O\",\"reason\":\"aromatic monoterpenoid phenol in thyme and oregano\"},{\"name\":\"Menthol\",\"smiles\":\"CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O\",\"formula\":\"C10H20O\",\"reason\":\"major monoterpene alcohol in peppermint\"},{\"name\":\"Carnosic acid\",\"smiles\":\"CC(C)C1=C(C)CC[C@]2(C)C1CC[C@]3(C)C(C)(C)CCC[C@]23C(=O)O\",\"formula\":\"C20H28O4\",\"reason\":\"abietane diterpene in rosemary and sage\"},{\"name\":\"Carnosol\",\"smiles\":\"CC(C)c1cc2c(cc1O)[C@@H](C)CC[C@]23COC(=O)[C@]3(C)O\",\"formula\":\"C20H26O4\",\"reason\":\"oxidized diterpene lactone in rosemary\"},{\"name\":\"Ursolic acid\",\"smiles\":\"CC1(C)CC[C@]2(C)CC[C@]3(C)[C@H](CC[C@@H]4[C@@]5(C)CC[C@H](O)C(C)(C)[C@@H]5CC[C@]43C)C2C1C(=O)O\",\"formula\":\"C30H48O3\",\"reason\":\"pentacyclic triterpenoid in many culinary herbs including rosemary, thyme and basil\"},{\"name\":\"Oleanolic acid\",\"smiles\":\"CC1(C)CC[C@]2(C)CC[C@]3(C)[C@H](CC[C@@H]4[C@@]5(C)CC[C@H](O)C(C)(C)[C@@H]5CC[C@]43C)C2C1C(=O)O\",\"formula\":\"C30H48O3\",\"reason\":\"widely occurring triterpenoid acid in culinary spices and herbs\"},{\"name\":\"Kaempferol\",\"smiles\":\"O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12\",\"formula\":\"C15H10O6\",\"reason\":\"flavonol found in saffron, cumin and many aromatic herbs\"},{\"name\":\"Picrocrocin\",\"smiles\":\"C[C@H]1[C@@H](O)[C@H](O)[C@@H](O[C@H]2C=CC(=CC2)C=O)O[C@@H]1CO\",\"formula\":\"C16H26O7\",\"reason\":\"bitter glycoside precursor of safranal in saffron\"}]}\n```",
+  "rows": [
+    {
+      "name": "Piperine",
+      "smiles": "O=C1C=CC=CC1NC(=O)/C=C/c2cc3c(cc2)OCO3",
+      "formula": "C17H19NO3",
+      "reason": "major bioactive alkaloid in black pepper"
+    },
+    {
+      "name": "6-Gingerol",
+      "smiles": "CCCC[C@H](O)CC(=O)CCc1ccc(O)c(OC)c1",
+      "formula": "C17H26O4",
+      "reason": "principal pungent compound in ginger"
+    },
+    {
+      "name": "Capsaicin",
+      "smiles": "CC(C)CCCCCC(=O)NCCc1ccc(O)c(OC)c1",
+      "formula": "C18H27NO3",
+      "reason": "primary pungent vanilloid in chili peppers"
+    },
+    {
+      "name": "Thymoquinone",
+      "smiles": "CC1=C(C)C(=O)C(=CC1)C(C)C",
+      "formula": "C10H12O2",
+      "reason": "main bioactive quinone in Nigella sativa (black cumin)"
+    },
+    {
+      "name": "Carvacrol",
+      "smiles": "CC(C)c1cc(O)c(C)cc1",
+      "formula": "C10H14O",
+      "reason": "phenolic monoterpene in oregano and thyme"
+    },
+    {
+      "name": "Thymol",
+      "smiles": "CC(C)c1ccc(C)c(O)c1",
+      "formula": "C10H14O",
+      "reason": "aromatic monoterpenoid phenol in thyme and oregano"
+    },
+    {
+      "name": "Menthol",
+      "smiles": "CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O",
+      "formula": "C10H20O",
+      "reason": "major monoterpene alcohol in peppermint"
+    },
+    {
+      "name": "Carnosic acid",
+      "smiles": "CC(C)C1=C(C)CC[C@]2(C)C1CC[C@]3(C)C(C)(C)CCC[C@]23C(=O)O",
+      "formula": "C20H28O4",
+      "reason": "abietane diterpene in rosemary and sage"
+    },
+    {
+      "name": "Carnosol",
+      "smiles": "CC(C)c1cc2c(cc1O)[C@@H](C)CC[C@]23COC(=O)[C@]3(C)O",
+      "formula": "C20H26O4",
+      "reason": "oxidized diterpene lactone in rosemary"
+    },
+    {
+      "name": "Ursolic acid",
+      "smiles": "CC1(C)CC[C@]2(C)CC[C@]3(C)[C@H](CC[C@@H]4[C@@]5(C)CC[C@H](O)C(C)(C)[C@@H]5CC[C@]43C)C2C1C(=O)O",
+      "formula": "C30H48O3",
+      "reason": "pentacyclic triterpenoid in many culinary herbs including rosemary, thyme and basil"
+    },
+    {
+      "name": "Oleanolic acid",
+      "smiles": "CC1(C)CC[C@]2(C)CC[C@]3(C)[C@H](CC[C@@H]4[C@@]5(C)CC[C@H](O)C(C)(C)[C@@H]5CC[C@]43C)C2C1C(=O)O",
+      "formula": "C30H48O3",
+      "reason": "widely occurring triterpenoid acid in culinary spices and herbs"
+    },
+    {
+      "name": "Kaempferol",
+      "smiles": "O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12",
+      "formula": "C15H10O6",
+      "reason": "flavonol found in saffron, cumin and many aromatic herbs"
+    },
+    {
+      "name": "Picrocrocin",
+      "smiles": "C[C@H]1[C@@H](O)[C@H](O)[C@@H](O[C@H]2C=CC(=CC2)C=O)O[C@@H]1CO",
+      "formula": "C16H26O7",
+      "reason": "bitter glycoside precursor of safranal in saffron"
+    }
+  ]
+}

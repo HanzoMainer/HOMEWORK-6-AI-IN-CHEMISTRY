@@ -1,0 +1,156 @@
+{
+  "batch": 5,
+  "raw": "```json\n{\n  \"molecules\": [\n    {\n      \"name\": \"Eugenol\",\n      \"smiles\": \"CC1=CC(=C(C=C1)O)OCC=C\",\n      \"formula\": \"C10H12O2\",\n      \"reason\": \"A major bioactive phenylpropene found in clove oil, a culinary spice.\"\n    },\n    {\n      \"name\": \"Cinnamaldehyde\",\n      \"smiles\": \"C=CC=CC=O\",\n      \"formula\": \"C9H8O\",\n      \"reason\": \"The main bioactive aldehyde in cinnamon bark, widely used as a spice.\"\n    },\n    {\n      \"name\": \"Capsaicin\",\n      \"smiles\": \"CC1=CC(=C(C=C1)O)C=CC(=O)NCCC(C)C\",\n      \"formula\": \"C18H27NO3\",\n      \"reason\": \"The pungent bioactive compound in chili peppers, used as a spice.\"\n    },\n    {\n      \"name\": \"Piperine\",\n      \"smiles\": \"CC1=CC=CC=C1C=CC(=O)N2CCCCC2\",\n      \"formula\": \"C17H19NO3\",\n      \"reason\": \"The alkaloid responsible for the pungency of black pepper.\"\n    },\n    {\n      \"name\": \"Gingerol\",\n      \"smiles\": \"CC(C)CCCCC(C)C(O)C=O\",\n      \"formula\": \"C17H26O4\",\n      \"reason\": \"The main bioactive pungent compound in fresh ginger.\"\n    },\n    {\n      \"name\": \"Shogaol\",\n      \"smiles\": \"CCCCCCC=CC=O\",\n      \"formula\": \"C17H24O3\",\n      \"reason\": \"A dehydrated form of gingerol found in dried ginger spice.\"\n    },\n    {\n      \"name\": \"Thymol\",\n      \"smiles\": \"CC1=CC(=CC=C1)O\",\n      \"formula\": \"C10H14O\",\n      \"reason\": \"A phenolic compound found in thyme and oregano spices.\"\n    },\n    {\n      \"name\": \"Carvacrol\",\n      \"smiles\": \"CC1=CC(=CC=C1O)C\",\n      \"formula\": \"C10H14O\",\n      \"reason\": \"A monoterpenoid phenol found in oregano and thyme.\"\n    },\n    {\n      \"name\": \"Linalool\",\n      \"smiles\": \"CC(C)CC=CC(O)C\",\n      \"formula\": \"C10H18O\",\n      \"reason\": \"A terpene alcohol found in coriander and other spices.\"\n    },\n    {\n      \"name\": \"Safrole\",\n      \"smiles\": \"C1=CC=C2C(=C1)COC=C2\",\n      \"formula\": \"C10H10O2\",\n      \"reason\": \"A phenylpropene found in sassafras and nutmeg.\"\n    },\n    {\n      \"name\": \"Myristicin\",\n      \"smiles\": \"COC1=CC=C2C(=C1)COC=C2C\",\n      \"formula\": \"C11H12O3\",\n      \"reason\": \"A natural compound found in nutmeg and parsley.\"\n    },\n    {\n      \"name\": \"Cuminaldehyde\",\n      \"smiles\": \"CC1=CC=CC=C1C=O\",\n      \"formula\": \"C10H12O\",\n      \"reason\": \"The main aldehyde in cumin seed essential oil.\"\n    },\n    {\n      \"name\": \"Carvone\",\n      \"smiles\": \"CC1=CC(=O)C=CC1\",\n      \"formula\": \"C10H14O\",\n      \"reason\": \"A monoterpene ketone found in caraway and dill seeds.\"\n    },\n    {\n      \"name\": \"Eucalyptol\",\n      \"smiles\": \"C1OC2CCC1CC2\",\n      \"formula\": \"C10H18O\",\n      \"reason\": \"A monoterpenoid ether found in bay leaves and other spices.\"\n    },\n    {\n      \"name\": \"Caryophyllene\",\n      \"smiles\": \"CC1=CCC2C(C1)CCC=C2\",\n      \"formula\": \"C15H24\",\n      \"reason\": \"A sesquiterpene found in black pepper and cloves.\"\n    },\n    {\n      \"name\": \"Bisabolol\",\n      \"smiles\": \"CC(C)CCC=C(C)C(C)C=C\",\n      \"formula\": \"C15H26O\",\n      \"reason\": \"A sesquiterpene alcohol found in chamomile and some spices.\"\n    },\n    {\n      \"name\": \"Thujone\",\n      \"smiles\": \"CC1=CCC2C(C1)C(=O)C2\",\n      \"formula\": \"C10H16O\",\n      \"reason\": \"A monoterpene ketone found in sage and wormwood.\"\n    },\n    {\n      \"name\": \"Alpha-pinene\",\n      \"smiles\": \"CC1=CCC2C1CCC2\",\n      \"formula\": \"C10H16\",\n      \"reason\": \"A bicyclic monoterpene found in rosemary and other spices.\"\n    },\n    {\n      \"name\": \"Beta-pinene\",\n      \"smiles\": \"CC1=CCC2CC1C2\",\n      \"formula\": \"C10H16\",\n      \"reason\": \"An isomer of alpha-pinene found in many culinary herbs.\"\n    },\n    {\n      \"name\": \"Limonene\",\n      \"smiles\": \"CC1=CCC(CC1)C=C\",\n      \"formula\": \"C10H16\",\n      \"reason\": \"A monoterpene found in citrus peels and some spices.\"\n    },\n    {\n      \"name\": \"Eugenol acetate\",\n      \"smiles\": \"CC(=O)OC1=CC=CC(=C1)CC=C\",\n      \"formula\": \"C12H14O3\",\n      \"reason\": \"An acetate ester derivative of eugenol found in clove oil.\"\n    },\n    {\n      \"name\": \"Gallic acid\",\n      \"smiles\": \"C1=C(C(=CC(=C1O)O)O)C(=O)O\",\n      \"formula\": \"C7H6O5\",\n      \"reason\": \"A phenolic acid found in sumac and other spice plants.\"\n    },\n    {\n      \"name\": \"Rosmarinic acid\",\n      \"smiles\": \"C1=CC(=C(C=C1C=CC(=O)O)O)OCC(=O)O\",\n      \"formula\": \"C18H16O8\",\n      \"reason\": \"A caffeic acid ester found in rosemary and other spices.\"\n    },\n    {\n      \"name\": \"Caffeic acid\",\n      \"smiles\": \"C1=CC(=C(C=C1C=CC(=O)O)O)O\",\n      \"formula\": \"C9H8O4\",\n      \"reason\": \"A hydroxycinnamic acid found in many culinary herbs.\"\n    },\n    {\n      \"name\": \"Vanillin\",\n      \"smiles\": \"COC1=CC=C(C=C1)C=O\",\n      \"formula\": \"C8H8O3\",\n      \"reason\": \"The primary flavor compound in vanilla, a culinary spice.\"\n    }\n  ]\n}\n```",
+  "rows": [
+    {
+      "name": "Eugenol",
+      "smiles": "CC1=CC(=C(C=C1)O)OCC=C",
+      "formula": "C10H12O2",
+      "reason": "A major bioactive phenylpropene found in clove oil, a culinary spice."
+    },
+    {
+      "name": "Cinnamaldehyde",
+      "smiles": "C=CC=CC=O",
+      "formula": "C9H8O",
+      "reason": "The main bioactive aldehyde in cinnamon bark, widely used as a spice."
+    },
+    {
+      "name": "Capsaicin",
+      "smiles": "CC1=CC(=C(C=C1)O)C=CC(=O)NCCC(C)C",
+      "formula": "C18H27NO3",
+      "reason": "The pungent bioactive compound in chili peppers, used as a spice."
+    },
+    {
+      "name": "Piperine",
+      "smiles": "CC1=CC=CC=C1C=CC(=O)N2CCCCC2",
+      "formula": "C17H19NO3",
+      "reason": "The alkaloid responsible for the pungency of black pepper."
+    },
+    {
+      "name": "Gingerol",
+      "smiles": "CC(C)CCCCC(C)C(O)C=O",
+      "formula": "C17H26O4",
+      "reason": "The main bioactive pungent compound in fresh ginger."
+    },
+    {
+      "name": "Shogaol",
+      "smiles": "CCCCCCC=CC=O",
+      "formula": "C17H24O3",
+      "reason": "A dehydrated form of gingerol found in dried ginger spice."
+    },
+    {
+      "name": "Thymol",
+      "smiles": "CC1=CC(=CC=C1)O",
+      "formula": "C10H14O",
+      "reason": "A phenolic compound found in thyme and oregano spices."
+    },
+    {
+      "name": "Carvacrol",
+      "smiles": "CC1=CC(=CC=C1O)C",
+      "formula": "C10H14O",
+      "reason": "A monoterpenoid phenol found in oregano and thyme."
+    },
+    {
+      "name": "Linalool",
+      "smiles": "CC(C)CC=CC(O)C",
+      "formula": "C10H18O",
+      "reason": "A terpene alcohol found in coriander and other spices."
+    },
+    {
+      "name": "Safrole",
+      "smiles": "C1=CC=C2C(=C1)COC=C2",
+      "formula": "C10H10O2",
+      "reason": "A phenylpropene found in sassafras and nutmeg."
+    },
+    {
+      "name": "Myristicin",
+      "smiles": "COC1=CC=C2C(=C1)COC=C2C",
+      "formula": "C11H12O3",
+      "reason": "A natural compound found in nutmeg and parsley."
+    },
+    {
+      "name": "Cuminaldehyde",
+      "smiles": "CC1=CC=CC=C1C=O",
+      "formula": "C10H12O",
+      "reason": "The main aldehyde in cumin seed essential oil."
+    },
+    {
+      "name": "Carvone",
+      "smiles": "CC1=CC(=O)C=CC1",
+      "formula": "C10H14O",
+      "reason": "A monoterpene ketone found in caraway and dill seeds."
+    },
+    {
+      "name": "Eucalyptol",
+      "smiles": "C1OC2CCC1CC2",
+      "formula": "C10H18O",
+      "reason": "A monoterpenoid ether found in bay leaves and other spices."
+    },
+    {
+      "name": "Caryophyllene",
+      "smiles": "CC1=CCC2C(C1)CCC=C2",
+      "formula": "C15H24",
+      "reason": "A sesquiterpene found in black pepper and cloves."
+    },
+    {
+      "name": "Bisabolol",
+      "smiles": "CC(C)CCC=C(C)C(C)C=C",
+      "formula": "C15H26O",
+      "reason": "A sesquiterpene alcohol found in chamomile and some spices."
+    },
+    {
+      "name": "Thujone",
+      "smiles": "CC1=CCC2C(C1)C(=O)C2",
+      "formula": "C10H16O",
+      "reason": "A monoterpene ketone found in sage and wormwood."
+    },
+    {
+      "name": "Alpha-pinene",
+      "smiles": "CC1=CCC2C1CCC2",
+      "formula": "C10H16",
+      "reason": "A bicyclic monoterpene found in rosemary and other spices."
+    },
+    {
+      "name": "Beta-pinene",
+      "smiles": "CC1=CCC2CC1C2",
+      "formula": "C10H16",
+      "reason": "An isomer of alpha-pinene found in many culinary herbs."
+    },
+    {
+      "name": "Limonene",
+      "smiles": "CC1=CCC(CC1)C=C",
+      "formula": "C10H16",
+      "reason": "A monoterpene found in citrus peels and some spices."
+    },
+    {
+      "name": "Eugenol acetate",
+      "smiles": "CC(=O)OC1=CC=CC(=C1)CC=C",
+      "formula": "C12H14O3",
+      "reason": "An acetate ester derivative of eugenol found in clove oil."
+    },
+    {
+      "name": "Gallic acid",
+      "smiles": "C1=C(C(=CC(=C1O)O)O)C(=O)O",
+      "formula": "C7H6O5",
+      "reason": "A phenolic acid found in sumac and other spice plants."
+    },
+    {
+      "name": "Rosmarinic acid",
+      "smiles": "C1=CC(=C(C=C1C=CC(=O)O)O)OCC(=O)O",
+      "formula": "C18H16O8",
+      "reason": "A caffeic acid ester found in rosemary and other spices."
+    },
+    {
+      "name": "Caffeic acid",
+      "smiles": "C1=CC(=C(C=C1C=CC(=O)O)O)O",
+      "formula": "C9H8O4",
+      "reason": "A hydroxycinnamic acid found in many culinary herbs."
+    },
+    {
+      "name": "Vanillin",
+      "smiles": "COC1=CC=C(C=C1)C=O",
+      "formula": "C8H8O3",
+      "reason": "The primary flavor compound in vanilla, a culinary spice."
+    }
+  ]
+}

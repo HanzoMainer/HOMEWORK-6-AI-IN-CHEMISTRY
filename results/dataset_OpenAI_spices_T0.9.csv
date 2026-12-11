@@ -1,0 +1,11 @@
+name,smiles,formula,reason,canonical,inchikey,rdkit_formula,formula_ok,class_ok,name_check,novelty,vendor,model,topic,temperature,batch,duplicate,accepted
+Camphor,CC1(C)C2CCC1(C)C(=O)C2,C10H16O,Terpenoid ketone from dried spice plants,CC12CCC(CC1=O)C2(C)C,DSSYKIVIOFKYAU-UHFFFAOYSA-N,C10H16O,True,True,match,known,OpenAI,openai/gpt-4.1-mini,spices,0.9,0,False,True
+Cuminaldehyde,CC(C)C1=CC=C(C=C1)C=O,C10H12O,Aldehyde found in cumin seeds.,CC(C)c1ccc(C=O)cc1,WTWBUQJHJGUZCY-UHFFFAOYSA-N,C10H12O,True,True,match,known,OpenAI,openai/gpt-4.1-mini,spices,0.9,1,False,True
+Menthol,CC(C)C1CCC(C)CC1O,C10H20O,Terpene alcohol found in mint.,CC1CCC(C(C)C)C(O)C1,NOOLISFMXDJSKH-UHFFFAOYSA-N,C10H20O,True,True,match,known,OpenAI,openai/gpt-4.1-mini,spices,0.9,1,False,True
+Diallyl disulfide,C=CCSSCC=C,C6H10S2,"A sulfur-containing compound from garlic, a culinary spice.",C=CCSSCC=C,PFRGXCVKLLPLIP-UHFFFAOYSA-N,C6H10S2,True,True,match,known,OpenAI,openai/gpt-4.1-mini,spices,0.9,3,False,True
+Allyl isothiocyanate,C=CCN=C=S,C4H5NS,A pungent compound in mustard and wasabi spices.,C=CCN=C=S,ZOJBYZNEUISWFT-UHFFFAOYSA-N,C4H5NS,True,True,match,known,OpenAI,openai/gpt-4.1-mini,spices,0.9,3,False,True
+Limonene,CC1=CCC(CC1)C(=C)C,C10H16,A monoterpene found in many spices like coriander,C=C(C)C1CC=C(C)CC1,XMGQYMWWDOXHJM-UHFFFAOYSA-N,C10H16,True,True,match,known,OpenAI,openai/gpt-4.1-mini,spices,0.9,7,False,True
+Sambucol,CC(=O)OC1=CC=C(C=C1)C(=O)O,C9H8O4,"Natural phenylpropanoid acid found in spices, including cinnamon",CC(=O)Oc1ccc(C(=O)O)cc1,GDBUZIKSJGRBJP-UHFFFAOYSA-N,C9H8O4,True,True,not_found,known,OpenAI,openai/gpt-4.1-mini,spices,0.9,7,False,True
+Gallic acid,OC(=O)c1cc(O)c(O)c(O)c1,C7H6O5,Phenolic acid present in sumac and other spices with antioxidant activity,O=C(O)c1cc(O)c(O)c(O)c1,LNTHITQWFMADLM-UHFFFAOYSA-N,C7H6O5,True,True,match,known,OpenAI,openai/gpt-4.1-mini,spices,0.9,8,False,True
+Methyl chavicol (Estragole),COC1=CC=CC=C1CC=C,C10H12O,"Phenylpropene in basil and tarragon, bioactive and flavoring",C=CCc1ccccc1OC,BCINBJDCXBFCDT-UHFFFAOYSA-N,C10H12O,True,True,not_found,known,OpenAI,openai/gpt-4.1-mini,spices,0.9,10,True,True
+Methyl salicylate,COC(=O)C1=CC=CC=C1O,C8H8O3,Natural ester from wintergreen and some spice plants,COC(=O)c1ccccc1O,OSWPMRLSEDHDFF-UHFFFAOYSA-N,C8H8O3,True,True,match,known,OpenAI,openai/gpt-4.1-mini,spices,0.9,11,False,True

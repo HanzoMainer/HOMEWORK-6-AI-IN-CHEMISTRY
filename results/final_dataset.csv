@@ -1,0 +1,91 @@
+topic,name,smiles,formula,inchikey,original_smiles,vendor,source
+penicillins,Penicillin G,CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O4S,JGSARLDLIJGVTE-MBNYWOFBSA-N,O=C(O)[C@@H]1N2C(=O)[C@@H](NC(=O)Cc3ccccc3)[C@H]2SC1(C)C,Grok,LLM
+penicillins,Penicillin V,CC1(C)S[C@@H]2[C@H](NC(=O)COc3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O5S,BPLBGHOLXOTWMN-MBNYWOFBSA-N,O=C(O)[C@@H]1N2C(=O)[C@@H](NC(=O)COc3ccccc3)[C@H]2SC1(C)C,Grok,LLM
+penicillins,Methicillin,COc1cccc(OC)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C17H20N2O6S,RJQXTJLFIWVMTO-TYNCELHUSA-N,COc1cccc(OC)c1C(=O)N[C@@H]2C(=O)N3[C@@H]2SC(C)(C)[C@@H]3C(=O)O,Grok,LLM
+penicillins,Oxacillin,Cc1onc(-c2ccccc2)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C19H19N3O5S,UWYHMGVUTGAWSP-JKIFEVAISA-N,Cc1onc(-c2ccccc2)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,Grok,LLM
+penicillins,Cloxacillin,Cc1onc(-c2ccccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C19H18ClN3O5S,LQOLIRLGBULYKD-JKIFEVAISA-N,Cc1onc(-c2ccccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,Grok,LLM
+penicillins,Dicloxacillin,Cc1onc(-c2c(Cl)cccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C19H17Cl2N3O5S,YFAGHNZHGGCZAX-JKIFEVAISA-N,Cc1onc(-c2c(Cl)cccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,Grok,LLM
+penicillins,Flucloxacillin,Cc1onc(-c2c(F)cccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C19H17ClFN3O5S,UIOFUWFRIANQPC-JKIFEVAISA-N,Cc1onc(-c2c(F)cccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,Grok,LLM
+penicillins,Carbenicillin,CC1(C)S[C@@H]2[C@H](NC(=O)C(C(=O)O)c3ccccc3)C(=O)N2[C@H]1C(=O)O,C17H18N2O6S,FPPNZSSZRUTDAP-UWFZAAFLSA-N,CC1(C)S[C@@H]2[C@H](NC(=O)C(C(=O)O)c3ccccc3)C(=O)N2[C@H]1C(=O)O,Grok,LLM
+penicillins,Penicillin F,CC/C=C/CC(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C14H20N2O4S,QRLCJUNAKLMRGP-ZTWGYATJSA-N,CC1(C)S[C@@H]2[C@H](NC(=O)C/C=C/CC)C(=O)N2[C@H]1C(=O)O,Grok,LLM
+penicillins,Phenethicillin,CC(Oc1ccccc1)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C17H20N2O5S,NONJJLVGHLVQQM-JHXYUMNGSA-N,CC(Oc1ccccc1)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,Grok,LLM
+penicillins,Propicillin,CCC(Oc1ccccc1)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C18H22N2O5S,HOCWPKXKMNXINF-XQERAMJGSA-N,CCC(Oc1ccccc1)C(=O)N[C@@H]2C(=O)N3[C@@H]2SC(C)(C)[C@@H]3C(=O)O,Grok,LLM
+penicillins,Cyclacillin,CC1(C)S[C@@H]2[C@H](NC(=O)C3(N)CCCCC3)C(=O)N2[C@H]1C(=O)O,C15H23N3O4S,HGBLNBBNRORJKI-WCABBAIRSA-N,CC1(C)S[C@@H]2[C@H](NC(=O)C3(N)CCCCC3)C(=O)N2[C@H]1C(=O)O,Grok,LLM
+penicillins,Ampicillin,CC1(C)S[C@@H]2[C@H](N=C(O)[C@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H19N3O4S,AVKUERGKIZMTKX-NJBDSQKTSA-N,CC(N)C1=CC=CC=C1C(=O)N[C@@H]2[C@H](NC(=O)C2)C(=O)N3C(SC3)C(C)C,OpenAI,PubChem
+penicillins,Amoxicillin,CC1(C)S[C@@H]2[C@H](N=C(O)[C@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O,C16H19N3O5S,LSQZJLSUYDQPKJ-NJBDSQKTSA-N,CC(N)C1=CC(=C(C=C1)O)C(=O)N[C@@H]2[C@H](NC(=O)C2)C(=O)N3C(SC3)C(C)C,OpenAI,PubChem
+penicillins,Ticarcillin,CC1(C)S[C@@H]2[C@H](N=C(O)[C@H](C(=O)O)c3ccsc3)C(=O)N2[C@H]1C(=O)O,C15H16N2O6S2,OHKOGUYZJXTSFX-KZFFXBSXSA-N,O=C(O)C1=CC=C(S1)C(=O)N[C@@H]2[C@H](NC(=O)C2)C(=O)N3C(SC3)C(C)C,OpenAI,PubChem
+penicillins,Azlocillin,CC1(C)S[C@@H]2[C@H](N=C(O)[C@H](N=C(O)N3CCN=C3O)c3ccccc3)C(=O)N2[C@H]1C(=O)O,C20H23N5O6S,JTWOMNBEOCYFNV-NFFDBFGFSA-N,CC1=CC=C(C=C1)C(=O)N[C@@H]2[C@H](NC(=O)C2)C(=O)N3C(SC3)C(C)C,OpenAI,PubChem
+penicillins,Mezlocillin,CC1(C)S[C@@H]2[C@H](N=C(O)[C@H](N=C(O)N3CCN(S(C)(=O)=O)C3=O)c3ccccc3)C(=O)N2[C@H]1C(=O)O,C21H25N5O8S2,YPBATNHYBCGSSN-VWPFQQQWSA-N,CC1=CC=C(C=C1)C(=O)N[C@@H]2[C@H](NC(=O)C2)C(=O)N3C(SC3)C(C)C,OpenAI,PubChem
+penicillins,Piperacillin,CCN1CCN(C(O)=N[C@@H](C(O)=N[C@@H]2C(=O)N3[C@@H]2SC(C)(C)[C@@H]3C(=O)O)c2ccccc2)C(=O)C1=O,C23H27N5O7S,IVBHGBMCVLDMKU-GXNBUGAJSA-N,CC1=CC=C(C=C1)C(=O)N[C@@H]2[C@H](NC(=O)C2)C(=O)N3C(SC3)C(C)CN4CCOCC4,OpenAI,PubChem
+penicillins,Mecillinam,CC1(C)S[C@@H]2[C@H](N=CN3CCCCCC3)C(=O)N2[C@H]1C(=O)O,C15H23N3O3S,BWWVAEOLVKTZFQ-NTZNESFSSA-N,CC1=CC=C(C=C1)C(=O)N[C@@H]2[C@H](NC(=O)C2)C(=O)N3C(SC3)C(C)CN,OpenAI,PubChem
+penicillins,Clometocillin,COC(C(O)=N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O)c1ccc(Cl)c(Cl)c1,C17H18Cl2N2O5S,JKXQBIZCQJLVOS-GSNLGQFWSA-N,CC1=CC=C(C=C1Cl)C(=O)N[C@@H]2[C@H](NC(=O)C2)C(=O)N3C(SC3)C(C)C,OpenAI,PubChem
+penicillins,Hetacillin,CC1(C)S[C@@H]2[C@H](N3C(=O)[C@@H](c4ccccc4)NC3(C)C)C(=O)N2[C@H]1C(=O)O,C19H23N3O4S,DXVUYOAEDJXBPY-NFFDBFGFSA-N,CC1=CC=C(C=C1)C(=O)N[C@@H]2[C@H](NC(=O)C2)C(=O)N3C(SC3)C(C)COC,OpenAI,PubChem
+penicillins,Metampicillin,C=N[C@@H](C(O)=N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O)c1ccccc1,C17H19N3O4S,FZECHKJQHUVANE-MCYUEQNJSA-N,CC(N)C1=CC=CC=C1C(=O)N[C@@H]2[C@H](NC(=O)C2)C(=O)N3C(SC3)C(C)CN,OpenAI,PubChem
+penicillins,Sulbenicillin,CC1(C)S[C@@H]2[C@H](N=C(O)[C@@H](c3ccccc3)S(=O)(=O)O)C(=O)N2[C@H]1C(=O)O,C16H18N2O7S2,JETQIUPBHQNHNZ-NJBDSQKTSA-N,CC1=CC=C(C=C1)C(=O)N[C@@H]2[C@H](NC(=O)C2)C(=O)N3C(SC3)C(C)CS,OpenAI,PubChem
+penicillins,Epicillin,CC1(C)S[C@@H]2[C@H](N=C(O)[C@H](N)C3=CCC=CC3)C(=O)N2[C@H]1C(=O)O,C16H21N3O4S,RPBAFSBGYDKNRG-NJBDSQKTSA-N,CC(N)C1=CC=CC=C1C(=O)N[C@@H]2[C@H](NC(=O)C2)C(=O)N3C(SC3)C(C)C,OpenAI,PubChem
+penicillins,Penicillin O,C=CCSCC(O)=N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C13H18N2O4S2,QULKGELYPOJSLP-WCABBAIRSA-N,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1O,OpenAI,PubChem
+penicillins,Penicillin N,CC1(C)S[C@@H]2[C@H](N=C(O)CCC[C@@H](N)C(=O)O)C(=O)N2[C@H]1C(=O)O,C14H21N3O6S,MIFYHUACUWQUKT-GPUHXXMPSA-N,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCN,OpenAI,PubChem
+penicillins,Nafcillin,CCOc1ccc2ccccc2c1C(O)=N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C21H22N2O5S,GPXLMGHLHQJAGZ-JTDSTZFVSA-N,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CC1=CC=CC=C1C,OpenAI,PubChem
+penicillins,Azidocillin,CC1(C)S[C@@H]2[C@H](N=C(O)[C@H](N=[N+]=[N-])c3ccccc3)C(=O)N2[C@H]1C(=O)O,C16H17N5O4S,ODFHGIPNGIAMDK-NJBDSQKTSA-N,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CN3N=N=N,OpenAI,PubChem
+penicillins,Penicillin K,CCCCCCCC(O)=N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O,C16H26N2O4S,XVASOOUVMJAZNJ-MBNYWOFBSA-N,CC1(C)S[C@@H]2[C@H](NC(=O)C3=CC=CC=C3CO)C(=O)N2C1=O,OpenAI,PubChem
+penicillins,Penicillin X,CC1(C)S[C@@H]2[C@H](N=C(O)Cc3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O,C16H18N2O5S,AZCVBVRUYHKWHU-MBNYWOFBSA-N,CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccc(C)cc1,OpenAI,PubChem
+spices,Eugenol,C=CCc1ccc(O)c(OC)c1,C10H12O2,RRAFCDWBNXTKKO-UHFFFAOYSA-N,COc1cc(CC=C)ccc1O,Grok,LLM
+spices,Cinnamaldehyde,O=C/C=C/c1ccccc1,C9H8O,KJPRLNWUNMBNBZ-QPJJXVBHSA-N,O=C/C=C/C1=CC=CC=C1,Grok,LLM
+spices,Curcumin,COc1cc(/C=C/C(=O)CC(=O)/C=C/c2ccc(O)c(OC)c2)ccc1O,C21H20O6,VFLDPWHFBUODDF-FCXRPNKRSA-N,O=C(/C=C/C1=CC(OC)=C(O)C=C1)CC(=O)/C=C/C2=CC(OC)=C(O)C=C2,Grok,LLM
+spices,Carvacrol,Cc1ccc(C(C)C)cc1O,C10H14O,RECUKUPTGUEGMW-UHFFFAOYSA-N,CC(C)c1cc(O)c(C)cc1,Grok,LLM
+spices,Anethole,C/C=C/c1ccc(OC)cc1,C10H12O,RUVINXPYWBROJD-ONEGZZNKSA-N,COc1ccc(/C=C/C)cc1,Grok,LLM
+spices,Myristicin,C=CCc1cc(OC)c2c(c1)OCO2,C11H12O3,BNWJOHGLIBDBOB-UHFFFAOYSA-N,C=CCc1cc2c(c(OC)c1)OCO2,Grok,LLM
+spices,Menthol,CC1CCC(C(C)C)C(O)C1,C10H20O,NOOLISFMXDJSKH-UHFFFAOYSA-N,CC(C)C1CCC(C)CC1O,OpenAI,LLM
+spices,Camphor,CC12CCC(CC1=O)C2(C)C,C10H16O,DSSYKIVIOFKYAU-UHFFFAOYSA-N,CC1(C)C2CCC1(C)C(=O)C2,OpenAI,LLM
+spices,Rosmarinic acid,O=C(/C=C/c1ccc(O)c(O)c1)O[C@H](Cc1ccc(O)c(O)c1)C(=O)O,C18H16O8,DOUMFZQKYFQNTF-WUTVXBCWSA-N,O=C(O[C@H](Cc1ccc(O)c(O)c1)C(=O)O)/C=C/c2ccc(O)c(O)c2,Grok,LLM
+spices,Quercetin,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,C15H10O7,REFJWTPEDVJJIY-UHFFFAOYSA-N,C1=CC(=C(C=C1C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O)O)O,OpenAI,LLM
+spices,Limonene,C=C(C)C1CC=C(C)CC1,C10H16,XMGQYMWWDOXHJM-UHFFFAOYSA-N,CC1=CCC(CC1)C(=C)C,OpenAI,LLM
+spices,Cuminaldehyde,CC(C)c1ccc(C=O)cc1,C10H12O,WTWBUQJHJGUZCY-UHFFFAOYSA-N,CC(C)c1ccc(C=O)cc1,Grok,LLM
+spices,Allicin,C=CCSS(=O)CC=C,C6H10OS2,JDLKFOPOAOFWQN-UHFFFAOYSA-N,C=CCS(=O)SCC=C,Grok,LLM
+spices,Allyl isothiocyanate,C=CCN=C=S,C4H5NS,ZOJBYZNEUISWFT-UHFFFAOYSA-N,C=CCN=C=S,Grok,LLM
+spices,Estragole,C=CCc1ccc(OC)cc1,C10H12O,ZFMSMUAANRJZFM-UHFFFAOYSA-N,C=CCc1ccc(OC)cc1,Grok,LLM
+spices,Galangin,O=c1c(O)c(-c2ccccc2)oc2cc(O)cc(O)c12,C15H10O5,VCCRNZQBSJXYJD-UHFFFAOYSA-N,O=c1c(O)c(-c2ccccc2)oc2cc(O)cc(O)c12,Grok,LLM
+spices,Apigenin,O=c1cc(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,C15H10O5,KZNIFHPLKGYRTM-UHFFFAOYSA-N,C1=CC(=CC=C1C2=CC(=O)C3=C(C=C(C=C3O2)O)O)O,OpenAI,LLM
+spices,Cinnamic acid,O=C(O)/C=C/c1ccccc1,C9H8O2,WBYWAXJHAXSJNI-VOTSOKGWSA-N,O=C(O)/C=C/c1ccccc1,OpenAI,LLM
+spices,Diallyl disulfide,C=CCSSCC=C,C6H10S2,PFRGXCVKLLPLIP-UHFFFAOYSA-N,C=CCSSCC=C,OpenAI,LLM
+spices,Elemicin,C=CCc1cc(OC)c(OC)c(OC)c1,C12H16O3,BPLQKQKXWHCZSS-UHFFFAOYSA-N,C=CCc1cc(OC)c(OC)c(OC)c1,Grok,LLM
+spices,Kaempferol,O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,C15H10O6,IYRMWMYZSQPJKC-UHFFFAOYSA-N,O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)cc(O)c12,Grok,LLM
+spices,Luteolin,O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,C15H10O6,IQPNAANSBPBGFQ-UHFFFAOYSA-N,O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,Grok,LLM
+spices,Methyl salicylate,COC(=O)c1ccccc1O,C8H8O3,OSWPMRLSEDHDFF-UHFFFAOYSA-N,COC(=O)C1=CC=CC=C1O,OpenAI,LLM
+spices,Gallic acid,O=C(O)c1cc(O)c(O)c(O)c1,C7H6O5,LNTHITQWFMADLM-UHFFFAOYSA-N,OC(=O)C1=CC(O)=C(O)C(O)=C1,OpenAI,LLM
+spices,Capsaicin,COc1cc(CN=C(O)CCCC/C=C/C(C)C)ccc1O,C18H27NO3,YKPUWZUDDOIDPM-SOFGYWHQSA-N,CC1=CC(=C(C=C1)O)C=CCCNCCC(C)C,OpenAI,PubChem
+spices,Piperine,O=C(/C=C/C=C/c1ccc2c(c1)OCO2)N1CCCCC1,C17H19NO3,MXXWOMGUGJBKIW-YPCIICBESA-N,CCOC(=O)C1=CC=CC=C1CC=CC2=CC=CC=C2N,OpenAI,PubChem
+spices,Thymol,Cc1ccc(C(C)C)c(O)c1,C10H14O,MGSRCZKZVOBKFT-UHFFFAOYSA-N,CC1=CC(=CC=C1O)C,OpenAI,PubChem
+spices,Linalool,C=CC(C)(O)CCC=C(C)C,C10H18O,CDOSHBSSFJOMGT-UHFFFAOYSA-N,CC(C)CC1=CC(O)C=C1,OpenAI,PubChem
+spices,Geraniol,CC(C)=CCC/C(C)=C/CO,C10H18O,GLZPCOQZEFWAFX-JXMROGBWSA-N,CC(=CCC=C(C)C)CO,OpenAI,PubChem
+spices,Beta-caryophyllene,C=C1CC/C=C(\C)CC[C@@H]2[C@@H]1CC2(C)C,C15H24,NPNUFJAVOOONJE-GFUGXAQUSA-N,CC1=CCC(C)C2=CCC(C)C(CC12)C,OpenAI,PubChem
+foaming_agents,Sodium dodecyl sulfate,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],C12H25NaO4S,DBMJMQXJHONAFJ-UHFFFAOYSA-M,CCCCCCCCCCCCOS(=O)(=O)[O-].[Na+],OpenAI,LLM
+foaming_agents,Benzene sulfonyl hydrazide,NNS(=O)(=O)c1ccccc1,C6H8N2O2S,VJRITMATACIYAF-UHFFFAOYSA-N,C1=CC=C(C=C1)S(=O)(=O)NN,OpenAI,LLM
+foaming_agents,p-Toluenesulfonyl hydrazide,Cc1ccc(S(=O)(=O)NN)cc1,C7H10N2O2S,ICGLPKIVTVWCFT-UHFFFAOYSA-N,CC1=CC=C(C=C1)S(=O)(=O)NN,OpenAI,LLM
+foaming_agents,Perfluorohexane,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,C6F14,ZJIJAJXFLBMLCK-UHFFFAOYSA-N,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,Grok,LLM
+foaming_agents,"2,2'-Azobis(2-methylpropionamidine) dihydrochloride",CC(C)(N=NC(C)(C)C(N)=[NH2+])C(N)=[NH2+].[Cl-].[Cl-],C8H20Cl2N6,LXEKPEMOWBOYRF-UHFFFAOYSA-N,CC(C)(C(N)=[NH2+])N=NC(C)(C)C(N)=[NH2+].[Cl-].[Cl-],Grok,LLM
+foaming_agents,"4,4'-Oxybis(benzenesulfonyl azide)",[N-]=[N+]=NS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)N=[N+]=[N-])cc2)cc1,C12H8N6O5S2,VGPBSDQELAMFAH-UHFFFAOYSA-N,[N-]=[N+]=NS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)N=[N+]=[N-])cc2)cc1,Grok,LLM
+foaming_agents,"N,N'-Dinitrosopentamethylenetetramine",O=NN1CN2CN(C1)CN(N=O)C2,C5H10N6O2,MWRWFPQBGSZWNV-UHFFFAOYSA-N,O=NN1CN2CN(C1)CN(N=O)C2,Grok,LLM
+foaming_agents,Potassium azide,[K+].[N-]=[N+]=[N-],KN3,TZLVRPLSVNESQC-UHFFFAOYSA-N,[K+].[N-]=[N+]=[N-],OpenAI,LLM
+foaming_agents,Urea,NC(N)=O,CH4N2O,XSQUKJJJFZCRTK-UHFFFAOYSA-N,NC(=O)N,OpenAI,LLM
+foaming_agents,Hydrogen peroxide,OO,H2O2,MHAJPDPJQMAIIY-UHFFFAOYSA-N,OO,OpenAI,LLM
+foaming_agents,Perfluoropentane,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,C5F12,NJCBUSHGCBERSK-UHFFFAOYSA-N,FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F,Grok,LLM
+foaming_agents,"1,1,1,3,3-Pentafluorobutane",CC(F)(F)CC(F)(F)F,C4H5F5,WZLFPVPRZGTCKP-UHFFFAOYSA-N,CC(F)(F)CC(F)(F)F,Grok,LLM
+foaming_agents,"1,1,1,3,3-Pentafluoropropane",FC(F)CC(F)(F)F,C3H3F5,MSSNHSVIGIHOJA-UHFFFAOYSA-N,FC(F)(F)CC(F)F,Grok,LLM
+foaming_agents,Ammonium bicarbonate,O=C([O-])O.[NH4+],CH5NO3,ATRRKUHOCOJYRX-UHFFFAOYSA-N,O=C([O-])O.[NH4+],Grok,LLM
+foaming_agents,"1,1,1,2,3,3,3-Heptafluoropropane",FC(C(F)(F)F)C(F)(F)F,C3HF7,YFMFNYKEUDLDTL-UHFFFAOYSA-N,FC(F)(F)C(F)C(F)(F)F,Grok,LLM
+foaming_agents,p-Toluenesulfonyl semicarbazide,Cc1ccc(S(=O)(=O)NNC(N)=O)cc1,C8H11N3O3S,VRFNYSYURHAPFL-UHFFFAOYSA-N,Cc1ccc(S(=O)(=O)NNC(N)=O)cc1,Grok,LLM
+foaming_agents,"1,1-Difluoroethane",CC(F)F,C2H4F2,NPNPZTNLOVBDOC-UHFFFAOYSA-N,CC(F)F,Grok,LLM
+foaming_agents,Isobutane,CC(C)C,C4H10,NNPPMTNAJDCUHE-UHFFFAOYSA-N,CC(C)C,Grok,LLM
+foaming_agents,"4,4'-Oxybis(benzenesulfonyl hydrazide)",NNS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)NN)cc2)cc1,C12H14N4O5S2,NBOCQTNZUPTTEI-UHFFFAOYSA-N,NNS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)NN)cc2)cc1,Grok,LLM
+foaming_agents,"2,2'-Azobis(2-methylpropionitrile)",CC(C)(C#N)N=NC(C)(C)C#N,C8H12N4,OZAIFHULBGXAKX-UHFFFAOYSA-N,CC(C)(C#N)N=NC(C)(C)C#N,Grok,LLM
+foaming_agents,Trihydrazinotriazine,NNc1nc(NN)nc(NN)n1,C3H9N9,CZGWDPMDAIPURF-UHFFFAOYSA-N,NNc1nc(NN)nc(NN)n1,Grok,LLM
+foaming_agents,5-Phenyltetrazole,c1ccc(-c2nn[nH]n2)cc1,C7H6N4,MARUHZGHZWCEQU-UHFFFAOYSA-N,c1ccc(-c2nn[nH]n2)cc1,Grok,LLM
+foaming_agents,"1,1-Dichloro-1-fluoroethane",CC(F)(Cl)Cl,C2H3Cl2F,FRCHKSNAZZFGCA-UHFFFAOYSA-N,CC(F)(Cl)Cl,Grok,LLM
+foaming_agents,"1,3-Diphenyltriazene",c1ccc(N=NNc2ccccc2)cc1,C12H11N3,ALIFPGGMJDWMJH-UHFFFAOYSA-N,c1ccccc1N=NNC2=CC=CC=C2,OpenAI,LLM
+foaming_agents,"1,1'-Azobis(cyclohexanecarbonitrile)",N#CC1(N=NC2(C#N)CCCCC2)CCCCC1,C14H20N4,KYIKRXIYLAGAKQ-UHFFFAOYSA-N,N#CC1(N=NC2(C#N)CCCCC2)CCCCC1,Grok,LLM
+foaming_agents,Trichlorofluoromethane,FC(Cl)(Cl)Cl,CCl3F,CYRMSUTZVYGINF-UHFFFAOYSA-N,FC(Cl)(Cl)Cl,Grok,LLM
+foaming_agents,Sodium bicarbonate,O=C([O-])O.[Na+],CHNaO3,UIIMBOGNXHQVGW-UHFFFAOYSA-M,O=C([O-])O.[Na+],Grok,LLM
+foaming_agents,"2,2'-Azobis(2-methylbutyronitrile)",CCC(C)(C#N)N=NC(C)(C#N)CC,C10H16N4,AVTLBBWTUPQRAY-UHFFFAOYSA-N,CCC(C)(C#N)N=NC(C)(C#N)CC,Grok,LLM
+foaming_agents,"1-Chloro-1,1-difluoroethane",CC(F)(F)Cl,C2H3ClF2,BHNZEZWIUMJCGF-UHFFFAOYSA-N,CC(F)(F)Cl,Grok,LLM
+foaming_agents,"1,1,1,3,3,3-Hexafluoropropane",FC(F)(F)CC(F)(F)F,C3H2F6,NSGXIBWMJZWTPY-UHFFFAOYSA-N,FC(F)(F)CC(F)(F)F,Grok,LLM

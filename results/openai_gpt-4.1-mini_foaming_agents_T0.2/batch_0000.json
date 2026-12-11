@@ -1,0 +1,186 @@
+{
+  "batch": 0,
+  "raw": "```json\n{\n  \"molecules\": [\n    {\n      \"name\": \"Azodicarbonamide\",\n      \"smiles\": \"C(=O)(N=N)NNC(=O)N\",\n      \"formula\": \"C2H4N4O2\",\n      \"reason\": \"Widely used chemical blowing agent that decomposes to release nitrogen gas.\"\n    },\n    {\n      \"name\": \"Sodium bicarbonate\",\n      \"smiles\": \"[Na+].[O-]C(=O)O\",\n      \"formula\": \"NaHCO3\",\n      \"reason\": \"Decomposes upon heating to release CO2, used as a foaming agent.\"\n    },\n    {\n      \"name\": \"Azobis(isobutyronitrile)\",\n      \"smiles\": \"CC(C)(C)C(=N)N=NNC(=N)C(C)(C)C\",\n      \"formula\": \"C8H12N4\",\n      \"reason\": \"Thermal decomposition releases nitrogen gas, used as a foaming agent.\"\n    },\n    {\n      \"name\": \"Hydrazine hydrate\",\n      \"smiles\": \"NN\",\n      \"formula\": \"N2H4\",\n      \"reason\": \"Decomposes to release nitrogen gas, used in foam production.\"\n    },\n    {\n      \"name\": \"Sodium azide\",\n      \"smiles\": \"[Na+].[N-]=[N+]=[N-]\",\n      \"formula\": \"NaN3\",\n      \"reason\": \"Decomposes explosively to release nitrogen gas for foaming.\"\n    },\n    {\n      \"name\": \"Carbamide peroxide\",\n      \"smiles\": \"C(N)(=O)O[O]\",\n      \"formula\": \"CH6N2O3\",\n      \"reason\": \"Decomposes to release oxygen gas, used as a foaming agent.\"\n    },\n    {\n      \"name\": \"Sodium percarbonate\",\n      \"smiles\": \"[Na+].[Na+].[O-]C(=O)OO[O-]\",\n      \"formula\": \"2Na2CO3·3H2O2\",\n      \"reason\": \"Releases oxygen upon decomposition, used in foaming.\"\n    },\n    {\n      \"name\": \"Hydrogen peroxide\",\n      \"smiles\": \"OO\",\n      \"formula\": \"H2O2\",\n      \"reason\": \"Decomposes to release oxygen gas, used as a foaming agent.\"\n    },\n    {\n      \"name\": \"Sodium carbonate\",\n      \"smiles\": \"[Na+].[O-]C(=O)[O-].[Na+]\",\n      \"formula\": \"Na2CO3\",\n      \"reason\": \"Releases CO2 upon reaction with acids, used in foaming.\"\n    },\n    {\n      \"name\": \"Calcium carbonate\",\n      \"smiles\": \"[Ca+2].[O-]C(=O)[O-]\",\n      \"formula\": \"CaCO3\",\n      \"reason\": \"Decomposes upon heating to release CO2 for foaming.\"\n    },\n    {\n      \"name\": \"Urea\",\n      \"smiles\": \"NC(=O)N\",\n      \"formula\": \"CH4N2O\",\n      \"reason\": \"Decomposes to release gases used in foam production.\"\n    },\n    {\n      \"name\": \"N,N'-Dimethyl-N,N'-dinitroso-1,4-phenylenediamine\",\n      \"smiles\": \"CN(C)c1ccc(N=O)cc1N=O\",\n      \"formula\": \"C8H10N4O2\",\n      \"reason\": \"Nitroso compound releasing nitrogen gas upon decomposition.\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=NNC(=O)[O-].[Na+]\",\n      \"formula\": \"Na2C2N4O4\",\n      \"reason\": \"Decomposes to release nitrogen gas for foaming.\"\n    },\n    {\n      \"name\": \"1,1'-Azobis(cyclohexanecarbonitrile)\",\n      \"smiles\": \"N#CC1CCCCC1N=NNC2CCCCC2C#N\",\n      \"formula\": \"C14H20N4\",\n      \"reason\": \"Thermal decomposition releases nitrogen gas used in foaming.\"\n    },\n    {\n      \"name\": \"Sodium nitrite\",\n      \"smiles\": \"[Na+].[O-]N=O\",\n      \"formula\": \"NaNO2\",\n      \"reason\": \"Releases nitrogen oxides upon heating, used in foaming.\"\n    },\n    {\n      \"name\": \"Potassium bicarbonate\",\n      \"smiles\": \"[K+].[O-]C(=O)O\",\n      \"formula\": \"KHCO3\",\n      \"reason\": \"Releases CO2 upon heating, used as a foaming agent.\"\n    },\n    {\n      \"name\": \"Potassium carbonate\",\n      \"smiles\": \"[K+].[O-]C(=O)[O-].[K+]\",\n      \"formula\": \"K2CO3\",\n      \"reason\": \"Releases CO2 upon reaction with acids, used in foaming.\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate hydrate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=NNC(=O)[O-].[Na+].O\",\n      \"formula\": \"Na2C2N4O4·H2O\",\n      \"reason\": \"Hydrated form releasing nitrogen gas upon decomposition.\"\n    },\n    {\n      \"name\": \"1,1'-Azobis(cyclohexane-1-carbonitrile)\",\n      \"smiles\": \"N#CC1CCCCC1N=NNC2CCCCC2C#N\",\n      \"formula\": \"C14H20N4\",\n      \"reason\": \"Decomposes thermally to release nitrogen gas for foaming.\"\n    },\n    {\n      \"name\": \"Sodium perborate\",\n      \"smiles\": \"[Na+].[O-]B1OOO1\",\n      \"formula\": \"NaBO3\",\n      \"reason\": \"Releases oxygen upon decomposition, used as a foaming agent.\"\n    },\n    {\n      \"name\": \"Ammonium bicarbonate\",\n      \"smiles\": \"[NH4+].[O-]C(=O)O\",\n      \"formula\": \"NH4HCO3\",\n      \"reason\": \"Decomposes to release CO2 and NH3 gases for foaming.\"\n    },\n    {\n      \"name\": \"Ammonium carbonate\",\n      \"smiles\": \"[NH4+].[O-]C(=O)[O-].[NH4+]\",\n      \"formula\": \"NH4)2CO3\",\n      \"reason\": \"Releases CO2 and NH3 gases upon heating, used in foaming.\"\n    },\n    {\n      \"name\": \"Sodium azide hydrate\",\n      \"smiles\": \"[Na+].[N-]=[N+]=[N-].O\",\n      \"formula\": \"NaN3·H2O\",\n      \"reason\": \"Hydrated form releasing nitrogen gas upon decomposition.\"\n    },\n    {\n      \"name\": \"1,1'-Azobis(1-cyclohexanecarbonitrile)\",\n      \"smiles\": \"N#CC1CCCCC1N=NNC2CCCCC2C#N\",\n      \"formula\": \"C14H20N4\",\n      \"reason\": \"Thermal decomposition releases nitrogen gas for foaming.\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate dihydrate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=NNC(=O)[O-].[Na+].O.O\",\n      \"formula\": \"Na2C2N4O4·2H2O\",\n      \"reason\": \"Hydrated form releasing nitrogen gas upon decomposition.\"\n    },\n    {\n      \"name\": \"1,1'-Azobis(1-methylhydrazine)\",\n      \"smiles\": \"CNNC=NNCN\",\n      \"formula\": \"C2H8N6\",\n      \"reason\": \"Decomposes to release nitrogen gas used as foaming agent.\"\n    },\n    {\n      \"name\": \"Sodium peroxydisulfate\",\n      \"smiles\": \"[Na+].[O-]S(=O)(=O)OS(=O)(=O)[O-].[Na+]\",\n      \"formula\": \"Na2S2O8\",\n      \"reason\": \"Releases oxygen radicals upon decomposition, used in foaming.\"\n    },\n    {\n      \"name\": \"Potassium peroxydisulfate\",\n      \"smiles\": \"[K+].[O-]S(=O)(=O)OS(=O)(=O)[O-].[K+]\",\n      \"formula\": \"K2S2O8\",\n      \"reason\": \"Releases oxygen radicals upon decomposition, used in foaming.\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate monohydrate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=NNC(=O)[O-].[Na+].O\",\n      \"formula\": \"Na2C2N4O4·H2O\",\n      \"reason\": \"Hydrated form releasing nitrogen gas upon decomposition.\"\n    },\n    {\n      \"name\": \"1,1'-Azobis(1-cyclopentanecarbonitrile)\",\n      \"smiles\": \"N#CC1CCCC1N=NNC2CCCC2C#N\",\n      \"formula\": \"C12H16N4\",\n      \"reason\": \"Thermal decomposition releases nitrogen gas for foaming.\"\n    }\n  ]\n}\n```",
+  "rows": [
+    {
+      "name": "Azodicarbonamide",
+      "smiles": "C(=O)(N=N)NNC(=O)N",
+      "formula": "C2H4N4O2",
+      "reason": "Widely used chemical blowing agent that decomposes to release nitrogen gas."
+    },
+    {
+      "name": "Sodium bicarbonate",
+      "smiles": "[Na+].[O-]C(=O)O",
+      "formula": "NaHCO3",
+      "reason": "Decomposes upon heating to release CO2, used as a foaming agent."
+    },
+    {
+      "name": "Azobis(isobutyronitrile)",
+      "smiles": "CC(C)(C)C(=N)N=NNC(=N)C(C)(C)C",
+      "formula": "C8H12N4",
+      "reason": "Thermal decomposition releases nitrogen gas, used as a foaming agent."
+    },
+    {
+      "name": "Hydrazine hydrate",
+      "smiles": "NN",
+      "formula": "N2H4",
+      "reason": "Decomposes to release nitrogen gas, used in foam production."
+    },
+    {
+      "name": "Sodium azide",
+      "smiles": "[Na+].[N-]=[N+]=[N-]",
+      "formula": "NaN3",
+      "reason": "Decomposes explosively to release nitrogen gas for foaming."
+    },
+    {
+      "name": "Carbamide peroxide",
+      "smiles": "C(N)(=O)O[O]",
+      "formula": "CH6N2O3",
+      "reason": "Decomposes to release oxygen gas, used as a foaming agent."
+    },
+    {
+      "name": "Sodium percarbonate",
+      "smiles": "[Na+].[Na+].[O-]C(=O)OO[O-]",
+      "formula": "2Na2CO3·3H2O2",
+      "reason": "Releases oxygen upon decomposition, used in foaming."
+    },
+    {
+      "name": "Hydrogen peroxide",
+      "smiles": "OO",
+      "formula": "H2O2",
+      "reason": "Decomposes to release oxygen gas, used as a foaming agent."
+    },
+    {
+      "name": "Sodium carbonate",
+      "smiles": "[Na+].[O-]C(=O)[O-].[Na+]",
+      "formula": "Na2CO3",
+      "reason": "Releases CO2 upon reaction with acids, used in foaming."
+    },
+    {
+      "name": "Calcium carbonate",
+      "smiles": "[Ca+2].[O-]C(=O)[O-]",
+      "formula": "CaCO3",
+      "reason": "Decomposes upon heating to release CO2 for foaming."
+    },
+    {
+      "name": "Urea",
+      "smiles": "NC(=O)N",
+      "formula": "CH4N2O",
+      "reason": "Decomposes to release gases used in foam production."
+    },
+    {
+      "name": "N,N'-Dimethyl-N,N'-dinitroso-1,4-phenylenediamine",
+      "smiles": "CN(C)c1ccc(N=O)cc1N=O",
+      "formula": "C8H10N4O2",
+      "reason": "Nitroso compound releasing nitrogen gas upon decomposition."
+    },
+    {
+      "name": "Sodium azodicarboxylate",
+      "smiles": "[Na+].[O-]C(=O)N=NNC(=O)[O-].[Na+]",
+      "formula": "Na2C2N4O4",
+      "reason": "Decomposes to release nitrogen gas for foaming."
+    },
+    {
+      "name": "1,1'-Azobis(cyclohexanecarbonitrile)",
+      "smiles": "N#CC1CCCCC1N=NNC2CCCCC2C#N",
+      "formula": "C14H20N4",
+      "reason": "Thermal decomposition releases nitrogen gas used in foaming."
+    },
+    {
+      "name": "Sodium nitrite",
+      "smiles": "[Na+].[O-]N=O",
+      "formula": "NaNO2",
+      "reason": "Releases nitrogen oxides upon heating, used in foaming."
+    },
+    {
+      "name": "Potassium bicarbonate",
+      "smiles": "[K+].[O-]C(=O)O",
+      "formula": "KHCO3",
+      "reason": "Releases CO2 upon heating, used as a foaming agent."
+    },
+    {
+      "name": "Potassium carbonate",
+      "smiles": "[K+].[O-]C(=O)[O-].[K+]",
+      "formula": "K2CO3",
+      "reason": "Releases CO2 upon reaction with acids, used in foaming."
+    },
+    {
+      "name": "Sodium azodicarboxylate hydrate",
+      "smiles": "[Na+].[O-]C(=O)N=NNC(=O)[O-].[Na+].O",
+      "formula": "Na2C2N4O4·H2O",
+      "reason": "Hydrated form releasing nitrogen gas upon decomposition."
+    },
+    {
+      "name": "1,1'-Azobis(cyclohexane-1-carbonitrile)",
+      "smiles": "N#CC1CCCCC1N=NNC2CCCCC2C#N",
+      "formula": "C14H20N4",
+      "reason": "Decomposes thermally to release nitrogen gas for foaming."
+    },
+    {
+      "name": "Sodium perborate",
+      "smiles": "[Na+].[O-]B1OOO1",
+      "formula": "NaBO3",
+      "reason": "Releases oxygen upon decomposition, used as a foaming agent."
+    },
+    {
+      "name": "Ammonium bicarbonate",
+      "smiles": "[NH4+].[O-]C(=O)O",
+      "formula": "NH4HCO3",
+      "reason": "Decomposes to release CO2 and NH3 gases for foaming."
+    },
+    {
+      "name": "Ammonium carbonate",
+      "smiles": "[NH4+].[O-]C(=O)[O-].[NH4+]",
+      "formula": "NH4)2CO3",
+      "reason": "Releases CO2 and NH3 gases upon heating, used in foaming."
+    },
+    {
+      "name": "Sodium azide hydrate",
+      "smiles": "[Na+].[N-]=[N+]=[N-].O",
+      "formula": "NaN3·H2O",
+      "reason": "Hydrated form releasing nitrogen gas upon decomposition."
+    },
+    {
+      "name": "1,1'-Azobis(1-cyclohexanecarbonitrile)",
+      "smiles": "N#CC1CCCCC1N=NNC2CCCCC2C#N",
+      "formula": "C14H20N4",
+      "reason": "Thermal decomposition releases nitrogen gas for foaming."
+    },
+    {
+      "name": "Sodium azodicarboxylate dihydrate",
+      "smiles": "[Na+].[O-]C(=O)N=NNC(=O)[O-].[Na+].O.O",
+      "formula": "Na2C2N4O4·2H2O",
+      "reason": "Hydrated form releasing nitrogen gas upon decomposition."
+    },
+    {
+      "name": "1,1'-Azobis(1-methylhydrazine)",
+      "smiles": "CNNC=NNCN",
+      "formula": "C2H8N6",
+      "reason": "Decomposes to release nitrogen gas used as foaming agent."
+    },
+    {
+      "name": "Sodium peroxydisulfate",
+      "smiles": "[Na+].[O-]S(=O)(=O)OS(=O)(=O)[O-].[Na+]",
+      "formula": "Na2S2O8",
+      "reason": "Releases oxygen radicals upon decomposition, used in foaming."
+    },
+    {
+      "name": "Potassium peroxydisulfate",
+      "smiles": "[K+].[O-]S(=O)(=O)OS(=O)(=O)[O-].[K+]",
+      "formula": "K2S2O8",
+      "reason": "Releases oxygen radicals upon decomposition, used in foaming."
+    },
+    {
+      "name": "Sodium azodicarboxylate monohydrate",
+      "smiles": "[Na+].[O-]C(=O)N=NNC(=O)[O-].[Na+].O",
+      "formula": "Na2C2N4O4·H2O",
+      "reason": "Hydrated form releasing nitrogen gas upon decomposition."
+    },
+    {
+      "name": "1,1'-Azobis(1-cyclopentanecarbonitrile)",
+      "smiles": "N#CC1CCCC1N=NNC2CCCC2C#N",
+      "formula": "C12H16N4",
+      "reason": "Thermal decomposition releases nitrogen gas for foaming."
+    }
+  ]
+}

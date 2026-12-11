@@ -1,0 +1,132 @@
+{
+  "batch": 11,
+  "raw": "```json\n{\n  \"molecules\": [\n    {\n      \"name\": \"Eugenol\",\n      \"smiles\": \"COc1cc(O)cc=C1CC=C\",\n      \"formula\": \"C10H12O2\",\n      \"reason\": \"A major bioactive phenolic compound found in clove spice\"\n    },\n    {\n      \"name\": \"Cinnamaldehyde\",\n      \"smiles\": \"O=CC=CC1=CC=CC=C1\",\n      \"formula\": \"C9H8O\",\n      \"reason\": \"Principal bioactive aromatic aldehyde in cinnamon bark\"\n    },\n    {\n      \"name\": \"Capsaicin\",\n      \"smiles\": \"CC(C)CCCC(C)C1=CC=C(C=C1)OC(=O)NC2=CC=CC=C2\",\n      \"formula\": \"C18H27NO3\",\n      \"reason\": \"Active pungent constituent of chili peppers\"\n    },\n    {\n      \"name\": \"Piperine\",\n      \"smiles\": \"COC(=O)CCC/C=C/C1=CC=CC=C1N=CC=CC2=CC=CC=C2\",\n      \"formula\": \"C17H19NO3\",\n      \"reason\": \"Bioactive alkaloid from black pepper\"\n    },\n    {\n      \"name\": \"Thymol\",\n      \"smiles\": \"CC1=CC(=C(C=C1)O)C\",\n      \"formula\": \"C10H14O\",\n      \"reason\": \"Phenolic compound responsible for thyme’s aroma and activity\"\n    },\n    {\n      \"name\": \"Carvacrol\",\n      \"smiles\": \"CC1=CC(=CC=C1O)C\",\n      \"formula\": \"C10H14O\",\n      \"reason\": \"Isomer of thymol, found in oregano with antimicrobial properties\"\n    },\n    {\n      \"name\": \"Anethole\",\n      \"smiles\": \"C=CC1=CC=C(OC)C=C1\",\n      \"formula\": \"C10H12O\",\n      \"reason\": \"Sweet-smelling phenylpropene from anise and fennel\"\n    },\n    {\n      \"name\": \"Safrole\",\n      \"smiles\": \"COC1=CC=CC2=C1OCC2\",\n      \"formula\": \"C10H10O2\",\n      \"reason\": \"Phenylpropanoid occurring in sassafras and some spices\"\n    },\n    {\n      \"name\": \"Myristicin\",\n      \"smiles\": \"COC1=CC=C(CC=C)C2=CC=CC=C12\",\n      \"formula\": \"C11H12O3\",\n      \"reason\": \"Naturally occurring in nutmeg and parsley\"\n    },\n    {\n      \"name\": \"Zingerone\",\n      \"smiles\": \"COC1=CC=C(CC=O)C=C1\",\n      \"formula\": \"C11H14O3\",\n      \"reason\": \"Bioactive vanilloid compound in ginger\"\n    },\n    {\n      \"name\": \"Gingerol\",\n      \"smiles\": \"CC(C)CCC(C)C1=CC=C(C=C1)O\",\n      \"formula\": \"C17H26O4\",\n      \"reason\": \"Pungent bioactive compound from fresh ginger\"\n    },\n    {\n      \"name\": \"Carvone\",\n      \"smiles\": \"CC1=CC(=O)C=CC1\",\n      \"formula\": \"C10H14O\",\n      \"reason\": \"Monoterpene ketone present in caraway and dill\"\n    },\n    {\n      \"name\": \"Eucalyptol\",\n      \"smiles\": \"CC1CCC2C1CCC2O\",\n      \"formula\": \"C10H18O\",\n      \"reason\": \"Monoterpenoid ether from eucalyptus and spice plants\"\n    },\n    {\n      \"name\": \"Caryophyllene\",\n      \"smiles\": \"CC1=CCC2(CC1)C=CC=C2\",\n      \"formula\": \"C15H24\",\n      \"reason\": \"Sesquiterpene hydrocarbon present in black pepper and clove\"\n    },\n    {\n      \"name\": \"Linalool\",\n      \"smiles\": \"CC(C)CCC=C(C)O\",\n      \"formula\": \"C10H18O\",\n      \"reason\": \"Monoterpenoid alcohol in coriander and many spices\"\n    },\n    {\n      \"name\": \"Methyl salicylate\",\n      \"smiles\": \"COC(=O)C1=CC=CC=C1O\",\n      \"formula\": \"C8H8O3\",\n      \"reason\": \"Natural ester from wintergreen and some spice plants\"\n    },\n    {\n      \"name\": \"Alliin\",\n      \"smiles\": \"C(CC(=O)O)S(=O)C1=CN=C(N)N1\",\n      \"formula\": \"C6H11NO3S2\",\n      \"reason\": \"Sulfur-containing compound from fresh garlic\"\n    },\n    {\n      \"name\": \"Safranal\",\n      \"smiles\": \"CC=CC=CC=CC=CC=O\",\n      \"formula\": \"C10H14O\",\n      \"reason\": \"Aldehyde responsible for saffron aroma\"\n    },\n    {\n      \"name\": \"Curcumin\",\n      \"smiles\": \"COC1=CC=C(C=C1)C=CC(=O)CC(=O)C=CC2=CC=CC=C2OC\",\n      \"formula\": \"C21H20O6\",\n      \"reason\": \"Polyphenolic compound from turmeric\"\n    },\n    {\n      \"name\": \"Safrole\",\n      \"smiles\": \"COC1=CC=CC2=C1OCC2\",\n      \"formula\": \"C10H10O2\",\n      \"reason\": \"Phenylpropanoid found in sassafras and spices\"\n    },\n    {\n      \"name\": \"Piperitone\",\n      \"smiles\": \"CC1=CCC(=O)C(C)C1\",\n      \"formula\": \"C10H16O\",\n      \"reason\": \"Monoterpenoid ketone found in pepper and other spices\"\n    }\n  ]\n}\n```",
+  "rows": [
+    {
+      "name": "Eugenol",
+      "smiles": "COc1cc(O)cc=C1CC=C",
+      "formula": "C10H12O2",
+      "reason": "A major bioactive phenolic compound found in clove spice"
+    },
+    {
+      "name": "Cinnamaldehyde",
+      "smiles": "O=CC=CC1=CC=CC=C1",
+      "formula": "C9H8O",
+      "reason": "Principal bioactive aromatic aldehyde in cinnamon bark"
+    },
+    {
+      "name": "Capsaicin",
+      "smiles": "CC(C)CCCC(C)C1=CC=C(C=C1)OC(=O)NC2=CC=CC=C2",
+      "formula": "C18H27NO3",
+      "reason": "Active pungent constituent of chili peppers"
+    },
+    {
+      "name": "Piperine",
+      "smiles": "COC(=O)CCC/C=C/C1=CC=CC=C1N=CC=CC2=CC=CC=C2",
+      "formula": "C17H19NO3",
+      "reason": "Bioactive alkaloid from black pepper"
+    },
+    {
+      "name": "Thymol",
+      "smiles": "CC1=CC(=C(C=C1)O)C",
+      "formula": "C10H14O",
+      "reason": "Phenolic compound responsible for thyme’s aroma and activity"
+    },
+    {
+      "name": "Carvacrol",
+      "smiles": "CC1=CC(=CC=C1O)C",
+      "formula": "C10H14O",
+      "reason": "Isomer of thymol, found in oregano with antimicrobial properties"
+    },
+    {
+      "name": "Anethole",
+      "smiles": "C=CC1=CC=C(OC)C=C1",
+      "formula": "C10H12O",
+      "reason": "Sweet-smelling phenylpropene from anise and fennel"
+    },
+    {
+      "name": "Safrole",
+      "smiles": "COC1=CC=CC2=C1OCC2",
+      "formula": "C10H10O2",
+      "reason": "Phenylpropanoid occurring in sassafras and some spices"
+    },
+    {
+      "name": "Myristicin",
+      "smiles": "COC1=CC=C(CC=C)C2=CC=CC=C12",
+      "formula": "C11H12O3",
+      "reason": "Naturally occurring in nutmeg and parsley"
+    },
+    {
+      "name": "Zingerone",
+      "smiles": "COC1=CC=C(CC=O)C=C1",
+      "formula": "C11H14O3",
+      "reason": "Bioactive vanilloid compound in ginger"
+    },
+    {
+      "name": "Gingerol",
+      "smiles": "CC(C)CCC(C)C1=CC=C(C=C1)O",
+      "formula": "C17H26O4",
+      "reason": "Pungent bioactive compound from fresh ginger"
+    },
+    {
+      "name": "Carvone",
+      "smiles": "CC1=CC(=O)C=CC1",
+      "formula": "C10H14O",
+      "reason": "Monoterpene ketone present in caraway and dill"
+    },
+    {
+      "name": "Eucalyptol",
+      "smiles": "CC1CCC2C1CCC2O",
+      "formula": "C10H18O",
+      "reason": "Monoterpenoid ether from eucalyptus and spice plants"
+    },
+    {
+      "name": "Caryophyllene",
+      "smiles": "CC1=CCC2(CC1)C=CC=C2",
+      "formula": "C15H24",
+      "reason": "Sesquiterpene hydrocarbon present in black pepper and clove"
+    },
+    {
+      "name": "Linalool",
+      "smiles": "CC(C)CCC=C(C)O",
+      "formula": "C10H18O",
+      "reason": "Monoterpenoid alcohol in coriander and many spices"
+    },
+    {
+      "name": "Methyl salicylate",
+      "smiles": "COC(=O)C1=CC=CC=C1O",
+      "formula": "C8H8O3",
+      "reason": "Natural ester from wintergreen and some spice plants"
+    },
+    {
+      "name": "Alliin",
+      "smiles": "C(CC(=O)O)S(=O)C1=CN=C(N)N1",
+      "formula": "C6H11NO3S2",
+      "reason": "Sulfur-containing compound from fresh garlic"
+    },
+    {
+      "name": "Safranal",
+      "smiles": "CC=CC=CC=CC=CC=O",
+      "formula": "C10H14O",
+      "reason": "Aldehyde responsible for saffron aroma"
+    },
+    {
+      "name": "Curcumin",
+      "smiles": "COC1=CC=C(C=C1)C=CC(=O)CC(=O)C=CC2=CC=CC=C2OC",
+      "formula": "C21H20O6",
+      "reason": "Polyphenolic compound from turmeric"
+    },
+    {
+      "name": "Safrole",
+      "smiles": "COC1=CC=CC2=C1OCC2",
+      "formula": "C10H10O2",
+      "reason": "Phenylpropanoid found in sassafras and spices"
+    },
+    {
+      "name": "Piperitone",
+      "smiles": "CC1=CCC(=O)C(C)C1",
+      "formula": "C10H16O",
+      "reason": "Monoterpenoid ketone found in pepper and other spices"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "batch": 9,
+  "raw": "```json\n{\"molecules\":[{\"name\":\"Azodicarbonamide\",\"smiles\":\"O=C(N=NC(N)=O)N\",\"formula\":\"C2H4N4O2\",\"reason\":\"Common industrial chemical blowing agent for plastics and rubber\"},{\"name\":\"4,4'-Oxybis(benzenesulfonyl azide)\",\"smiles\":\"[N-]=[N+]=NS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)N=[N+]=[N-])cc2)cc1\",\"formula\":\"C12H8N6O5S2\",\"reason\":\"Aromatic sulfonyl azide used as a high-temperature foaming agent\"},{\"name\":\"N,N'-Dinitrosopentamethylenetetramine\",\"smiles\":\"O=NN1CN2CN(C1)CN(N=O)C2\",\"formula\":\"C5H10N6O2\",\"reason\":\"Nitroso compound widely used as a chemical foaming agent in rubber\"},{\"name\":\"2,2'-Azobis(2,4-dimethylvaleronitrile)\",\"smiles\":\"CC(C)CC(C)(C#N)N=NC(C)(C#N)CC(C)C\",\"formula\":\"C16H28N4\",\"reason\":\"Azo initiator used as a polymerization and foaming agent\"},{\"name\":\"Diisopropyl azodicarboxylate\",\"smiles\":\"CC(C)OC(=O)N=NC(=O)OC(C)C\",\"formula\":\"C8H14N2O4\",\"reason\":\"Azo compound employed as a chemical blowing agent\"},{\"name\":\"Diethyl azodicarboxylate\",\"smiles\":\"CCOC(=O)N=NC(=O)OCC\",\"formula\":\"C6H10N2O4\",\"reason\":\"Common azo ester used in foaming and chemical synthesis\"},{\"name\":\"1,1,1,2-Tetrafluoroethane\",\"smiles\":\"CC(F)(F)F.F\",\"formula\":\"C2H2F4\",\"reason\":\"Hydrofluorocarbon physical blowing agent (HFC-134a)\"},{\"name\":\"1,1,1,2,3,3,3-Heptafluoropropane\",\"smiles\":\"FC(F)(F)C(F)C(F)(F)F\",\"formula\":\"C3HF7\",\"reason\":\"HFC-227ea, used as a physical foaming agent in polymers\"},{\"name\":\"1,1,1,3,3-Pentafluorobutane\",\"smiles\":\"CC(F)(F)CC(F)(F)F\",\"formula\":\"C4H5F5\",\"reason\":\"HFC-365mfc, industrial physical blowing agent for polyurethane foams\"},{\"name\":\"Perfluorohexane\",\"smiles\":\"FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F\",\"formula\":\"C6F14\",\"reason\":\"Perfluorocarbon used as a specialty physical foaming agent\"}]}\n```",
+  "rows": [
+    {
+      "name": "Azodicarbonamide",
+      "smiles": "O=C(N=NC(N)=O)N",
+      "formula": "C2H4N4O2",
+      "reason": "Common industrial chemical blowing agent for plastics and rubber"
+    },
+    {
+      "name": "4,4'-Oxybis(benzenesulfonyl azide)",
+      "smiles": "[N-]=[N+]=NS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)N=[N+]=[N-])cc2)cc1",
+      "formula": "C12H8N6O5S2",
+      "reason": "Aromatic sulfonyl azide used as a high-temperature foaming agent"
+    },
+    {
+      "name": "N,N'-Dinitrosopentamethylenetetramine",
+      "smiles": "O=NN1CN2CN(C1)CN(N=O)C2",
+      "formula": "C5H10N6O2",
+      "reason": "Nitroso compound widely used as a chemical foaming agent in rubber"
+    },
+    {
+      "name": "2,2'-Azobis(2,4-dimethylvaleronitrile)",
+      "smiles": "CC(C)CC(C)(C#N)N=NC(C)(C#N)CC(C)C",
+      "formula": "C16H28N4",
+      "reason": "Azo initiator used as a polymerization and foaming agent"
+    },
+    {
+      "name": "Diisopropyl azodicarboxylate",
+      "smiles": "CC(C)OC(=O)N=NC(=O)OC(C)C",
+      "formula": "C8H14N2O4",
+      "reason": "Azo compound employed as a chemical blowing agent"
+    },
+    {
+      "name": "Diethyl azodicarboxylate",
+      "smiles": "CCOC(=O)N=NC(=O)OCC",
+      "formula": "C6H10N2O4",
+      "reason": "Common azo ester used in foaming and chemical synthesis"
+    },
+    {
+      "name": "1,1,1,2-Tetrafluoroethane",
+      "smiles": "CC(F)(F)F.F",
+      "formula": "C2H2F4",
+      "reason": "Hydrofluorocarbon physical blowing agent (HFC-134a)"
+    },
+    {
+      "name": "1,1,1,2,3,3,3-Heptafluoropropane",
+      "smiles": "FC(F)(F)C(F)C(F)(F)F",
+      "formula": "C3HF7",
+      "reason": "HFC-227ea, used as a physical foaming agent in polymers"
+    },
+    {
+      "name": "1,1,1,3,3-Pentafluorobutane",
+      "smiles": "CC(F)(F)CC(F)(F)F",
+      "formula": "C4H5F5",
+      "reason": "HFC-365mfc, industrial physical blowing agent for polyurethane foams"
+    },
+    {
+      "name": "Perfluorohexane",
+      "smiles": "FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "formula": "C6F14",
+      "reason": "Perfluorocarbon used as a specialty physical foaming agent"
+    }
+  ]
+}

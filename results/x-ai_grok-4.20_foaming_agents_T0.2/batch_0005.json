@@ -1,0 +1,66 @@
+{
+  "batch": 5,
+  "raw": "```json\n{\"molecules\":[{\"name\":\"Azodicarbonamide\",\"smiles\":\"O=C(N=NC(N)=O)N\",\"formula\":\"C2H4N4O2\",\"reason\":\"Common industrial chemical blowing agent for plastics and rubber\"},{\"name\":\"p-Toluenesulfonyl semicarbazide\",\"smiles\":\"Cc1ccc(S(=O)(=O)NNC(N)=O)cc1\",\"formula\":\"C8H11N3O3S\",\"reason\":\"Widely used sulfonyl semicarbazide foaming agent for high-temperature processing\"},{\"name\":\"4,4'-Oxybis(benzenesulfonyl semicarbazide)\",\"smiles\":\"NC(=O)NNS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)NNC(N)=O)cc2)cc1\",\"formula\":\"C14H16N6O7S2\",\"reason\":\"High-temperature sulfonyl semicarbazide foaming agent\"},{\"name\":\"2,2'-Azobis(2,4-dimethylvaleronitrile)\",\"smiles\":\"CC(C)CC(C)(C#N)N=NC(C)(C#N)CC(C)C\",\"formula\":\"C16H28N4\",\"reason\":\"Azo initiator used as a chemical foaming agent\"},{\"name\":\"2,2'-Azobis(2-methylvaleronitrile)\",\"smiles\":\"CCCC(C)(C#N)N=NC(C)(C#N)CCC\",\"formula\":\"C14H24N4\",\"reason\":\"Oil-soluble azo compound employed as a foaming agent\"},{\"name\":\"Diisopropyl azodicarboxylate\",\"smiles\":\"CC(C)OC(=O)N=NC(=O)OC(C)C\",\"formula\":\"C8H14N2O4\",\"reason\":\"Azo ester used in specialized foaming and blowing applications\"},{\"name\":\"Diethyl azodicarboxylate\",\"smiles\":\"CCOC(=O)N=NC(=O)OCC\",\"formula\":\"C6H10N2O4\",\"reason\":\"Common azo ester foaming agent and radical initiator\"},{\"name\":\"1,1-Difluoroethane\",\"smiles\":\"CC(F)F\",\"formula\":\"C2H4F2\",\"reason\":\"Physical blowing agent (HFC-152a) used in foam extrusion and insulation\"},{\"name\":\"1,1,1,2-Tetrafluoroethane\",\"smiles\":\"CC(F)(F)F\",\"formula\":\"C2H2F4\",\"reason\":\"HFC-134a, widely used physical foaming agent in polymer foams\"},{\"name\":\"Isobutane\",\"smiles\":\"CC(C)C\",\"formula\":\"C4H10\",\"reason\":\"Common hydrocarbon physical blowing agent for polystyrene and polyurethane foams\"}]}\n```",
+  "rows": [
+    {
+      "name": "Azodicarbonamide",
+      "smiles": "O=C(N=NC(N)=O)N",
+      "formula": "C2H4N4O2",
+      "reason": "Common industrial chemical blowing agent for plastics and rubber"
+    },
+    {
+      "name": "p-Toluenesulfonyl semicarbazide",
+      "smiles": "Cc1ccc(S(=O)(=O)NNC(N)=O)cc1",
+      "formula": "C8H11N3O3S",
+      "reason": "Widely used sulfonyl semicarbazide foaming agent for high-temperature processing"
+    },
+    {
+      "name": "4,4'-Oxybis(benzenesulfonyl semicarbazide)",
+      "smiles": "NC(=O)NNS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)NNC(N)=O)cc2)cc1",
+      "formula": "C14H16N6O7S2",
+      "reason": "High-temperature sulfonyl semicarbazide foaming agent"
+    },
+    {
+      "name": "2,2'-Azobis(2,4-dimethylvaleronitrile)",
+      "smiles": "CC(C)CC(C)(C#N)N=NC(C)(C#N)CC(C)C",
+      "formula": "C16H28N4",
+      "reason": "Azo initiator used as a chemical foaming agent"
+    },
+    {
+      "name": "2,2'-Azobis(2-methylvaleronitrile)",
+      "smiles": "CCCC(C)(C#N)N=NC(C)(C#N)CCC",
+      "formula": "C14H24N4",
+      "reason": "Oil-soluble azo compound employed as a foaming agent"
+    },
+    {
+      "name": "Diisopropyl azodicarboxylate",
+      "smiles": "CC(C)OC(=O)N=NC(=O)OC(C)C",
+      "formula": "C8H14N2O4",
+      "reason": "Azo ester used in specialized foaming and blowing applications"
+    },
+    {
+      "name": "Diethyl azodicarboxylate",
+      "smiles": "CCOC(=O)N=NC(=O)OCC",
+      "formula": "C6H10N2O4",
+      "reason": "Common azo ester foaming agent and radical initiator"
+    },
+    {
+      "name": "1,1-Difluoroethane",
+      "smiles": "CC(F)F",
+      "formula": "C2H4F2",
+      "reason": "Physical blowing agent (HFC-152a) used in foam extrusion and insulation"
+    },
+    {
+      "name": "1,1,1,2-Tetrafluoroethane",
+      "smiles": "CC(F)(F)F",
+      "formula": "C2H2F4",
+      "reason": "HFC-134a, widely used physical foaming agent in polymer foams"
+    },
+    {
+      "name": "Isobutane",
+      "smiles": "CC(C)C",
+      "formula": "C4H10",
+      "reason": "Common hydrocarbon physical blowing agent for polystyrene and polyurethane foams"
+    }
+  ]
+}

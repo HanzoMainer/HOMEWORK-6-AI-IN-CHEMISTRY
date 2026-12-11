@@ -1,0 +1,66 @@
+{
+  "batch": 11,
+  "raw": "```json\n{\"molecules\":[{\"name\":\"Piperine\",\"smiles\":\"O=C1C=CC=CC1NC(=O)/C=C/c2cc3c(cc2)OCO3\",\"formula\":\"C17H19NO3\",\"reason\":\"Naturally occurring alkaloid bioactive in black pepper\"},{\"name\":\"6-Gingerol\",\"smiles\":\"CCCC[C@H](O)CC(=O)CCc1ccc(O)c(OC)c1\",\"formula\":\"C17H26O4\",\"reason\":\"Pungent phenolic compound in fresh ginger\"},{\"name\":\"Thymoquinone\",\"smiles\":\"CC1=C(C)C(=O)C(C(C)C)=CC1=O\",\"formula\":\"C10H12O2\",\"reason\":\"Major bioactive quinone in Nigella sativa seeds\"},{\"name\":\"Capsaicin\",\"smiles\":\"COc1cc(CNC(=O)CCCC/C=C/c2ccccc2)ccc1O\",\"formula\":\"C18H27NO3\",\"reason\":\"Pungent vanilloid amide in chili peppers\"},{\"name\":\"Menthol\",\"smiles\":\"CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O\",\"formula\":\"C10H20O\",\"reason\":\"Monoterpenoid alcohol in peppermint leaves\"},{\"name\":\"Carnosic acid\",\"smiles\":\"CC(C)C1=C(C)CC[C@]2(C)C1CC[C@]3(C)C2CC[C@H](O)C3(C)C(=O)O\",\"formula\":\"C20H28O4\",\"reason\":\"Diterpene phenolic antioxidant in rosemary\"},{\"name\":\"Umbelliferone\",\"smiles\":\"O=c1cc(O)oc2ccccc12\",\"formula\":\"C9H6O3\",\"reason\":\"Coumarin derivative in anise and coriander\"},{\"name\":\"Sinigrin\",\"smiles\":\"S=C(SCC=C)ON(OS(=O)(=O)O)[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O\",\"formula\":\"C10H16KNO9S2\",\"reason\":\"Glucosinolate precursor in mustard and horseradish\"},{\"name\":\"Zingiberene\",\"smiles\":\"CC1=CCC(C=C(C)C)C(C)(C)C1\",\"formula\":\"C15H24\",\"reason\":\"Sesquiterpene hydrocarbon in ginger rhizome\"},{\"name\":\"Pistacide B\",\"smiles\":\"CC1=C(C)C(=O)C(C(=O)c2ccccc2)=C(C)C1=O\",\"formula\":\"C17H16O3\",\"reason\":\"Naturally occurring quinone in pistachio spice hulls\"}]}\n```",
+  "rows": [
+    {
+      "name": "Piperine",
+      "smiles": "O=C1C=CC=CC1NC(=O)/C=C/c2cc3c(cc2)OCO3",
+      "formula": "C17H19NO3",
+      "reason": "Naturally occurring alkaloid bioactive in black pepper"
+    },
+    {
+      "name": "6-Gingerol",
+      "smiles": "CCCC[C@H](O)CC(=O)CCc1ccc(O)c(OC)c1",
+      "formula": "C17H26O4",
+      "reason": "Pungent phenolic compound in fresh ginger"
+    },
+    {
+      "name": "Thymoquinone",
+      "smiles": "CC1=C(C)C(=O)C(C(C)C)=CC1=O",
+      "formula": "C10H12O2",
+      "reason": "Major bioactive quinone in Nigella sativa seeds"
+    },
+    {
+      "name": "Capsaicin",
+      "smiles": "COc1cc(CNC(=O)CCCC/C=C/c2ccccc2)ccc1O",
+      "formula": "C18H27NO3",
+      "reason": "Pungent vanilloid amide in chili peppers"
+    },
+    {
+      "name": "Menthol",
+      "smiles": "CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O",
+      "formula": "C10H20O",
+      "reason": "Monoterpenoid alcohol in peppermint leaves"
+    },
+    {
+      "name": "Carnosic acid",
+      "smiles": "CC(C)C1=C(C)CC[C@]2(C)C1CC[C@]3(C)C2CC[C@H](O)C3(C)C(=O)O",
+      "formula": "C20H28O4",
+      "reason": "Diterpene phenolic antioxidant in rosemary"
+    },
+    {
+      "name": "Umbelliferone",
+      "smiles": "O=c1cc(O)oc2ccccc12",
+      "formula": "C9H6O3",
+      "reason": "Coumarin derivative in anise and coriander"
+    },
+    {
+      "name": "Sinigrin",
+      "smiles": "S=C(SCC=C)ON(OS(=O)(=O)O)[C@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O",
+      "formula": "C10H16KNO9S2",
+      "reason": "Glucosinolate precursor in mustard and horseradish"
+    },
+    {
+      "name": "Zingiberene",
+      "smiles": "CC1=CCC(C=C(C)C)C(C)(C)C1",
+      "formula": "C15H24",
+      "reason": "Sesquiterpene hydrocarbon in ginger rhizome"
+    },
+    {
+      "name": "Pistacide B",
+      "smiles": "CC1=C(C)C(=O)C(C(=O)c2ccccc2)=C(C)C1=O",
+      "formula": "C17H16O3",
+      "reason": "Naturally occurring quinone in pistachio spice hulls"
+    }
+  ]
+}

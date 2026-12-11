@@ -1,0 +1,66 @@
+{
+  "batch": 6,
+  "raw": "```json\n{\"molecules\":[{\"name\":\"Piperine\",\"smiles\":\"O=C1C=CCCN1/C=C/c2cc3c(cc2OC)OCO3\",\"formula\":\"C17H19NO3\",\"reason\":\"major bioactive alkaloid in black pepper\"},{\"name\":\"Gingerol\",\"smiles\":\"COc1cc(C[C@H](O)CC(=O)CCCCC)ccc1O\",\"formula\":\"C17H26O4\",\"reason\":\"principal pungent compound in ginger\"},{\"name\":\"Capsaicin\",\"smiles\":\"COc1cc(CNC(=O)CCCC/C=C/c2ccccc2)ccc1O\",\"formula\":\"C18H27NO3\",\"reason\":\"primary pungent vanilloid in chili peppers\"},{\"name\":\"Thymol\",\"smiles\":\"Cc1cc(C(C)C)c(O)cc1\",\"formula\":\"C10H14O\",\"reason\":\"phenolic monoterpene in thyme and oregano\"},{\"name\":\"Menthol\",\"smiles\":\"CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O\",\"formula\":\"C10H20O\",\"reason\":\"major monoterpene alcohol in peppermint\"},{\"name\":\"6-Gingerol\",\"smiles\":\"COc1cc(C[C@@H](O)CC(=O)CCCCCC)ccc1O\",\"formula\":\"C17H26O4\",\"reason\":\"signature bioactive in fresh ginger rhizome\"},{\"name\":\"Crocin\",\"smiles\":\"OC[C@H]1O[C@@H](O[C@H]2[C@H](O[C@H](O[C@@H]3C(C)=CC=C(C=CC=C(C)C=CC=C(C)C(=O)O[C@H]4[C@H](O)[C@@H](O)[C@H](O[C@H]5[C@H](O)[C@@H](O)[C@H](O)O[C@@H]5CO)O[C@@H]4CO)O[C@@H]3CO)O[C@H](CO)[C@@H]2O)[C@@H](O)[C@@H]1O\",\"formula\":\"C44H64O24\",\"reason\":\"water-soluble carotenoid glycoside in saffron\"},{\"name\":\"Pistacide A\",\"smiles\":\"COc1cc(CC=C)cc(OC)c1OC\",\"formula\":\"C12H16O3\",\"reason\":\"naturally occurring phenylpropene in mace and nutmeg\"},{\"name\":\"Sinigrin\",\"smiles\":\"S=C=NC[C@H](OS(=O)(=O)O[C@H]1[C@H](O)[C@@H](O)[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@@H]1O)C\",\"formula\":\"C10H16KNO9S2\",\"reason\":\"glucosinolate precursor in mustard and horseradish\"},{\"name\":\"Umbelliferone\",\"smiles\":\"O=c1cc(O)c2ccccc2o1\",\"formula\":\"C9H6O3\",\"reason\":\"coumarin found in anise, fennel and coriander\"}]}\n```",
+  "rows": [
+    {
+      "name": "Piperine",
+      "smiles": "O=C1C=CCCN1/C=C/c2cc3c(cc2OC)OCO3",
+      "formula": "C17H19NO3",
+      "reason": "major bioactive alkaloid in black pepper"
+    },
+    {
+      "name": "Gingerol",
+      "smiles": "COc1cc(C[C@H](O)CC(=O)CCCCC)ccc1O",
+      "formula": "C17H26O4",
+      "reason": "principal pungent compound in ginger"
+    },
+    {
+      "name": "Capsaicin",
+      "smiles": "COc1cc(CNC(=O)CCCC/C=C/c2ccccc2)ccc1O",
+      "formula": "C18H27NO3",
+      "reason": "primary pungent vanilloid in chili peppers"
+    },
+    {
+      "name": "Thymol",
+      "smiles": "Cc1cc(C(C)C)c(O)cc1",
+      "formula": "C10H14O",
+      "reason": "phenolic monoterpene in thyme and oregano"
+    },
+    {
+      "name": "Menthol",
+      "smiles": "CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O",
+      "formula": "C10H20O",
+      "reason": "major monoterpene alcohol in peppermint"
+    },
+    {
+      "name": "6-Gingerol",
+      "smiles": "COc1cc(C[C@@H](O)CC(=O)CCCCCC)ccc1O",
+      "formula": "C17H26O4",
+      "reason": "signature bioactive in fresh ginger rhizome"
+    },
+    {
+      "name": "Crocin",
+      "smiles": "OC[C@H]1O[C@@H](O[C@H]2[C@H](O[C@H](O[C@@H]3C(C)=CC=C(C=CC=C(C)C=CC=C(C)C(=O)O[C@H]4[C@H](O)[C@@H](O)[C@H](O[C@H]5[C@H](O)[C@@H](O)[C@H](O)O[C@@H]5CO)O[C@@H]4CO)O[C@@H]3CO)O[C@H](CO)[C@@H]2O)[C@@H](O)[C@@H]1O",
+      "formula": "C44H64O24",
+      "reason": "water-soluble carotenoid glycoside in saffron"
+    },
+    {
+      "name": "Pistacide A",
+      "smiles": "COc1cc(CC=C)cc(OC)c1OC",
+      "formula": "C12H16O3",
+      "reason": "naturally occurring phenylpropene in mace and nutmeg"
+    },
+    {
+      "name": "Sinigrin",
+      "smiles": "S=C=NC[C@H](OS(=O)(=O)O[C@H]1[C@H](O)[C@@H](O)[C@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](O)O[C@@H]2CO)[C@@H]1O)C",
+      "formula": "C10H16KNO9S2",
+      "reason": "glucosinolate precursor in mustard and horseradish"
+    },
+    {
+      "name": "Umbelliferone",
+      "smiles": "O=c1cc(O)c2ccccc2o1",
+      "formula": "C9H6O3",
+      "reason": "coumarin found in anise, fennel and coriander"
+    }
+  ]
+}

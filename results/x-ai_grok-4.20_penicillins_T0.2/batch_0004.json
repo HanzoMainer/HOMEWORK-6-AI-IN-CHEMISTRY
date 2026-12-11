@@ -1,0 +1,174 @@
+{
+  "batch": 4,
+  "raw": "```json\n{\"molecules\":[{\"name\":\"Penicillin G\",\"smiles\":\"O=C(O)[C@@H]1N2C(=O)[C@@H](NC(=O)Cc3ccccc3)[C@H]2SC1(C)C\",\"formula\":\"C16H18N2O4S\",\"reason\":\"Natural penicillin-class antibiotic, benzylpenicillin\"},{\"name\":\"Penicillin V\",\"smiles\":\"O=C(O)[C@@H]1N2C(=O)[C@@H](NC(=O)COc3ccccc3)[C@H]2SC1(C)C\",\"formula\":\"C16H18N2O5S\",\"reason\":\"Phenoxymethylpenicillin, orally active penicillin\"},{\"name\":\"Ampicillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C16H19N3O4S\",\"reason\":\"Aminopenicillin with broad-spectrum activity\"},{\"name\":\"Amoxicillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C16H19N3O5S\",\"reason\":\"Widely used aminopenicillin antibiotic\"},{\"name\":\"Oxacillin\",\"smiles\":\"COc1ccccc1C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O\",\"formula\":\"C19H19N3O5S\",\"reason\":\"Penicillinase-resistant penicillin\"},{\"name\":\"Cloxacillin\",\"smiles\":\"Cc1onc(-c2ccccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C19H18ClN3O5S\",\"reason\":\"Penicillinase-resistant isoxazolyl penicillin\"},{\"name\":\"Dicloxacillin\",\"smiles\":\"Cc1onc(-c2c(Cl)cccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C19H17Cl2N3O5S\",\"reason\":\"Penicillinase-resistant penicillin\"},{\"name\":\"Nafcillin\",\"smiles\":\"CCOc1cccc2c1c(C(=O)N[C@@H]1C(=O)N3[C@@H]1SC(C)(C)[C@@H]3C(=O)O)ccc2\",\"formula\":\"C21H22N2O5S\",\"reason\":\"Penicillinase-resistant penicillin\"},{\"name\":\"Carbenicillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)C(C(=O)O)c3ccccc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C17H18N2O6S\",\"reason\":\"Carboxypenicillin with antipseudomonal activity\"},{\"name\":\"Ticarcillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)C(C(=O)O)c3ccsc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C15H16N2O6S2\",\"reason\":\"Carboxypenicillin used against Gram-negative bacteria\"},{\"name\":\"Piperacillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N3CCN(C)C(=O)C3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C23H27N5O7S\",\"reason\":\"Ureidopenicillin with broad-spectrum activity\"},{\"name\":\"Mezlocillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N3CCN(S(=O)(=O)C)C(=O)C3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C21H25N5O8S2\",\"reason\":\"Ureidopenicillin antibiotic\"},{\"name\":\"Azlocillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N3CCNC(=O)C3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C20H23N5O6S\",\"reason\":\"Ureidopenicillin with antipseudomonal properties\"},{\"name\":\"Phenethicillin\",\"smiles\":\"CC(Oc1ccccc1)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C17H20N2O5S\",\"reason\":\"Semisynthetic oral penicillin, phenoxyethyl penicillin\"},{\"name\":\"Benzathine Penicillin G\",\"smiles\":\"O=C(O)[C@@H]1N2C(=O)[C@@H](NC(=O)Cc3ccccc3)[C@H]2SC1(C)C\",\"formula\":\"C16H18N2O4S\",\"reason\":\"Long-acting form of benzylpenicillin (single-compound SMILES used)\"},{\"name\":\"Flucloxacillin\",\"smiles\":\"Cc1onc(-c2c(F)cccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C19H17ClFN3O5S\",\"reason\":\"Penicillinase-resistant isoxazolyl penicillin\"},{\"name\":\"Temocillin\",\"smiles\":\"CO[C@@]1(NC(=O)Cc2ccccc2)C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O\",\"formula\":\"C16H18N2O5S\",\"reason\":\"6α-methoxy penicillin derivative with β-lactamase stability\"},{\"name\":\"Hetacillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](N3C(=O)C(C)(C)N3c4ccccc4)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C19H23N3O4S\",\"reason\":\"Prodrug of ampicillin, experimental penicillin derivative\"},{\"name\":\"Epicillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)C3(N)CCCCC3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C16H23N3O4S\",\"reason\":\"Aminopenicillin analog of ampicillin, documented experimental\"},{\"name\":\"Apalcillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)c3c(N4CCN(C)CC4)c(=O)c5ccccc5n3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C25H27N5O5S\",\"reason\":\"Acylaminopenicillin with antipseudomonal activity\"},{\"name\":\"Fuzlocillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N3CCN(C(=O)c4ccccc4)C(=O)C3=O)c5ccccc5)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C27H27N5O7S\",\"reason\":\"Ureidopenicillin, documented experimental compound\"},{\"name\":\"Sulbenicillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)C(c3ccccc3)S(=O)(=O)O)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C16H18N2O7S2\",\"reason\":\"Sulfopenicillin antibiotic used in Japan\"},{\"name\":\"Piridicillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)c3c(C)nc4n3CCCC4)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C18H22N4O4S\",\"reason\":\"Documented experimental pyridyl penicillin\"},{\"name\":\"Cyclacillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)C3(N)CCCCC3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C15H23N3O4S\",\"reason\":\"Aminocyclohexyl penicillin, semisynthetic penicillin\"},{\"name\":\"Penamecillin\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)OCOC(=O)c4ccccc4\",\"formula\":\"C24H24N2O6S\",\"reason\":\"Penamecillin, acetoxymethyl ester prodrug of benzylpenicillin\"},{\"name\":\"Penicillin O\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCSC)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C13H20N2O4S2\",\"reason\":\"Allylmercaptomethylpenicillin, early penicillin variant\"},{\"name\":\"Penicillin S\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccccc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C17H20N2O4S\",\"reason\":\"Phenethylpenicillin, documented natural/semisynthetic penicillin\"},{\"name\":\"6-APA\",\"smiles\":\"CC1(C)S[C@@H]2[C@H](N)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C8H12N2O3S\",\"reason\":\"6-Aminopenicillanic acid, core structure of all penicillins, used experimentally\"}]}\n```",
+  "rows": [
+    {
+      "name": "Penicillin G",
+      "smiles": "O=C(O)[C@@H]1N2C(=O)[C@@H](NC(=O)Cc3ccccc3)[C@H]2SC1(C)C",
+      "formula": "C16H18N2O4S",
+      "reason": "Natural penicillin-class antibiotic, benzylpenicillin"
+    },
+    {
+      "name": "Penicillin V",
+      "smiles": "O=C(O)[C@@H]1N2C(=O)[C@@H](NC(=O)COc3ccccc3)[C@H]2SC1(C)C",
+      "formula": "C16H18N2O5S",
+      "reason": "Phenoxymethylpenicillin, orally active penicillin"
+    },
+    {
+      "name": "Ampicillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C16H19N3O4S",
+      "reason": "Aminopenicillin with broad-spectrum activity"
+    },
+    {
+      "name": "Amoxicillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C16H19N3O5S",
+      "reason": "Widely used aminopenicillin antibiotic"
+    },
+    {
+      "name": "Oxacillin",
+      "smiles": "COc1ccccc1C(=O)NC2C(=O)N3C2SC(C)(C)C3C(=O)O",
+      "formula": "C19H19N3O5S",
+      "reason": "Penicillinase-resistant penicillin"
+    },
+    {
+      "name": "Cloxacillin",
+      "smiles": "Cc1onc(-c2ccccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+      "formula": "C19H18ClN3O5S",
+      "reason": "Penicillinase-resistant isoxazolyl penicillin"
+    },
+    {
+      "name": "Dicloxacillin",
+      "smiles": "Cc1onc(-c2c(Cl)cccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+      "formula": "C19H17Cl2N3O5S",
+      "reason": "Penicillinase-resistant penicillin"
+    },
+    {
+      "name": "Nafcillin",
+      "smiles": "CCOc1cccc2c1c(C(=O)N[C@@H]1C(=O)N3[C@@H]1SC(C)(C)[C@@H]3C(=O)O)ccc2",
+      "formula": "C21H22N2O5S",
+      "reason": "Penicillinase-resistant penicillin"
+    },
+    {
+      "name": "Carbenicillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C(C(=O)O)c3ccccc3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C17H18N2O6S",
+      "reason": "Carboxypenicillin with antipseudomonal activity"
+    },
+    {
+      "name": "Ticarcillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C(C(=O)O)c3ccsc3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C15H16N2O6S2",
+      "reason": "Carboxypenicillin used against Gram-negative bacteria"
+    },
+    {
+      "name": "Piperacillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N3CCN(C)C(=O)C3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C23H27N5O7S",
+      "reason": "Ureidopenicillin with broad-spectrum activity"
+    },
+    {
+      "name": "Mezlocillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N3CCN(S(=O)(=O)C)C(=O)C3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C21H25N5O8S2",
+      "reason": "Ureidopenicillin antibiotic"
+    },
+    {
+      "name": "Azlocillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N3CCNC(=O)C3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C20H23N5O6S",
+      "reason": "Ureidopenicillin with antipseudomonal properties"
+    },
+    {
+      "name": "Phenethicillin",
+      "smiles": "CC(Oc1ccccc1)C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+      "formula": "C17H20N2O5S",
+      "reason": "Semisynthetic oral penicillin, phenoxyethyl penicillin"
+    },
+    {
+      "name": "Benzathine Penicillin G",
+      "smiles": "O=C(O)[C@@H]1N2C(=O)[C@@H](NC(=O)Cc3ccccc3)[C@H]2SC1(C)C",
+      "formula": "C16H18N2O4S",
+      "reason": "Long-acting form of benzylpenicillin (single-compound SMILES used)"
+    },
+    {
+      "name": "Flucloxacillin",
+      "smiles": "Cc1onc(-c2c(F)cccc2Cl)c1C(=O)N[C@@H]1C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+      "formula": "C19H17ClFN3O5S",
+      "reason": "Penicillinase-resistant isoxazolyl penicillin"
+    },
+    {
+      "name": "Temocillin",
+      "smiles": "CO[C@@]1(NC(=O)Cc2ccccc2)C(=O)N2[C@@H]1SC(C)(C)[C@@H]2C(=O)O",
+      "formula": "C16H18N2O5S",
+      "reason": "6α-methoxy penicillin derivative with β-lactamase stability"
+    },
+    {
+      "name": "Hetacillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](N3C(=O)C(C)(C)N3c4ccccc4)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C19H23N3O4S",
+      "reason": "Prodrug of ampicillin, experimental penicillin derivative"
+    },
+    {
+      "name": "Epicillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3(N)CCCCC3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C16H23N3O4S",
+      "reason": "Aminopenicillin analog of ampicillin, documented experimental"
+    },
+    {
+      "name": "Apalcillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)c3c(N4CCN(C)CC4)c(=O)c5ccccc5n3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C25H27N5O5S",
+      "reason": "Acylaminopenicillin with antipseudomonal activity"
+    },
+    {
+      "name": "Fuzlocillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)[C@H](N3CCN(C(=O)c4ccccc4)C(=O)C3=O)c5ccccc5)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C27H27N5O7S",
+      "reason": "Ureidopenicillin, documented experimental compound"
+    },
+    {
+      "name": "Sulbenicillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C(c3ccccc3)S(=O)(=O)O)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C16H18N2O7S2",
+      "reason": "Sulfopenicillin antibiotic used in Japan"
+    },
+    {
+      "name": "Piridicillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)c3c(C)nc4n3CCCC4)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C18H22N4O4S",
+      "reason": "Documented experimental pyridyl penicillin"
+    },
+    {
+      "name": "Cyclacillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C3(N)CCCCC3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C15H23N3O4S",
+      "reason": "Aminocyclohexyl penicillin, semisynthetic penicillin"
+    },
+    {
+      "name": "Penamecillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)Cc3ccccc3)C(=O)N2[C@H]1C(=O)OCOC(=O)c4ccccc4",
+      "formula": "C24H24N2O6S",
+      "reason": "Penamecillin, acetoxymethyl ester prodrug of benzylpenicillin"
+    },
+    {
+      "name": "Penicillin O",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCSC)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C13H20N2O4S2",
+      "reason": "Allylmercaptomethylpenicillin, early penicillin variant"
+    },
+    {
+      "name": "Penicillin S",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)CCc3ccccc3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C17H20N2O4S",
+      "reason": "Phenethylpenicillin, documented natural/semisynthetic penicillin"
+    },
+    {
+      "name": "6-APA",
+      "smiles": "CC1(C)S[C@@H]2[C@H](N)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C8H12N2O3S",
+      "reason": "6-Aminopenicillanic acid, core structure of all penicillins, used experimentally"
+    }
+  ]
+}

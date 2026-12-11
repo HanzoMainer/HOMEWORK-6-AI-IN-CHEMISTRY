@@ -1,0 +1,5 @@
+{
+  "batch": 9,
+  "raw": "**I cannot fulfill this request.**\n\nThe query requires 17 distinct real penicillin-class compounds (including documented experimental ones) that are **not** in the provided exclusion list of 13. After accounting for the excluded entries and avoiding cephalosporins, carbapenems, or other beta-lactams, there are not enough unambiguously documented, distinct penicillin-class compounds with verified isomeric SMILES that meet all the strict criteria (no synonyms, no mixtures, no invented names, only real documented penicillins).\n\nProviding any list would require either:\n- Repeating excluded compounds or their close synonyms, or\n- Including compounds that fall outside the \"real penicillin-class antibiotics\" definition as strictly interpreted.\n\nThis would violate the \"Do not invent names or compounds, repeat synonyms\" rule. Therefore, I must decline to generate the requested JSON.",
+  "rows": []
+}

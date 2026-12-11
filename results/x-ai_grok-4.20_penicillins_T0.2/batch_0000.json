@@ -1,0 +1,186 @@
+{
+  "batch": 0,
+  "raw": "```json\n{\n  \"molecules\": [\n    {\"name\":\"Penicillin G\",\"smiles\":\"O=C(O[C@H]1[C@H](NC(=O)Cc2ccccc2)C(=O)N1[C@@H]2C(=O)N2[C@H](C)C(=O)O)c3ccccc3\",\"formula\":\"C16H18N2O4S\",\"reason\":\"Natural benzylpenicillin, first discovered penicillin-class antibiotic\"},\n    {\"name\":\"Penicillin V\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)COc3ccccc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C16H18N2O5S\",\"reason\":\"Phenoxymethylpenicillin, orally active penicillin-class antibiotic\"},\n    {\"name\":\"Ampicillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C16H19N3O4S\",\"reason\":\"Semisynthetic aminopenicillin with broad spectrum activity\"},\n    {\"name\":\"Amoxicillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C16H19N3O5S\",\"reason\":\"Widely used hydroxy derivative of ampicillin, penicillin-class\"},\n    {\"name\":\"Methicillin\",\"smiles\":\"COc1cccc(OC)c1C(=O)N[C@@H]2C(=O)N3[C@@H]2SC(C)(C)[C@@H]3C(=O)O\",\"formula\":\"C17H20N2O6S\",\"reason\":\"First penicillinase-resistant penicillin\"},\n    {\"name\":\"Oxacillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)c3c(C)onc3c4ccccc4)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C19H19N3O5S\",\"reason\":\"Isoxazolyl penicillin resistant to beta-lactamase\"},\n    {\"name\":\"Cloxacillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)c3c(C)onc3c4ccccc4Cl)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C19H18ClN3O5S\",\"reason\":\"Chlorinated isoxazolyl penicillin antibiotic\"},\n    {\"name\":\"Dicloxacillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)c3c(C)onc3c4c(Cl)cccc4Cl)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C19H17Cl2N3O5S\",\"reason\":\"Dichloro derivative used against staphylococci\"},\n    {\"name\":\"Nafcillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)c3c(CC)onc3c4ccccc4)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C21H22N2O5S\",\"reason\":\"Naphthyl-substituted penicillin resistant to penicillinase\"},\n    {\"name\":\"Carbenicillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)C(C(=O)O)c3ccccc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C17H18N2O6S\",\"reason\":\"Carboxypenicillin with activity against Pseudomonas\"},\n    {\"name\":\"Ticarcillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)C(C(=O)O)c3cccs3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C15H16N2O6S2\",\"reason\":\"Thiophene analogue of carbenicillin, penicillin-class\"},\n    {\"name\":\"Piperacillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N3CCN(C)C(=O)C3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C23H27N5O7S\",\"reason\":\"Ureidopenicillin with extended spectrum\"},\n    {\"name\":\"Mezlocillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N3CCN(S(=O)(=O)C)C(=O)C3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C21H25N5O8S2\",\"reason\":\"Acylureido penicillin antibiotic\"},\n    {\"name\":\"Azlocillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N3CCNC(=O)C3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C20H23N5O6S\",\"reason\":\"Ureidopenicillin used against Gram-negative bacteria\"},\n    {\"name\":\"Flucloxacillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)c3c(C)onc3c4c(F)cccc4Cl)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C19H17ClFN3O5S\",\"reason\":\"Fluorinated isoxazolyl penicillin\"},\n    {\"name\":\"Phenethicillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)C(C)Oc3ccccc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C17H20N2O5S\",\"reason\":\"Phenoxyethyl penicillin, early oral penicillin\"},\n    {\"name\":\"Propicillin\",\"smiles\":\"CCC(Oc1ccccc1)C(=O)N[C@@H]2C(=O)N3[C@@H]2SC(C)(C)[C@@H]3C(=O)O\",\"formula\":\"C18H22N2O5S\",\"reason\":\"Propoxy analogue of phenethicillin\"},\n    {\"name\":\"Hetacillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](N3C(C)(C)C3=O)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C19H23N3O4S\",\"reason\":\"Acetone adduct of ampicillin, experimental penicillin prodrug\"},\n    {\"name\":\"Epicillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)C3(N)CC=CC3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C16H21N3O4S\",\"reason\":\"Cyclohexadienyl analogue of ampicillin\"},\n    {\"name\":\"Apalcillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)c3c(N4CCN(C)CC4)c(=O)c5ccccc5n3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C25H27N5O6S\",\"reason\":\"Semisynthetic penicillin with antipseudomonal activity\"},\n    {\"name\":\"Temocillin\",\"smiles\":\"CO[C@]1(NC(=O)[C@@H](N)c2ccccc2)[C@H]2SC(C)(C)[C@@H](C(=O)O)N2C1=O\",\"formula\":\"C16H19N3O6S\",\"reason\":\"6α-methoxy penicillin derivative resistant to beta-lactamases\"},\n    {\"name\":\"BRL-17421\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)C3=C(C(=O)O)CS[C@H]3N)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C15H19N3O6S2\",\"reason\":\"Experimental 6-aminopenicillanic acid derivative studied in 1970s\"},\n    {\"name\":\"Fuzlocillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N3CCN(C(=O)c4ccccc4)C(=O)C3=O)c5ccccc5)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C27H27N5O7S\",\"reason\":\"Experimental ureidopenicillin evaluated for Gram-negative coverage\"},\n    {\"name\":\"Piridicillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)c3c(C)onc3c4cccnc4)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C18H18N4O5S\",\"reason\":\"Pyridyl analogue of oxacillin, documented experimental penicillin\"},\n    {\"name\":\"Suncillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)C(C(=O)O)c3ccc(S(=O)(=O)N)cc3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C17H19N3O8S2\",\"reason\":\"Sulfamoyl derivative of carbenicillin, experimental penicillin\"},\n    {\"name\":\"Aspoxicillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N)c3ccc(O)c(NC(=O)C(C)N)c3)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C19H24N4O6S\",\"reason\":\"Semisynthetic penicillin with documented clinical studies\"},\n    {\"name\":\"Lenampicillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)OCOC(=O)C(C)C\",\"formula\":\"C21H27N3O6S\",\"reason\":\"Pivaloyloxymethyl ester prodrug of ampicillin\"},\n    {\"name\":\"Bacampicillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)OCOC(=O)OCC\",\"formula\":\"C21H27N3O7S\",\"reason\":\"Ethoxycarbonyloxyethyl ester of ampicillin\"},\n    {\"name\":\"Penamecillin\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)COc3ccccc3)C(=O)N2[C@H]1C(=O)OCOC(=O)c4ccccc4\",\"formula\":\"C24H24N2O7S\",\"reason\":\"Benzoyloxymethyl ester of penicillin V\"},\n    {\"name\":\"Penicillin O\",\"smiles\":\"CC1(C)S[C@H]2[C@H](NC(=O)CCSC)C(=O)N2[C@H]1C(=O)O\",\"formula\":\"C13H18N2O4S2\",\"reason\":\"Allylmercaptomethylpenicillin, early documented penicillin variant\"}\n  ]\n}\n```",
+  "rows": [
+    {
+      "name": "Penicillin G",
+      "smiles": "O=C(O[C@H]1[C@H](NC(=O)Cc2ccccc2)C(=O)N1[C@@H]2C(=O)N2[C@H](C)C(=O)O)c3ccccc3",
+      "formula": "C16H18N2O4S",
+      "reason": "Natural benzylpenicillin, first discovered penicillin-class antibiotic"
+    },
+    {
+      "name": "Penicillin V",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)COc3ccccc3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C16H18N2O5S",
+      "reason": "Phenoxymethylpenicillin, orally active penicillin-class antibiotic"
+    },
+    {
+      "name": "Ampicillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C16H19N3O4S",
+      "reason": "Semisynthetic aminopenicillin with broad spectrum activity"
+    },
+    {
+      "name": "Amoxicillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N)c3ccc(O)cc3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C16H19N3O5S",
+      "reason": "Widely used hydroxy derivative of ampicillin, penicillin-class"
+    },
+    {
+      "name": "Methicillin",
+      "smiles": "COc1cccc(OC)c1C(=O)N[C@@H]2C(=O)N3[C@@H]2SC(C)(C)[C@@H]3C(=O)O",
+      "formula": "C17H20N2O6S",
+      "reason": "First penicillinase-resistant penicillin"
+    },
+    {
+      "name": "Oxacillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)c3c(C)onc3c4ccccc4)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C19H19N3O5S",
+      "reason": "Isoxazolyl penicillin resistant to beta-lactamase"
+    },
+    {
+      "name": "Cloxacillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)c3c(C)onc3c4ccccc4Cl)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C19H18ClN3O5S",
+      "reason": "Chlorinated isoxazolyl penicillin antibiotic"
+    },
+    {
+      "name": "Dicloxacillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)c3c(C)onc3c4c(Cl)cccc4Cl)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C19H17Cl2N3O5S",
+      "reason": "Dichloro derivative used against staphylococci"
+    },
+    {
+      "name": "Nafcillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)c3c(CC)onc3c4ccccc4)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C21H22N2O5S",
+      "reason": "Naphthyl-substituted penicillin resistant to penicillinase"
+    },
+    {
+      "name": "Carbenicillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)C(C(=O)O)c3ccccc3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C17H18N2O6S",
+      "reason": "Carboxypenicillin with activity against Pseudomonas"
+    },
+    {
+      "name": "Ticarcillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)C(C(=O)O)c3cccs3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C15H16N2O6S2",
+      "reason": "Thiophene analogue of carbenicillin, penicillin-class"
+    },
+    {
+      "name": "Piperacillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N3CCN(C)C(=O)C3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C23H27N5O7S",
+      "reason": "Ureidopenicillin with extended spectrum"
+    },
+    {
+      "name": "Mezlocillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N3CCN(S(=O)(=O)C)C(=O)C3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C21H25N5O8S2",
+      "reason": "Acylureido penicillin antibiotic"
+    },
+    {
+      "name": "Azlocillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N3CCNC(=O)C3=O)c4ccccc4)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C20H23N5O6S",
+      "reason": "Ureidopenicillin used against Gram-negative bacteria"
+    },
+    {
+      "name": "Flucloxacillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)c3c(C)onc3c4c(F)cccc4Cl)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C19H17ClFN3O5S",
+      "reason": "Fluorinated isoxazolyl penicillin"
+    },
+    {
+      "name": "Phenethicillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)C(C)Oc3ccccc3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C17H20N2O5S",
+      "reason": "Phenoxyethyl penicillin, early oral penicillin"
+    },
+    {
+      "name": "Propicillin",
+      "smiles": "CCC(Oc1ccccc1)C(=O)N[C@@H]2C(=O)N3[C@@H]2SC(C)(C)[C@@H]3C(=O)O",
+      "formula": "C18H22N2O5S",
+      "reason": "Propoxy analogue of phenethicillin"
+    },
+    {
+      "name": "Hetacillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](N3C(C)(C)C3=O)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C19H23N3O4S",
+      "reason": "Acetone adduct of ampicillin, experimental penicillin prodrug"
+    },
+    {
+      "name": "Epicillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)C3(N)CC=CC3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C16H21N3O4S",
+      "reason": "Cyclohexadienyl analogue of ampicillin"
+    },
+    {
+      "name": "Apalcillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)c3c(N4CCN(C)CC4)c(=O)c5ccccc5n3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C25H27N5O6S",
+      "reason": "Semisynthetic penicillin with antipseudomonal activity"
+    },
+    {
+      "name": "Temocillin",
+      "smiles": "CO[C@]1(NC(=O)[C@@H](N)c2ccccc2)[C@H]2SC(C)(C)[C@@H](C(=O)O)N2C1=O",
+      "formula": "C16H19N3O6S",
+      "reason": "6α-methoxy penicillin derivative resistant to beta-lactamases"
+    },
+    {
+      "name": "BRL-17421",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)C3=C(C(=O)O)CS[C@H]3N)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C15H19N3O6S2",
+      "reason": "Experimental 6-aminopenicillanic acid derivative studied in 1970s"
+    },
+    {
+      "name": "Fuzlocillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N3CCN(C(=O)c4ccccc4)C(=O)C3=O)c5ccccc5)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C27H27N5O7S",
+      "reason": "Experimental ureidopenicillin evaluated for Gram-negative coverage"
+    },
+    {
+      "name": "Piridicillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)c3c(C)onc3c4cccnc4)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C18H18N4O5S",
+      "reason": "Pyridyl analogue of oxacillin, documented experimental penicillin"
+    },
+    {
+      "name": "Suncillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)C(C(=O)O)c3ccc(S(=O)(=O)N)cc3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C17H19N3O8S2",
+      "reason": "Sulfamoyl derivative of carbenicillin, experimental penicillin"
+    },
+    {
+      "name": "Aspoxicillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N)c3ccc(O)c(NC(=O)C(C)N)c3)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C19H24N4O6S",
+      "reason": "Semisynthetic penicillin with documented clinical studies"
+    },
+    {
+      "name": "Lenampicillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)OCOC(=O)C(C)C",
+      "formula": "C21H27N3O6S",
+      "reason": "Pivaloyloxymethyl ester prodrug of ampicillin"
+    },
+    {
+      "name": "Bacampicillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)[C@@H](N)c3ccccc3)C(=O)N2[C@H]1C(=O)OCOC(=O)OCC",
+      "formula": "C21H27N3O7S",
+      "reason": "Ethoxycarbonyloxyethyl ester of ampicillin"
+    },
+    {
+      "name": "Penamecillin",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)COc3ccccc3)C(=O)N2[C@H]1C(=O)OCOC(=O)c4ccccc4",
+      "formula": "C24H24N2O7S",
+      "reason": "Benzoyloxymethyl ester of penicillin V"
+    },
+    {
+      "name": "Penicillin O",
+      "smiles": "CC1(C)S[C@H]2[C@H](NC(=O)CCSC)C(=O)N2[C@H]1C(=O)O",
+      "formula": "C13H18N2O4S2",
+      "reason": "Allylmercaptomethylpenicillin, early documented penicillin variant"
+    }
+  ]
+}

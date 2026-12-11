@@ -1,0 +1,72 @@
+{
+  "batch": 5,
+  "raw": "```json\n{\"molecules\":[{\"name\":\"Piperine\",\"smiles\":\"O=C1C=CC=CC1NC(=O)/C=C/c2cc3c(cc2)OCO3\",\"formula\":\"C17H19NO3\",\"reason\":\"Naturally occurring alkaloid in black pepper responsible for pungency\"},{\"name\":\"6-Gingerol\",\"smiles\":\"COc1cc(C[C@H](O)CC(=O)CCCCCC)ccc1O\",\"formula\":\"C17H26O4\",\"reason\":\"Phenolic compound characteristic of fresh ginger rhizome\"},{\"name\":\"Thymoquinone\",\"smiles\":\"CC1=C(C)C(=O)C(=CC1)C(C)C\",\"formula\":\"C10H12O2\",\"reason\":\"Major bioactive quinone in Nigella sativa (black cumin) seeds\"},{\"name\":\"Capsaicin\",\"smiles\":\"COc1cc(CNC(=O)CCCC/C=C/c2ccccc2)ccc1O\",\"formula\":\"C18H27NO3\",\"reason\":\"Pungent vanilloid amide from chili peppers (Capsicum spp.)\"},{\"name\":\"Menthol\",\"smiles\":\"CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O\",\"formula\":\"C10H20O\",\"reason\":\"Monoterpene alcohol abundant in peppermint and other mint spices\"},{\"name\":\"Crocin\",\"smiles\":\"OC[C@H]1O[C@@H](O[C@H]2[C@H](O[C@H](O[C@@H]3C=C(C=CC=CC=CC=C(C)C(=O)O[C@H]4[C@H](O)[C@@H](O)[C@H](O[C@H]4O)C(=O)O)[C@@H](O)[C@@H](O)[C@@H]3O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@@H]1O\",\"formula\":\"C44H64O24\",\"reason\":\"Water-soluble carotenoid glycoside giving saffron its color\"},{\"name\":\"Pistacide A\",\"smiles\":\"CC1=C(C=O)C(C)(C)CC=C1\",\"formula\":\"C10H14O\",\"reason\":\"Monoterpene aldehyde naturally present in saffron stigma\"},{\"name\":\"Sinigrin\",\"smiles\":\"S=C=NC[C@H](OS(=O)(=O)O[C@H]1[C@H](O)[C@@H](O)[C@H](O[C@H]1O)[C@H](O)CO)C\",\"formula\":\"C10H16KNO9S2\",\"reason\":\"Glucosinolate precursor in mustard, horseradish and wasabi\"},{\"name\":\"Umbelliferone\",\"smiles\":\"O=c1cc2cc(O)ccc2oc1=O\",\"formula\":\"C9H6O3\",\"reason\":\"Coumarin derivative found in anise, fennel and coriander\"},{\"name\":\"trans-Cinnamic acid\",\"smiles\":\"O=C(O)/C=C/c1ccccc1\",\"formula\":\"C9H8O2\",\"reason\":\"Phenylpropanoid acid occurring in cinnamon, cassia and basil\"},{\"name\":\"Zingiberene\",\"smiles\":\"CC1=CCC(C[C@@H](C)C=C(C)C)=C(C)C1\",\"formula\":\"C15H24\",\"reason\":\"Sesquiterpene hydrocarbon that is the main constituent of ginger essential oil\"}]}\n```",
+  "rows": [
+    {
+      "name": "Piperine",
+      "smiles": "O=C1C=CC=CC1NC(=O)/C=C/c2cc3c(cc2)OCO3",
+      "formula": "C17H19NO3",
+      "reason": "Naturally occurring alkaloid in black pepper responsible for pungency"
+    },
+    {
+      "name": "6-Gingerol",
+      "smiles": "COc1cc(C[C@H](O)CC(=O)CCCCCC)ccc1O",
+      "formula": "C17H26O4",
+      "reason": "Phenolic compound characteristic of fresh ginger rhizome"
+    },
+    {
+      "name": "Thymoquinone",
+      "smiles": "CC1=C(C)C(=O)C(=CC1)C(C)C",
+      "formula": "C10H12O2",
+      "reason": "Major bioactive quinone in Nigella sativa (black cumin) seeds"
+    },
+    {
+      "name": "Capsaicin",
+      "smiles": "COc1cc(CNC(=O)CCCC/C=C/c2ccccc2)ccc1O",
+      "formula": "C18H27NO3",
+      "reason": "Pungent vanilloid amide from chili peppers (Capsicum spp.)"
+    },
+    {
+      "name": "Menthol",
+      "smiles": "CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O",
+      "formula": "C10H20O",
+      "reason": "Monoterpene alcohol abundant in peppermint and other mint spices"
+    },
+    {
+      "name": "Crocin",
+      "smiles": "OC[C@H]1O[C@@H](O[C@H]2[C@H](O[C@H](O[C@@H]3C=C(C=CC=CC=CC=C(C)C(=O)O[C@H]4[C@H](O)[C@@H](O)[C@H](O[C@H]4O)C(=O)O)[C@@H](O)[C@@H](O)[C@@H]3O)[C@H](O)[C@@H](O)[C@@H]2O)[C@H](O)[C@@H](O)[C@@H]1O",
+      "formula": "C44H64O24",
+      "reason": "Water-soluble carotenoid glycoside giving saffron its color"
+    },
+    {
+      "name": "Pistacide A",
+      "smiles": "CC1=C(C=O)C(C)(C)CC=C1",
+      "formula": "C10H14O",
+      "reason": "Monoterpene aldehyde naturally present in saffron stigma"
+    },
+    {
+      "name": "Sinigrin",
+      "smiles": "S=C=NC[C@H](OS(=O)(=O)O[C@H]1[C@H](O)[C@@H](O)[C@H](O[C@H]1O)[C@H](O)CO)C",
+      "formula": "C10H16KNO9S2",
+      "reason": "Glucosinolate precursor in mustard, horseradish and wasabi"
+    },
+    {
+      "name": "Umbelliferone",
+      "smiles": "O=c1cc2cc(O)ccc2oc1=O",
+      "formula": "C9H6O3",
+      "reason": "Coumarin derivative found in anise, fennel and coriander"
+    },
+    {
+      "name": "trans-Cinnamic acid",
+      "smiles": "O=C(O)/C=C/c1ccccc1",
+      "formula": "C9H8O2",
+      "reason": "Phenylpropanoid acid occurring in cinnamon, cassia and basil"
+    },
+    {
+      "name": "Zingiberene",
+      "smiles": "CC1=CCC(C[C@@H](C)C=C(C)C)=C(C)C1",
+      "formula": "C15H24",
+      "reason": "Sesquiterpene hydrocarbon that is the main constituent of ginger essential oil"
+    }
+  ]
+}

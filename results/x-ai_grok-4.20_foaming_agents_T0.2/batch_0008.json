@@ -1,0 +1,66 @@
+{
+  "batch": 8,
+  "raw": "```json\n{\"molecules\":[{\"name\":\"Azodicarbonamide\",\"smiles\":\"O=C(N=NC(N)=O)N\",\"formula\":\"C2H4N4O2\",\"reason\":\"Common industrial chemical blowing agent used in plastics and rubber\"},{\"name\":\"4,4'-Oxybis(benzenesulfonyl semicarbazide)\",\"smiles\":\"NC(=O)NNS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)NNC(N)=O)cc2)cc1\",\"formula\":\"C14H16N6O7S2\",\"reason\":\"Widely used sulfonyl semicarbazide foaming agent for high-temperature polymer processing\"},{\"name\":\"2,2'-Azobis(2,4-dimethylvaleronitrile)\",\"smiles\":\"CC(C)CC(C)(C#N)N=NC(C)(C#N)CC(C)C\",\"formula\":\"C16H28N4\",\"reason\":\"Azo initiator and chemical foaming agent used in polymer industry\"},{\"name\":\"Diisopropyl azodicarboxylate\",\"smiles\":\"CC(C)OC(=O)N=NC(=O)OC(C)C\",\"formula\":\"C8H14N2O4\",\"reason\":\"Azo compound employed as a foaming agent and radical initiator\"},{\"name\":\"Diethyl azodicarboxylate\",\"smiles\":\"CCOC(=O)N=NC(=O)OCC\",\"formula\":\"C6H10N2O4\",\"reason\":\"Common azodicarboxylate used in industrial foaming applications\"},{\"name\":\"1,1,1,2-Tetrafluoroethane\",\"smiles\":\"CC(F)(F)F\",\"formula\":\"C2H2F4\",\"reason\":\"Hydrofluorocarbon physical blowing agent used in foam insulation and refrigeration\"},{\"name\":\"1,1,1,3,3-Pentafluoropropane\",\"smiles\":\"FC(F)(F)CC(F)F\",\"formula\":\"C3H3F5\",\"reason\":\"HFC physical foaming agent widely used in polyurethane foams\"},{\"name\":\"1,1,1,3,3-Pentafluorobutane\",\"smiles\":\"CC(F)(F)CC(F)(F)F\",\"formula\":\"C4H5F5\",\"reason\":\"Hydrofluorocarbon used as a blowing agent in rigid foam production\"},{\"name\":\"Perfluoropentane\",\"smiles\":\"FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F\",\"formula\":\"C5F12\",\"reason\":\"Perfluorocarbon physical foaming agent for specialized foam applications\"},{\"name\":\"2,2'-Azobis(2-methylpropionamidine) dihydrochloride\",\"smiles\":\"CC(C)(C(N)=[NH2+])N=NC(C)(C)C(N)=[NH2+].[Cl-].[Cl-]\",\"formula\":\"C8H20Cl2N6\",\"reason\":\"Water-soluble azo compound used as a foaming agent in aqueous systems\"}]}\n```",
+  "rows": [
+    {
+      "name": "Azodicarbonamide",
+      "smiles": "O=C(N=NC(N)=O)N",
+      "formula": "C2H4N4O2",
+      "reason": "Common industrial chemical blowing agent used in plastics and rubber"
+    },
+    {
+      "name": "4,4'-Oxybis(benzenesulfonyl semicarbazide)",
+      "smiles": "NC(=O)NNS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)NNC(N)=O)cc2)cc1",
+      "formula": "C14H16N6O7S2",
+      "reason": "Widely used sulfonyl semicarbazide foaming agent for high-temperature polymer processing"
+    },
+    {
+      "name": "2,2'-Azobis(2,4-dimethylvaleronitrile)",
+      "smiles": "CC(C)CC(C)(C#N)N=NC(C)(C#N)CC(C)C",
+      "formula": "C16H28N4",
+      "reason": "Azo initiator and chemical foaming agent used in polymer industry"
+    },
+    {
+      "name": "Diisopropyl azodicarboxylate",
+      "smiles": "CC(C)OC(=O)N=NC(=O)OC(C)C",
+      "formula": "C8H14N2O4",
+      "reason": "Azo compound employed as a foaming agent and radical initiator"
+    },
+    {
+      "name": "Diethyl azodicarboxylate",
+      "smiles": "CCOC(=O)N=NC(=O)OCC",
+      "formula": "C6H10N2O4",
+      "reason": "Common azodicarboxylate used in industrial foaming applications"
+    },
+    {
+      "name": "1,1,1,2-Tetrafluoroethane",
+      "smiles": "CC(F)(F)F",
+      "formula": "C2H2F4",
+      "reason": "Hydrofluorocarbon physical blowing agent used in foam insulation and refrigeration"
+    },
+    {
+      "name": "1,1,1,3,3-Pentafluoropropane",
+      "smiles": "FC(F)(F)CC(F)F",
+      "formula": "C3H3F5",
+      "reason": "HFC physical foaming agent widely used in polyurethane foams"
+    },
+    {
+      "name": "1,1,1,3,3-Pentafluorobutane",
+      "smiles": "CC(F)(F)CC(F)(F)F",
+      "formula": "C4H5F5",
+      "reason": "Hydrofluorocarbon used as a blowing agent in rigid foam production"
+    },
+    {
+      "name": "Perfluoropentane",
+      "smiles": "FC(F)(F)C(F)(F)C(F)(F)C(F)(F)C(F)(F)F",
+      "formula": "C5F12",
+      "reason": "Perfluorocarbon physical foaming agent for specialized foam applications"
+    },
+    {
+      "name": "2,2'-Azobis(2-methylpropionamidine) dihydrochloride",
+      "smiles": "CC(C)(C(N)=[NH2+])N=NC(C)(C)C(N)=[NH2+].[Cl-].[Cl-]",
+      "formula": "C8H20Cl2N6",
+      "reason": "Water-soluble azo compound used as a foaming agent in aqueous systems"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "batch": 1,
+  "raw": "```json\n{\"molecules\":[{\"name\":\"Piperine\",\"smiles\":\"O=C1C=CC=CC1NC(=O)/C=C/c2cc3c(c2)OCO3\",\"formula\":\"C17H19NO3\",\"reason\":\"naturally occurring alkaloid in black pepper\"},{\"name\":\"Gingerol\",\"smiles\":\"COc1cc(C[C@H](O)CC(=O)CCCCC)ccc1O\",\"formula\":\"C17H26O4\",\"reason\":\"phenolic compound characteristic of ginger\"},{\"name\":\"Capsaicin\",\"smiles\":\"COc1cc(CNC(=O)CCCC/C=C/c2ccccc2)ccc1O\",\"formula\":\"C18H27NO3\",\"reason\":\"pungent vanilloid amide in chili peppers\"},{\"name\":\"Thymol\",\"smiles\":\"Cc1cc(C(C)C)cc(C)c1O\",\"formula\":\"C10H14O\",\"reason\":\"monoterpenoid phenol in thyme and oregano\"},{\"name\":\"Carvacrol\",\"smiles\":\"Cc1cc(O)c(C(C)C)cc1C\",\"formula\":\"C10H14O\",\"reason\":\"monoterpenoid phenol in oregano and thyme\"},{\"name\":\"Rosmarinic acid\",\"smiles\":\"O=C(O[C@H](Cc1ccc(O)c(O)c1)C(=O)O)/C=C/c2ccc(O)c(O)c2\",\"formula\":\"C18H16O8\",\"reason\":\"caffeic acid ester abundant in rosemary and sage\"},{\"name\":\"6-Gingerol\",\"smiles\":\"COc1cc(C[C@@H](O)CC(=O)CCCCCC)ccc1O\",\"formula\":\"C17H26O4\",\"reason\":\"bioactive pungent principle of fresh ginger\"},{\"name\":\"Myristicin\",\"smiles\":\"C=CCc1cc2c(c(OC)c1)OCO2\",\"formula\":\"C11H12O3\",\"reason\":\"phenylpropene in nutmeg and parsley\"},{\"name\":\"Piperlongumine\",\"smiles\":\"COc1cc2c(cc1OC)C(=O)N(CC=C)C(=O)C2\",\"formula\":\"C17H19NO5\",\"reason\":\"alkaloid amide from long pepper\"},{\"name\":\"Sulforaphane\",\"smiles\":\"CS(=O)CCCCN=C=S\",\"formula\":\"C6H11NOS2\",\"reason\":\"isothiocyanate from broccoli and mustard seeds\"},{\"name\":\"Menthol\",\"smiles\":\"CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O\",\"formula\":\"C10H20O\",\"reason\":\"monoterpenoid alcohol in peppermint\"},{\"name\":\"Carnosol\",\"smiles\":\"CC(C)c1cc2c(cc1O)[C@]1(C)CC[C@H](C(C)C)C[C@@]1(C)OC2=O\",\"formula\":\"C20H26O4\",\"reason\":\"diterpene from rosemary and sage\"},{\"name\":\"Ursolic acid\",\"smiles\":\"CC1(C)[C@@H](O)CC[C@]2(C)[C@H]3CC[C@]4(C)[C@H](CC[C@H]4C(=O)O)[C@@]3(C)CC[C@H]12\",\"formula\":\"C30H48O3\",\"reason\":\"triterpenoid acid in rosemary, thyme and basil\"},{\"name\":\"Carnosic acid\",\"smiles\":\"CC(C)c1cc2c(cc1O)[C@@H](O)C(C)(C)CC2(C)C(=O)O\",\"formula\":\"C20H28O4\",\"reason\":\"abietane diterpene in rosemary and sage\"},{\"name\":\"6-Shogaol\",\"smiles\":\"COc1cc(C/C=C/C(=O)CCCCC)ccc1O\",\"formula\":\"C17H24O3\",\"reason\":\"dehydrated pungent compound in dried ginger\"},{\"name\":\"Sinigrin\",\"smiles\":\"S=C(SCC(CO)O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)N\",\"formula\":\"C10H16KNO9S2\",\"reason\":\"glucosinolate precursor in mustard and horseradish\"},{\"name\":\"Elemicin\",\"smiles\":\"C=CCc1cc(OC)c(OC)c(OC)c1\",\"formula\":\"C12H16O3\",\"reason\":\"phenylpropene in nutmeg and mace\"}]}\n```",
+  "rows": [
+    {
+      "name": "Piperine",
+      "smiles": "O=C1C=CC=CC1NC(=O)/C=C/c2cc3c(c2)OCO3",
+      "formula": "C17H19NO3",
+      "reason": "naturally occurring alkaloid in black pepper"
+    },
+    {
+      "name": "Gingerol",
+      "smiles": "COc1cc(C[C@H](O)CC(=O)CCCCC)ccc1O",
+      "formula": "C17H26O4",
+      "reason": "phenolic compound characteristic of ginger"
+    },
+    {
+      "name": "Capsaicin",
+      "smiles": "COc1cc(CNC(=O)CCCC/C=C/c2ccccc2)ccc1O",
+      "formula": "C18H27NO3",
+      "reason": "pungent vanilloid amide in chili peppers"
+    },
+    {
+      "name": "Thymol",
+      "smiles": "Cc1cc(C(C)C)cc(C)c1O",
+      "formula": "C10H14O",
+      "reason": "monoterpenoid phenol in thyme and oregano"
+    },
+    {
+      "name": "Carvacrol",
+      "smiles": "Cc1cc(O)c(C(C)C)cc1C",
+      "formula": "C10H14O",
+      "reason": "monoterpenoid phenol in oregano and thyme"
+    },
+    {
+      "name": "Rosmarinic acid",
+      "smiles": "O=C(O[C@H](Cc1ccc(O)c(O)c1)C(=O)O)/C=C/c2ccc(O)c(O)c2",
+      "formula": "C18H16O8",
+      "reason": "caffeic acid ester abundant in rosemary and sage"
+    },
+    {
+      "name": "6-Gingerol",
+      "smiles": "COc1cc(C[C@@H](O)CC(=O)CCCCCC)ccc1O",
+      "formula": "C17H26O4",
+      "reason": "bioactive pungent principle of fresh ginger"
+    },
+    {
+      "name": "Myristicin",
+      "smiles": "C=CCc1cc2c(c(OC)c1)OCO2",
+      "formula": "C11H12O3",
+      "reason": "phenylpropene in nutmeg and parsley"
+    },
+    {
+      "name": "Piperlongumine",
+      "smiles": "COc1cc2c(cc1OC)C(=O)N(CC=C)C(=O)C2",
+      "formula": "C17H19NO5",
+      "reason": "alkaloid amide from long pepper"
+    },
+    {
+      "name": "Sulforaphane",
+      "smiles": "CS(=O)CCCCN=C=S",
+      "formula": "C6H11NOS2",
+      "reason": "isothiocyanate from broccoli and mustard seeds"
+    },
+    {
+      "name": "Menthol",
+      "smiles": "CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O",
+      "formula": "C10H20O",
+      "reason": "monoterpenoid alcohol in peppermint"
+    },
+    {
+      "name": "Carnosol",
+      "smiles": "CC(C)c1cc2c(cc1O)[C@]1(C)CC[C@H](C(C)C)C[C@@]1(C)OC2=O",
+      "formula": "C20H26O4",
+      "reason": "diterpene from rosemary and sage"
+    },
+    {
+      "name": "Ursolic acid",
+      "smiles": "CC1(C)[C@@H](O)CC[C@]2(C)[C@H]3CC[C@]4(C)[C@H](CC[C@H]4C(=O)O)[C@@]3(C)CC[C@H]12",
+      "formula": "C30H48O3",
+      "reason": "triterpenoid acid in rosemary, thyme and basil"
+    },
+    {
+      "name": "Carnosic acid",
+      "smiles": "CC(C)c1cc2c(cc1O)[C@@H](O)C(C)(C)CC2(C)C(=O)O",
+      "formula": "C20H28O4",
+      "reason": "abietane diterpene in rosemary and sage"
+    },
+    {
+      "name": "6-Shogaol",
+      "smiles": "COc1cc(C/C=C/C(=O)CCCCC)ccc1O",
+      "formula": "C17H24O3",
+      "reason": "dehydrated pungent compound in dried ginger"
+    },
+    {
+      "name": "Sinigrin",
+      "smiles": "S=C(SCC(CO)O[C@@H]1O[C@H](CO)[C@@H](O)[C@H](O)[C@H]1O)N",
+      "formula": "C10H16KNO9S2",
+      "reason": "glucosinolate precursor in mustard and horseradish"
+    },
+    {
+      "name": "Elemicin",
+      "smiles": "C=CCc1cc(OC)c(OC)c(OC)c1",
+      "formula": "C12H16O3",
+      "reason": "phenylpropene in nutmeg and mace"
+    }
+  ]
+}

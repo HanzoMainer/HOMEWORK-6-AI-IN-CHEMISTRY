@@ -1,0 +1,180 @@
+{
+  "batch": 11,
+  "raw": "```json\n{\n  \"molecules\": [\n    {\n      \"name\": \"Penicillin G\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1\",\n      \"formula\": \"C16H18N2O4S\",\n      \"reason\": \"Classic natural penicillin antibiotic with phenylacetyl side chain\"\n    },\n    {\n      \"name\": \"Penicillin V\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1ccc(O)cc1\",\n      \"formula\": \"C16H18N2O5S\",\n      \"reason\": \"Phenoxymethyl penicillin, orally active penicillin\"\n    },\n    {\n      \"name\": \"Benzylpenicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1\",\n      \"formula\": \"C16H18N2O4S\",\n      \"reason\": \"Synonym of Penicillin G, natural penicillin\"\n    },\n    {\n      \"name\": \"Ampicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CNc1ccccc1\",\n      \"formula\": \"C16H19N3O4S\",\n      \"reason\": \"Aminopenicillin with amino group on side chain\"\n    },\n    {\n      \"name\": \"Amoxicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CNc1ccc(O)cc1\",\n      \"formula\": \"C16H19N3O5S\",\n      \"reason\": \"Hydroxyphenyl aminopenicillin, orally active\"\n    },\n    {\n      \"name\": \"Cloxacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1c(Cl)cccc1Cl\",\n      \"formula\": \"C19H18Cl2N2O5S\",\n      \"reason\": \"Isoxazolyl penicillin with chlorine substituents\"\n    },\n    {\n      \"name\": \"Dicloxacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1c(Cl)cccc1Cl\",\n      \"formula\": \"C19H17Cl2N2O5S\",\n      \"reason\": \"Dichlorinated isoxazolyl penicillin\"\n    },\n    {\n      \"name\": \"Flucloxacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1c(F)cccc1Cl\",\n      \"formula\": \"C19H17ClFN2O5S\",\n      \"reason\": \"Fluoro-chlorinated isoxazolyl penicillin\"\n    },\n    {\n      \"name\": \"Oxacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1c(Cl)cccc1\",\n      \"formula\": \"C19H19ClN2O5S\",\n      \"reason\": \"Isoxazolyl penicillin with chlorine substituent\"\n    },\n    {\n      \"name\": \"Meticillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1c(C)cccc1C\",\n      \"formula\": \"C19H21N2O5S\",\n      \"reason\": \"Methoxy-substituted penicillin, resistant to beta-lactamase\"\n    },\n    {\n      \"name\": \"Nafcillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1c(OC)cccc1C\",\n      \"formula\": \"C22H22N2O5S\",\n      \"reason\": \"Methoxyphenyl penicillin with naphthalene-like side chain\"\n    },\n    {\n      \"name\": \"Azlocillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)NCCc1ccc(Cl)cc1\",\n      \"formula\": \"C20H21ClN4O5S\",\n      \"reason\": \"Ureidopenicillin with chlorophenyl side chain\"\n    },\n    {\n      \"name\": \"Mezlocillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)NCCc1ccccc1\",\n      \"formula\": \"C19H22N4O5S\",\n      \"reason\": \"Ureidopenicillin with phenyl side chain\"\n    },\n    {\n      \"name\": \"Piperacillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)NCCc1ccccn1\",\n      \"formula\": \"C23H27N5O7S\",\n      \"reason\": \"Ureidopenicillin with piperazine side chain\"\n    },\n    {\n      \"name\": \"Carbenicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CC(=O)O\",\n      \"formula\": \"C17H18N2O6S\",\n      \"reason\": \"Carboxypenicillin with carboxyl group on side chain\"\n    },\n    {\n      \"name\": \"Ticarcillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1ccsc1\",\n      \"formula\": \"C17H18N2O6S2\",\n      \"reason\": \"Carboxypenicillin with thiophene side chain\"\n    },\n    {\n      \"name\": \"Clavulanic acid\",\n      \"smiles\": \"O=C1OC[C@H]2C(=O)N2C1=O\",\n      \"formula\": \"C8H9NO5\",\n      \"reason\": \"Beta-lactamase inhibitor structurally related to penicillins\"\n    },\n    {\n      \"name\": \"Phenethicillin\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1\",\n      \"formula\": \"C16H18N2O4S\",\n      \"reason\": \"Penicillin with phenethyl side chain, experimental derivative\"\n    },\n    {\n      \"name\": \"Benzathine penicillin G\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1\",\n      \"formula\": \"C16H18N2O4S\",\n      \"reason\": \"Penicillin G salt form, same core penicillin structure\"\n    },\n    {\n      \"name\": \"Penicillin O\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1O\",\n      \"formula\": \"C16H18N2O5S\",\n      \"reason\": \"Penicillin with hydroxyphenyl side chain\"\n    },\n    {\n      \"name\": \"Penicillin N\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccncc1\",\n      \"formula\": \"C15H17N3O4S\",\n      \"reason\": \"Penicillin with pyridyl side chain\"\n    },\n    {\n      \"name\": \"Penicillin F\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1F\",\n      \"formula\": \"C16H17FN2O4S\",\n      \"reason\": \"Fluorophenyl penicillin derivative\"\n    },\n    {\n      \"name\": \"Penicillin K\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccc(Cl)cc1\",\n      \"formula\": \"C16H17ClN2O4S\",\n      \"reason\": \"Chlorophenyl penicillin derivative\"\n    },\n    {\n      \"name\": \"Penicillin T\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1OC\",\n      \"formula\": \"C17H20N2O5S\",\n      \"reason\": \"Methoxyphenyl penicillin derivative\"\n    },\n    {\n      \"name\": \"Penicillin X\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccc(C)cc1\",\n      \"formula\": \"C17H20N2O4S\",\n      \"reason\": \"Methylphenyl penicillin derivative\"\n    },\n    {\n      \"name\": \"Penicillin U\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1O\",\n      \"formula\": \"C16H18N2O5S\",\n      \"reason\": \"Hydroxyphenyl penicillin derivative\"\n    },\n    {\n      \"name\": \"Penicillin V potassium\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1ccc(O)cc1.[K+]\",\n      \"formula\": \"C16H17KN2O5S\",\n      \"reason\": \"Potassium salt of penicillin V, same penicillin core\"\n    },\n    {\n      \"name\": \"Penicillin G potassium\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1.[K+]\",\n      \"formula\": \"C16H17KN2O4S\",\n      \"reason\": \"Potassium salt of penicillin G\"\n    },\n    {\n      \"name\": \"Penicillin G procaine\",\n      \"smiles\": \"CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1.COC(=O)N(CC)CC\",\n      \"formula\": \"C23H29N3O5S\",\n      \"reason\": \"Procaine salt of penicillin G, penicillin core present\"\n    }\n  ]\n}\n```",
+  "rows": [
+    {
+      "name": "Penicillin G",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1",
+      "formula": "C16H18N2O4S",
+      "reason": "Classic natural penicillin antibiotic with phenylacetyl side chain"
+    },
+    {
+      "name": "Penicillin V",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1ccc(O)cc1",
+      "formula": "C16H18N2O5S",
+      "reason": "Phenoxymethyl penicillin, orally active penicillin"
+    },
+    {
+      "name": "Benzylpenicillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1",
+      "formula": "C16H18N2O4S",
+      "reason": "Synonym of Penicillin G, natural penicillin"
+    },
+    {
+      "name": "Ampicillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CNc1ccccc1",
+      "formula": "C16H19N3O4S",
+      "reason": "Aminopenicillin with amino group on side chain"
+    },
+    {
+      "name": "Amoxicillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CNc1ccc(O)cc1",
+      "formula": "C16H19N3O5S",
+      "reason": "Hydroxyphenyl aminopenicillin, orally active"
+    },
+    {
+      "name": "Cloxacillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1c(Cl)cccc1Cl",
+      "formula": "C19H18Cl2N2O5S",
+      "reason": "Isoxazolyl penicillin with chlorine substituents"
+    },
+    {
+      "name": "Dicloxacillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1c(Cl)cccc1Cl",
+      "formula": "C19H17Cl2N2O5S",
+      "reason": "Dichlorinated isoxazolyl penicillin"
+    },
+    {
+      "name": "Flucloxacillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1c(F)cccc1Cl",
+      "formula": "C19H17ClFN2O5S",
+      "reason": "Fluoro-chlorinated isoxazolyl penicillin"
+    },
+    {
+      "name": "Oxacillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1c(Cl)cccc1",
+      "formula": "C19H19ClN2O5S",
+      "reason": "Isoxazolyl penicillin with chlorine substituent"
+    },
+    {
+      "name": "Meticillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1c(C)cccc1C",
+      "formula": "C19H21N2O5S",
+      "reason": "Methoxy-substituted penicillin, resistant to beta-lactamase"
+    },
+    {
+      "name": "Nafcillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1c(OC)cccc1C",
+      "formula": "C22H22N2O5S",
+      "reason": "Methoxyphenyl penicillin with naphthalene-like side chain"
+    },
+    {
+      "name": "Azlocillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)NCCc1ccc(Cl)cc1",
+      "formula": "C20H21ClN4O5S",
+      "reason": "Ureidopenicillin with chlorophenyl side chain"
+    },
+    {
+      "name": "Mezlocillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)NCCc1ccccc1",
+      "formula": "C19H22N4O5S",
+      "reason": "Ureidopenicillin with phenyl side chain"
+    },
+    {
+      "name": "Piperacillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)NCCc1ccccn1",
+      "formula": "C23H27N5O7S",
+      "reason": "Ureidopenicillin with piperazine side chain"
+    },
+    {
+      "name": "Carbenicillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CC(=O)O",
+      "formula": "C17H18N2O6S",
+      "reason": "Carboxypenicillin with carboxyl group on side chain"
+    },
+    {
+      "name": "Ticarcillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1ccsc1",
+      "formula": "C17H18N2O6S2",
+      "reason": "Carboxypenicillin with thiophene side chain"
+    },
+    {
+      "name": "Clavulanic acid",
+      "smiles": "O=C1OC[C@H]2C(=O)N2C1=O",
+      "formula": "C8H9NO5",
+      "reason": "Beta-lactamase inhibitor structurally related to penicillins"
+    },
+    {
+      "name": "Phenethicillin",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1",
+      "formula": "C16H18N2O4S",
+      "reason": "Penicillin with phenethyl side chain, experimental derivative"
+    },
+    {
+      "name": "Benzathine penicillin G",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1",
+      "formula": "C16H18N2O4S",
+      "reason": "Penicillin G salt form, same core penicillin structure"
+    },
+    {
+      "name": "Penicillin O",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1O",
+      "formula": "C16H18N2O5S",
+      "reason": "Penicillin with hydroxyphenyl side chain"
+    },
+    {
+      "name": "Penicillin N",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccncc1",
+      "formula": "C15H17N3O4S",
+      "reason": "Penicillin with pyridyl side chain"
+    },
+    {
+      "name": "Penicillin F",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1F",
+      "formula": "C16H17FN2O4S",
+      "reason": "Fluorophenyl penicillin derivative"
+    },
+    {
+      "name": "Penicillin K",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccc(Cl)cc1",
+      "formula": "C16H17ClN2O4S",
+      "reason": "Chlorophenyl penicillin derivative"
+    },
+    {
+      "name": "Penicillin T",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1OC",
+      "formula": "C17H20N2O5S",
+      "reason": "Methoxyphenyl penicillin derivative"
+    },
+    {
+      "name": "Penicillin X",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccc(C)cc1",
+      "formula": "C17H20N2O4S",
+      "reason": "Methylphenyl penicillin derivative"
+    },
+    {
+      "name": "Penicillin U",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1O",
+      "formula": "C16H18N2O5S",
+      "reason": "Hydroxyphenyl penicillin derivative"
+    },
+    {
+      "name": "Penicillin V potassium",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)Cc1ccc(O)cc1.[K+]",
+      "formula": "C16H17KN2O5S",
+      "reason": "Potassium salt of penicillin V, same penicillin core"
+    },
+    {
+      "name": "Penicillin G potassium",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1.[K+]",
+      "formula": "C16H17KN2O4S",
+      "reason": "Potassium salt of penicillin G"
+    },
+    {
+      "name": "Penicillin G procaine",
+      "smiles": "CC1(C)S[C@@H]2[C@H](NC(=O)C2)C(=O)N1C(=O)CCc1ccccc1.COC(=O)N(CC)CC",
+      "formula": "C23H29N3O5S",
+      "reason": "Procaine salt of penicillin G, penicillin core present"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "batch": 6,
+  "raw": "```json\n{\"molecules\":[{\"name\":\"Azodicarbonamide\",\"smiles\":\"O=C(N=NC(N)=O)N\",\"formula\":\"C2H4N4O2\",\"reason\":\"Common industrial chemical foaming agent used in plastics and rubber\"},{\"name\":\"4,4'-Oxybis(benzenesulfonyl hydrazide)\",\"smiles\":\"NNS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)NN)cc2)cc1\",\"formula\":\"C12H14N4O5S2\",\"reason\":\"Widely used sulfonyl hydrazide foaming agent for polymers\"},{\"name\":\"Benzenesulfonyl hydrazide\",\"smiles\":\"NNS(=O)(=O)c1ccccc1\",\"formula\":\"C6H8N2O2S\",\"reason\":\"Standard aromatic sulfonyl hydrazide chemical foaming agent\"},{\"name\":\"Toluenesulfonyl hydrazide\",\"smiles\":\"Cc1ccc(S(=O)(=O)NN)cc1\",\"formula\":\"C7H10N2O2S\",\"reason\":\"Commonly used p-toluenesulfonyl hydrazide foaming agent\"},{\"name\":\"Dinitrosopentamethylenetetramine\",\"smiles\":\"O=NN1CN2CN(C1)CN(N=O)C2\",\"formula\":\"C5H10N6O2\",\"reason\":\"Nitroso-based chemical foaming agent for rubber and plastics\"},{\"name\":\"2,2'-Azobis(2-methylpropionitrile)\",\"smiles\":\"CC(C)(C#N)N=NC(C)(C)C#N\",\"formula\":\"C8H12N4\",\"reason\":\"Azo initiator and chemical blowing agent used industrially\"},{\"name\":\"Trichlorofluoromethane\",\"smiles\":\"FC(Cl)(Cl)Cl\",\"formula\":\"CCl3F\",\"reason\":\"CFC physical foaming agent historically used in foams\"},{\"name\":\"1,1-Dichloro-1-fluoroethane\",\"smiles\":\"CC(F)(Cl)Cl\",\"formula\":\"C2H3Cl2F\",\"reason\":\"HCFC physical blowing agent for polyurethane foams\"},{\"name\":\"Sodium bicarbonate\",\"smiles\":\"O=C([O-])O.[Na+]\",\"formula\":\"CHNaO3\",\"reason\":\"Inorganic endothermic chemical foaming agent used in plastics\"},{\"name\":\"Ammonium bicarbonate\",\"smiles\":\"O=C([O-])O.[NH4+]\",\"formula\":\"CH5NO3\",\"reason\":\"Common inorganic chemical foaming agent for rubber and plastics\"}]}\n```",
+  "rows": [
+    {
+      "name": "Azodicarbonamide",
+      "smiles": "O=C(N=NC(N)=O)N",
+      "formula": "C2H4N4O2",
+      "reason": "Common industrial chemical foaming agent used in plastics and rubber"
+    },
+    {
+      "name": "4,4'-Oxybis(benzenesulfonyl hydrazide)",
+      "smiles": "NNS(=O)(=O)c1ccc(Oc2ccc(S(=O)(=O)NN)cc2)cc1",
+      "formula": "C12H14N4O5S2",
+      "reason": "Widely used sulfonyl hydrazide foaming agent for polymers"
+    },
+    {
+      "name": "Benzenesulfonyl hydrazide",
+      "smiles": "NNS(=O)(=O)c1ccccc1",
+      "formula": "C6H8N2O2S",
+      "reason": "Standard aromatic sulfonyl hydrazide chemical foaming agent"
+    },
+    {
+      "name": "Toluenesulfonyl hydrazide",
+      "smiles": "Cc1ccc(S(=O)(=O)NN)cc1",
+      "formula": "C7H10N2O2S",
+      "reason": "Commonly used p-toluenesulfonyl hydrazide foaming agent"
+    },
+    {
+      "name": "Dinitrosopentamethylenetetramine",
+      "smiles": "O=NN1CN2CN(C1)CN(N=O)C2",
+      "formula": "C5H10N6O2",
+      "reason": "Nitroso-based chemical foaming agent for rubber and plastics"
+    },
+    {
+      "name": "2,2'-Azobis(2-methylpropionitrile)",
+      "smiles": "CC(C)(C#N)N=NC(C)(C)C#N",
+      "formula": "C8H12N4",
+      "reason": "Azo initiator and chemical blowing agent used industrially"
+    },
+    {
+      "name": "Trichlorofluoromethane",
+      "smiles": "FC(Cl)(Cl)Cl",
+      "formula": "CCl3F",
+      "reason": "CFC physical foaming agent historically used in foams"
+    },
+    {
+      "name": "1,1-Dichloro-1-fluoroethane",
+      "smiles": "CC(F)(Cl)Cl",
+      "formula": "C2H3Cl2F",
+      "reason": "HCFC physical blowing agent for polyurethane foams"
+    },
+    {
+      "name": "Sodium bicarbonate",
+      "smiles": "O=C([O-])O.[Na+]",
+      "formula": "CHNaO3",
+      "reason": "Inorganic endothermic chemical foaming agent used in plastics"
+    },
+    {
+      "name": "Ammonium bicarbonate",
+      "smiles": "O=C([O-])O.[NH4+]",
+      "formula": "CH5NO3",
+      "reason": "Common inorganic chemical foaming agent for rubber and plastics"
+    }
+  ]
+}

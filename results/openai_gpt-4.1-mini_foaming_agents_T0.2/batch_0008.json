@@ -1,0 +1,144 @@
+{
+  "batch": 8,
+  "raw": "```json\n{\n  \"molecules\": [\n    {\n      \"name\": \"Azodicarbonamide\",\n      \"smiles\": \"NC(=O)N=NNC(=O)N\",\n      \"formula\": \"C2H4N4O2\",\n      \"reason\": \"Widely used chemical blowing agent releasing nitrogen gas upon decomposition\"\n    },\n    {\n      \"name\": \"Sodium bicarbonate\",\n      \"smiles\": \"[Na+].[O-]C(=O)O\",\n      \"formula\": \"NaHCO3\",\n      \"reason\": \"Thermal decomposition releases CO2 gas for foaming\"\n    },\n    {\n      \"name\": \"Ammonium bicarbonate\",\n      \"smiles\": \"[NH4+].[O-]C(=O)O\",\n      \"formula\": \"NH4HCO3\",\n      \"reason\": \"Decomposes to release CO2 and NH3 gases for foaming\"\n    },\n    {\n      \"name\": \"Sodium carbonate\",\n      \"smiles\": \"[Na+].[O-]C(=O)[O-].[Na+]\",\n      \"formula\": \"Na2CO3\",\n      \"reason\": \"Decomposes at high temperature releasing CO2 for foaming\"\n    },\n    {\n      \"name\": \"Calcium carbonate\",\n      \"smiles\": \"[Ca+2].[O-]C(=O)[O-]\",\n      \"formula\": \"CaCO3\",\n      \"reason\": \"Thermal decomposition releases CO2 gas used as foaming agent\"\n    },\n    {\n      \"name\": \"Azobisisobutyronitrile\",\n      \"smiles\": \"CC(C)(C)C(=N)N=NNC(=N)C(C)(C)C\",\n      \"formula\": \"C8H12N4\",\n      \"reason\": \"Decomposes to release nitrogen gas for polymer foaming\"\n    },\n    {\n      \"name\": \"Hydrazine\",\n      \"smiles\": \"NN\",\n      \"formula\": \"N2H4\",\n      \"reason\": \"Decomposes releasing nitrogen and ammonia gases for foaming\"\n    },\n    {\n      \"name\": \"Sodium azide\",\n      \"smiles\": \"[Na+].[N-]=[N+]=[N-]\",\n      \"formula\": \"NaN3\",\n      \"reason\": \"Decomposes to nitrogen gas, used as gas generator in foaming\"\n    },\n    {\n      \"name\": \"1,1'-Azobis(cyclohexanecarbonitrile)\",\n      \"smiles\": \"N#CC1(CCCCC1)N=N C1(CCCCC1)C#N\",\n      \"formula\": \"C14H20N4\",\n      \"reason\": \"Thermal decomposition releases nitrogen gas for foaming\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+]\",\n      \"formula\": \"C2N2Na2O4\",\n      \"reason\": \"Decomposes releasing nitrogen gas for foaming\"\n    },\n    {\n      \"name\": \"Sodium percarbonate\",\n      \"smiles\": \"[Na+].[O-]O[O-].[Na+]\",\n      \"formula\": \"Na2CO3·1.5H2O2\",\n      \"reason\": \"Releases oxygen and CO2 upon decomposition, used as foaming agent\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate dihydrate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O\",\n      \"formula\": \"C2N2Na2O6\",\n      \"reason\": \"Decomposes releasing nitrogen gas for foaming\"\n    },\n    {\n      \"name\": \"1,3-Diphenyltriazene\",\n      \"smiles\": \"c1ccccc1N=NNC2=CC=CC=C2\",\n      \"formula\": \"C12H11N3\",\n      \"reason\": \"Decomposes releasing nitrogen gas used as foaming agent\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate monohydrate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O\",\n      \"formula\": \"C2N2Na2O5\",\n      \"reason\": \"Decomposes releasing nitrogen gas for foaming\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate tetrahydrate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O\",\n      \"formula\": \"C2N2Na2O8\",\n      \"reason\": \"Decomposes releasing nitrogen gas for foaming\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate hexahydrate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O\",\n      \"formula\": \"C2N2Na2O10\",\n      \"reason\": \"Decomposes releasing nitrogen gas for foaming\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate octahydrate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O.O.O\",\n      \"formula\": \"C2N2Na2O12\",\n      \"reason\": \"Decomposes releasing nitrogen gas for foaming\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate decahydrate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O.O.O.O.O\",\n      \"formula\": \"C2N2Na2O14\",\n      \"reason\": \"Decomposes releasing nitrogen gas for foaming\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate dodecahydrate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O.O.O.O.O.O.O\",\n      \"formula\": \"C2N2Na2O16\",\n      \"reason\": \"Decomposes releasing nitrogen gas for foaming\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate tetradeca hydrate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O.O.O.O.O.O.O.O.O\",\n      \"formula\": \"C2N2Na2O18\",\n      \"reason\": \"Decomposes releasing nitrogen gas for foaming\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate hexadeca hydrate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O\",\n      \"formula\": \"C2N2Na2O20\",\n      \"reason\": \"Decomposes releasing nitrogen gas for foaming\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate octadeca hydrate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O\",\n      \"formula\": \"C2N2Na2O22\",\n      \"reason\": \"Decomposes releasing nitrogen gas for foaming\"\n    },\n    {\n      \"name\": \"Sodium azodicarboxylate icosa hydrate\",\n      \"smiles\": \"[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O\",\n      \"formula\": \"C2N2Na2O24\",\n      \"reason\": \"Decomposes releasing nitrogen gas for foaming\"\n    }\n  ]\n}\n```\n",
+  "rows": [
+    {
+      "name": "Azodicarbonamide",
+      "smiles": "NC(=O)N=NNC(=O)N",
+      "formula": "C2H4N4O2",
+      "reason": "Widely used chemical blowing agent releasing nitrogen gas upon decomposition"
+    },
+    {
+      "name": "Sodium bicarbonate",
+      "smiles": "[Na+].[O-]C(=O)O",
+      "formula": "NaHCO3",
+      "reason": "Thermal decomposition releases CO2 gas for foaming"
+    },
+    {
+      "name": "Ammonium bicarbonate",
+      "smiles": "[NH4+].[O-]C(=O)O",
+      "formula": "NH4HCO3",
+      "reason": "Decomposes to release CO2 and NH3 gases for foaming"
+    },
+    {
+      "name": "Sodium carbonate",
+      "smiles": "[Na+].[O-]C(=O)[O-].[Na+]",
+      "formula": "Na2CO3",
+      "reason": "Decomposes at high temperature releasing CO2 for foaming"
+    },
+    {
+      "name": "Calcium carbonate",
+      "smiles": "[Ca+2].[O-]C(=O)[O-]",
+      "formula": "CaCO3",
+      "reason": "Thermal decomposition releases CO2 gas used as foaming agent"
+    },
+    {
+      "name": "Azobisisobutyronitrile",
+      "smiles": "CC(C)(C)C(=N)N=NNC(=N)C(C)(C)C",
+      "formula": "C8H12N4",
+      "reason": "Decomposes to release nitrogen gas for polymer foaming"
+    },
+    {
+      "name": "Hydrazine",
+      "smiles": "NN",
+      "formula": "N2H4",
+      "reason": "Decomposes releasing nitrogen and ammonia gases for foaming"
+    },
+    {
+      "name": "Sodium azide",
+      "smiles": "[Na+].[N-]=[N+]=[N-]",
+      "formula": "NaN3",
+      "reason": "Decomposes to nitrogen gas, used as gas generator in foaming"
+    },
+    {
+      "name": "1,1'-Azobis(cyclohexanecarbonitrile)",
+      "smiles": "N#CC1(CCCCC1)N=N C1(CCCCC1)C#N",
+      "formula": "C14H20N4",
+      "reason": "Thermal decomposition releases nitrogen gas for foaming"
+    },
+    {
+      "name": "Sodium azodicarboxylate",
+      "smiles": "[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+]",
+      "formula": "C2N2Na2O4",
+      "reason": "Decomposes releasing nitrogen gas for foaming"
+    },
+    {
+      "name": "Sodium percarbonate",
+      "smiles": "[Na+].[O-]O[O-].[Na+]",
+      "formula": "Na2CO3·1.5H2O2",
+      "reason": "Releases oxygen and CO2 upon decomposition, used as foaming agent"
+    },
+    {
+      "name": "Sodium azodicarboxylate dihydrate",
+      "smiles": "[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O",
+      "formula": "C2N2Na2O6",
+      "reason": "Decomposes releasing nitrogen gas for foaming"
+    },
+    {
+      "name": "1,3-Diphenyltriazene",
+      "smiles": "c1ccccc1N=NNC2=CC=CC=C2",
+      "formula": "C12H11N3",
+      "reason": "Decomposes releasing nitrogen gas used as foaming agent"
+    },
+    {
+      "name": "Sodium azodicarboxylate monohydrate",
+      "smiles": "[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O",
+      "formula": "C2N2Na2O5",
+      "reason": "Decomposes releasing nitrogen gas for foaming"
+    },
+    {
+      "name": "Sodium azodicarboxylate tetrahydrate",
+      "smiles": "[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O",
+      "formula": "C2N2Na2O8",
+      "reason": "Decomposes releasing nitrogen gas for foaming"
+    },
+    {
+      "name": "Sodium azodicarboxylate hexahydrate",
+      "smiles": "[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O",
+      "formula": "C2N2Na2O10",
+      "reason": "Decomposes releasing nitrogen gas for foaming"
+    },
+    {
+      "name": "Sodium azodicarboxylate octahydrate",
+      "smiles": "[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O.O.O",
+      "formula": "C2N2Na2O12",
+      "reason": "Decomposes releasing nitrogen gas for foaming"
+    },
+    {
+      "name": "Sodium azodicarboxylate decahydrate",
+      "smiles": "[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O.O.O.O.O",
+      "formula": "C2N2Na2O14",
+      "reason": "Decomposes releasing nitrogen gas for foaming"
+    },
+    {
+      "name": "Sodium azodicarboxylate dodecahydrate",
+      "smiles": "[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O.O.O.O.O.O.O",
+      "formula": "C2N2Na2O16",
+      "reason": "Decomposes releasing nitrogen gas for foaming"
+    },
+    {
+      "name": "Sodium azodicarboxylate tetradeca hydrate",
+      "smiles": "[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O.O.O.O.O.O.O.O.O",
+      "formula": "C2N2Na2O18",
+      "reason": "Decomposes releasing nitrogen gas for foaming"
+    },
+    {
+      "name": "Sodium azodicarboxylate hexadeca hydrate",
+      "smiles": "[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O",
+      "formula": "C2N2Na2O20",
+      "reason": "Decomposes releasing nitrogen gas for foaming"
+    },
+    {
+      "name": "Sodium azodicarboxylate octadeca hydrate",
+      "smiles": "[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O",
+      "formula": "C2N2Na2O22",
+      "reason": "Decomposes releasing nitrogen gas for foaming"
+    },
+    {
+      "name": "Sodium azodicarboxylate icosa hydrate",
+      "smiles": "[Na+].[O-]C(=O)N=N C(=O)[O-].[Na+].O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O.O",
+      "formula": "C2N2Na2O24",
+      "reason": "Decomposes releasing nitrogen gas for foaming"
+    }
+  ]
+}

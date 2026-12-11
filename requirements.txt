@@ -1,0 +1,12 @@
+openai
+python-dotenv
+requests
+rdkit
+pandas>=2.2,<3
+matplotlib
+langchain-openai
+langchain-core
+pydantic
+ipykernel
+jupyterlab
+nbconvert

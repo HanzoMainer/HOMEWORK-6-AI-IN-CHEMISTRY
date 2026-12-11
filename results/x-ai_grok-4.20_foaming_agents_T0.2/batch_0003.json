@@ -1,0 +1,186 @@
+{
+  "batch": 3,
+  "raw": "```json\n{\n  \"molecules\": [\n    {\"name\":\"Azodicarbonamide\",\"smiles\":\"O=C(N=N)C(N)=O\",\"formula\":\"C2H4N4O2\",\"reason\":\"widely used chemical blowing agent in plastics and rubber\"},\n    {\"name\":\"4,4'-Oxybis(benzenesulfonyl hydrazide)\",\"smiles\":\"O=S(NN)(=O)c1ccc(Oc2ccc(S(=O)(=O)NN)cc2)cc1\",\"formula\":\"C12H14N4O5S2\",\"reason\":\"common sulfonyl hydrazide foaming agent for polymers\"},\n    {\"name\":\"Benzenesulfonyl hydrazide\",\"smiles\":\"O=S(NN)(=O)c1ccccc1\",\"formula\":\"C6H8N2O2S\",\"reason\":\"standard organic foaming agent releasing nitrogen\"},\n    {\"name\":\"Toluenesulfonyl hydrazide\",\"smiles\":\"Cc1ccc(S(=O)(=O)NN)cc1\",\"formula\":\"C7H10N2O2S\",\"reason\":\"industrial chemical blowing agent (p-toluenesulfonyl hydrazide)\"},\n    {\"name\":\"4-Methylbenzenesulfonohydrazide\",\"smiles\":\"Cc1ccc(S(=O)(=O)NN)cc1\",\"formula\":\"C7H10N2O2S\",\"reason\":\"foaming agent used in rubber and plastics industry\"},\n    {\"name\":\"Dinitrosopentamethylenetetramine\",\"smiles\":\"O=NN1CN2CN(CN(C2)C1)N=O\",\"formula\":\"C5H10N6O2\",\"reason\":\"classic nitroso foaming agent for elastomers\"},\n    {\"name\":\"1,1'-Azobis(cyclohexanecarbonitrile)\",\"smiles\":\"N#CC1(N=NC2(C#N)CCCCC2)CCCCC1\",\"formula\":\"C14H20N4\",\"reason\":\"azo initiator and chemical blowing agent\"},\n    {\"name\":\"2,2'-Azobis(2-methylpropionitrile)\",\"smiles\":\"CC(C)(C#N)N=NC(C)(C)C#N\",\"formula\":\"C8H12N4\",\"reason\":\"common azo compound used as foaming agent\"},\n    {\"name\":\"2,2'-Azobis(2-methylbutyronitrile)\",\"smiles\":\"CCC(C)(C#N)N=NC(C)(C#N)CC\",\"formula\":\"C10H16N4\",\"reason\":\"industrial azo foaming/initiator compound\"},\n    {\"name\":\"Trichlorofluoromethane\",\"smiles\":\"ClC(Cl)(Cl)F\",\"formula\":\"CCl3F\",\"reason\":\"physical blowing agent (CFC-11) historically used in foams\"},\n    {\"name\":\"1,1-Dichloro-1-fluoroethane\",\"smiles\":\"CC(F)(Cl)Cl\",\"formula\":\"C2H3Cl2F\",\"reason\":\"HCFC physical foaming agent for polyurethane\"},\n    {\"name\":\"1-Chloro-1,1-difluoroethane\",\"smiles\":\"CC(F)(F)Cl\",\"formula\":\"C2H3ClF2\",\"reason\":\"HCFC-142b used as physical blowing agent\"},\n    {\"name\":\"1,1,1,2-Tetrafluoroethane\",\"smiles\":\"CC(F)(F)F\",\"formula\":\"C2H2F4\",\"reason\":\"HFC physical foaming agent (HFC-134a)\"},\n    {\"name\":\"Pentafluoropropane\",\"smiles\":\"FC(F)C(F)(F)C(F)(F)F\",\"formula\":\"C3H2F6\",\"reason\":\"HFC-245fa used in rigid foam insulation\"},\n    {\"name\":\"1,1,1,3,3-Pentafluoropropane\",\"smiles\":\"FC(F)(F)CC(F)(F)F\",\"formula\":\"C3H3F5\",\"reason\":\"industrial physical blowing agent (HFC-245fa)\"},\n    {\"name\":\"1,1,1,3,3,3-Hexafluoropropane\",\"smiles\":\"FC(F)(F)CC(F)(F)F\",\"formula\":\"C3H2F6\",\"reason\":\"HFC-236fa physical foaming agent\"},\n    {\"name\":\"Isopentane\",\"smiles\":\"CCC(C)C\",\"formula\":\"C5H12\",\"reason\":\"hydrocarbon physical blowing agent for polystyrene\"},\n    {\"name\":\"Cyclopentane\",\"smiles\":\"C1CCCC1\",\"formula\":\"C5H10\",\"reason\":\"common hydrocarbon physical foaming agent\"},\n    {\"name\":\"n-Pentane\",\"smiles\":\"CCCCC\",\"formula\":\"C5H12\",\"reason\":\"straight-chain alkane used as physical blowing agent\"},\n    {\"name\":\"2-Methylbutane\",\"smiles\":\"CCC(C)C\",\"formula\":\"C5H12\",\"reason\":\"isopentane used in expandable polystyrene\"},\n    {\"name\":\"Sodium bicarbonate\",\"smiles\":\"[Na+].OC(=O)[O-]\",\"formula\":\"CHNaO3\",\"reason\":\"inorganic chemical blowing agent releasing CO2\"},\n    {\"name\":\"Ammonium bicarbonate\",\"smiles\":\"[NH4+].OC(=O)[O-]\",\"formula\":\"CH5NO3\",\"reason\":\"endothermic chemical foaming agent\"},\n    {\"name\":\"Sodium borohydride\",\"smiles\":\"[BH4-].[Na+]\",\"formula\":\"BH4Na\",\"reason\":\"chemical foaming agent generating hydrogen gas\"},\n    {\"name\":\"4,4'-Oxybis(benzenesulfonyl azide)\",\"smiles\":\"O=S(=O)(N=[N+]=[N-])c1ccc(Oc2ccc(S(=O)(=O)N=[N+]=[N-])cc2)cc1\",\"formula\":\"C12H8N6O5S2\",\"reason\":\"sulfonyl azide chemical blowing agent\"},\n    {\"name\":\"Trihydrazinotriazine\",\"smiles\":\"NNc1nc(NN)nc(NN)n1\",\"formula\":\"C3H9N9\",\"reason\":\"high-nitrogen chemical foaming agent\"},\n    {\"name\":\"5-Phenyltetrazole\",\"smiles\":\"c1ccc(-c2nn[nH]n2)cc1\",\"formula\":\"C7H6N4\",\"reason\":\"tetrazole-based chemical blowing agent releasing N2\"},\n    {\"name\":\"Barium azodicarboxylate\",\"smiles\":\"[O-]C(=O)N=NC(=O)[O-].[Ba+2]\",\"formula\":\"C2BaN2O4\",\"reason\":\"metal azodicarboxylate used as foaming agent\"},\n    {\"name\":\"N,N'-Dimethyl-N,N'-dinitroso-terephthalamide\",\"smiles\":\"O=NN(C)C(=O)c1ccc(C(=O)N(C)N=O)cc1\",\"formula\":\"C10H10N4O4\",\"reason\":\"nitrosoamide chemical blowing agent\"},\n    {\"name\":\"2,2'-Azobis(2,4-dimethylvaleronitrile)\",\"smiles\":\"CC(C)CC(C)(C#N)N=NC(C)(C#N)CC(C)C\",\"formula\":\"C16H28N4\",\"reason\":\"azo compound used as polymerization initiator and foaming agent\"},\n    {\"name\":\"Diisopropyl azodicarboxylate\",\"smiles\":\"CC(C)OC(=O)N=NC(=O)OC(C)C\",\"formula\":\"C8H14N2O4\",\"reason\":\"azo ester used in specialized foaming applications\"}\n  ]\n}\n```",
+  "rows": [
+    {
+      "name": "Azodicarbonamide",
+      "smiles": "O=C(N=N)C(N)=O",
+      "formula": "C2H4N4O2",
+      "reason": "widely used chemical blowing agent in plastics and rubber"
+    },
+    {
+      "name": "4,4'-Oxybis(benzenesulfonyl hydrazide)",
+      "smiles": "O=S(NN)(=O)c1ccc(Oc2ccc(S(=O)(=O)NN)cc2)cc1",
+      "formula": "C12H14N4O5S2",
+      "reason": "common sulfonyl hydrazide foaming agent for polymers"
+    },
+    {
+      "name": "Benzenesulfonyl hydrazide",
+      "smiles": "O=S(NN)(=O)c1ccccc1",
+      "formula": "C6H8N2O2S",
+      "reason": "standard organic foaming agent releasing nitrogen"
+    },
+    {
+      "name": "Toluenesulfonyl hydrazide",
+      "smiles": "Cc1ccc(S(=O)(=O)NN)cc1",
+      "formula": "C7H10N2O2S",
+      "reason": "industrial chemical blowing agent (p-toluenesulfonyl hydrazide)"
+    },
+    {
+      "name": "4-Methylbenzenesulfonohydrazide",
+      "smiles": "Cc1ccc(S(=O)(=O)NN)cc1",
+      "formula": "C7H10N2O2S",
+      "reason": "foaming agent used in rubber and plastics industry"
+    },
+    {
+      "name": "Dinitrosopentamethylenetetramine",
+      "smiles": "O=NN1CN2CN(CN(C2)C1)N=O",
+      "formula": "C5H10N6O2",
+      "reason": "classic nitroso foaming agent for elastomers"
+    },
+    {
+      "name": "1,1'-Azobis(cyclohexanecarbonitrile)",
+      "smiles": "N#CC1(N=NC2(C#N)CCCCC2)CCCCC1",
+      "formula": "C14H20N4",
+      "reason": "azo initiator and chemical blowing agent"
+    },
+    {
+      "name": "2,2'-Azobis(2-methylpropionitrile)",
+      "smiles": "CC(C)(C#N)N=NC(C)(C)C#N",
+      "formula": "C8H12N4",
+      "reason": "common azo compound used as foaming agent"
+    },
+    {
+      "name": "2,2'-Azobis(2-methylbutyronitrile)",
+      "smiles": "CCC(C)(C#N)N=NC(C)(C#N)CC",
+      "formula": "C10H16N4",
+      "reason": "industrial azo foaming/initiator compound"
+    },
+    {
+      "name": "Trichlorofluoromethane",
+      "smiles": "ClC(Cl)(Cl)F",
+      "formula": "CCl3F",
+      "reason": "physical blowing agent (CFC-11) historically used in foams"
+    },
+    {
+      "name": "1,1-Dichloro-1-fluoroethane",
+      "smiles": "CC(F)(Cl)Cl",
+      "formula": "C2H3Cl2F",
+      "reason": "HCFC physical foaming agent for polyurethane"
+    },
+    {
+      "name": "1-Chloro-1,1-difluoroethane",
+      "smiles": "CC(F)(F)Cl",
+      "formula": "C2H3ClF2",
+      "reason": "HCFC-142b used as physical blowing agent"
+    },
+    {
+      "name": "1,1,1,2-Tetrafluoroethane",
+      "smiles": "CC(F)(F)F",
+      "formula": "C2H2F4",
+      "reason": "HFC physical foaming agent (HFC-134a)"
+    },
+    {
+      "name": "Pentafluoropropane",
+      "smiles": "FC(F)C(F)(F)C(F)(F)F",
+      "formula": "C3H2F6",
+      "reason": "HFC-245fa used in rigid foam insulation"
+    },
+    {
+      "name": "1,1,1,3,3-Pentafluoropropane",
+      "smiles": "FC(F)(F)CC(F)(F)F",
+      "formula": "C3H3F5",
+      "reason": "industrial physical blowing agent (HFC-245fa)"
+    },
+    {
+      "name": "1,1,1,3,3,3-Hexafluoropropane",
+      "smiles": "FC(F)(F)CC(F)(F)F",
+      "formula": "C3H2F6",
+      "reason": "HFC-236fa physical foaming agent"
+    },
+    {
+      "name": "Isopentane",
+      "smiles": "CCC(C)C",
+      "formula": "C5H12",
+      "reason": "hydrocarbon physical blowing agent for polystyrene"
+    },
+    {
+      "name": "Cyclopentane",
+      "smiles": "C1CCCC1",
+      "formula": "C5H10",
+      "reason": "common hydrocarbon physical foaming agent"
+    },
+    {
+      "name": "n-Pentane",
+      "smiles": "CCCCC",
+      "formula": "C5H12",
+      "reason": "straight-chain alkane used as physical blowing agent"
+    },
+    {
+      "name": "2-Methylbutane",
+      "smiles": "CCC(C)C",
+      "formula": "C5H12",
+      "reason": "isopentane used in expandable polystyrene"
+    },
+    {
+      "name": "Sodium bicarbonate",
+      "smiles": "[Na+].OC(=O)[O-]",
+      "formula": "CHNaO3",
+      "reason": "inorganic chemical blowing agent releasing CO2"
+    },
+    {
+      "name": "Ammonium bicarbonate",
+      "smiles": "[NH4+].OC(=O)[O-]",
+      "formula": "CH5NO3",
+      "reason": "endothermic chemical foaming agent"
+    },
+    {
+      "name": "Sodium borohydride",
+      "smiles": "[BH4-].[Na+]",
+      "formula": "BH4Na",
+      "reason": "chemical foaming agent generating hydrogen gas"
+    },
+    {
+      "name": "4,4'-Oxybis(benzenesulfonyl azide)",
+      "smiles": "O=S(=O)(N=[N+]=[N-])c1ccc(Oc2ccc(S(=O)(=O)N=[N+]=[N-])cc2)cc1",
+      "formula": "C12H8N6O5S2",
+      "reason": "sulfonyl azide chemical blowing agent"
+    },
+    {
+      "name": "Trihydrazinotriazine",
+      "smiles": "NNc1nc(NN)nc(NN)n1",
+      "formula": "C3H9N9",
+      "reason": "high-nitrogen chemical foaming agent"
+    },
+    {
+      "name": "5-Phenyltetrazole",
+      "smiles": "c1ccc(-c2nn[nH]n2)cc1",
+      "formula": "C7H6N4",
+      "reason": "tetrazole-based chemical blowing agent releasing N2"
+    },
+    {
+      "name": "Barium azodicarboxylate",
+      "smiles": "[O-]C(=O)N=NC(=O)[O-].[Ba+2]",
+      "formula": "C2BaN2O4",
+      "reason": "metal azodicarboxylate used as foaming agent"
+    },
+    {
+      "name": "N,N'-Dimethyl-N,N'-dinitroso-terephthalamide",
+      "smiles": "O=NN(C)C(=O)c1ccc(C(=O)N(C)N=O)cc1",
+      "formula": "C10H10N4O4",
+      "reason": "nitrosoamide chemical blowing agent"
+    },
+    {
+      "name": "2,2'-Azobis(2,4-dimethylvaleronitrile)",
+      "smiles": "CC(C)CC(C)(C#N)N=NC(C)(C#N)CC(C)C",
+      "formula": "C16H28N4",
+      "reason": "azo compound used as polymerization initiator and foaming agent"
+    },
+    {
+      "name": "Diisopropyl azodicarboxylate",
+      "smiles": "CC(C)OC(=O)N=NC(=O)OC(C)C",
+      "formula": "C8H14N2O4",
+      "reason": "azo ester used in specialized foaming applications"
+    }
+  ]
+}

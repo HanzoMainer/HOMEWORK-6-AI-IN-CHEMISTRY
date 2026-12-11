@@ -1,0 +1,186 @@
+{
+  "batch": 0,
+  "raw": "```json\n{\"molecules\":[\n{\"name\":\"Curcumin\",\"smiles\":\"O=C(/C=C/C1=CC(OC)=C(O)C=C1)CC(=O)/C=C/C2=CC(OC)=C(O)C=C2\",\"formula\":\"C21H20O6\",\"reason\":\"Bioactive diarylheptanoid from turmeric\"},\n{\"name\":\"Piperine\",\"smiles\":\"O=C1C=CC=CC1NC(=O)/C=C/C2=CC=C3OCOC3=C2\",\"formula\":\"C17H19NO3\",\"reason\":\"Major alkaloid in black pepper\"},\n{\"name\":\"Capsaicin\",\"smiles\":\"CC(C)CNC(=O)CCCC/C=C/C1=CC(OC)=C(O)C=C1\",\"formula\":\"C18H27NO3\",\"reason\":\"Pungent vanilloid from chili peppers\"},\n{\"name\":\"Allicin\",\"smiles\":\"C=CCS(=O)SCC=C\",\"formula\":\"C6H10OS2\",\"reason\":\"Thiosulfinate from garlic\"},\n{\"name\":\"Gingerol\",\"smiles\":\"CCCCCC(=O)CC(O)CC1=CC(OC)=C(O)C=C1\",\"formula\":\"C17H26O4\",\"reason\":\"Phenolic ketone from ginger\"},\n{\"name\":\"Cinnamaldehyde\",\"smiles\":\"O=C/C=C/C1=CC=CC=C1\",\"formula\":\"C9H8O\",\"reason\":\"Phenylpropanoid from cinnamon\"},\n{\"name\":\"Eugenol\",\"smiles\":\"COc1cc(CC=C)ccc1O\",\"formula\":\"C10H12O2\",\"reason\":\"Phenylpropene from clove\"},\n{\"name\":\"Thymoquinone\",\"smiles\":\"CC1=C(C)C(=O)C=C(C)C1=O\",\"formula\":\"C10H12O2\",\"reason\":\"Monoterpene quinone from black cumin\"},\n{\"name\":\"Rosmarinic acid\",\"smiles\":\"O=C(O)C(Cc1ccc(O)c(O)c1)OC(=O)/C=C/c2ccc(O)c(O)c2\",\"formula\":\"C18H16O8\",\"reason\":\"Polyphenolic acid from rosemary\"},\n{\"name\":\"Carvacrol\",\"smiles\":\"CC1=C(C)C=C(O)C=C1C(C)C\",\"formula\":\"C10H14O\",\"reason\":\"Monoterpenoid phenol from oregano\"},\n{\"name\":\"Thymol\",\"smiles\":\"CC1=CC(=C(C)C)C=C(C)C1O\",\"formula\":\"C10H14O\",\"reason\":\"Monoterpenoid phenol from thyme\"},\n{\"name\":\"Myristicin\",\"smiles\":\"C=CCc1cc2c(OC)c(OC)c(OC)c2cc1\",\"formula\":\"C11H12O3\",\"reason\":\"Phenylpropene from nutmeg\"},\n{\"name\":\"Apigenin\",\"smiles\":\"O=c1cc(-c2ccc(O)cc2)oc2cc(O)cc(O)c12\",\"formula\":\"C15H10O5\",\"reason\":\"Flavone from parsley\"},\n{\"name\":\"Luteolin\",\"smiles\":\"O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12\",\"formula\":\"C15H10O6\",\"reason\":\"Flavone from celery seed\"},\n{\"name\":\"Quercetin\",\"smiles\":\"O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12\",\"formula\":\"C15H10O7\",\"reason\":\"Flavonol from capers\"},\n{\"name\":\"Saffanal\",\"smiles\":\"CC1=C(C=O)C(C)(C)CC=C1\",\"formula\":\"C10H14O\",\"reason\":\"Monoterpene aldehyde from saffron\"},\n{\"name\":\"Crocin\",\"smiles\":\"OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](OC(=O)/C=C/C=C(C)/C=C/C=C(C)/C(=O)O[C@H]3[C@H](O)[C@@H](O)[C@H](CO)O[C@@H]3CO)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O\",\"formula\":\"C44H64O24\",\"reason\":\"Carotenoid glycoside from saffron\"},\n{\"name\":\"Anethole\",\"smiles\":\"COc1ccc(/C=C/C)cc1\",\"formula\":\"C10H12O\",\"reason\":\"Phenylpropene from anise and fennel\"},\n{\"name\":\"Cuminaldehyde\",\"smiles\":\"CC(C)c1ccc(C=O)cc1\",\"formula\":\"C10H12O\",\"reason\":\"Monoterpenoid aldehyde from cumin\"},\n{\"name\":\"6-Gingerol\",\"smiles\":\"CCCC[C@H](O)CC(=O)CCc1ccc(O)c(OC)c1\",\"formula\":\"C17H26O4\",\"reason\":\"Pungent phenolic from ginger\"},\n{\"name\":\"Sinigrin\",\"smiles\":\"S=C=NC[C@H](OS(=O)(=O)O[C@H]1[C@H](O)[C@@H](O)[C@H](O)[C@@H](CO)O1)C#N\",\"formula\":\"C10H16N2O9S2\",\"reason\":\"Glucosinolate from mustard and horseradish\"},\n{\"name\":\"Allyl isothiocyanate\",\"smiles\":\"C=CCN=C=S\",\"formula\":\"C4H5NS\",\"reason\":\"Organosulfur from mustard seed\"},\n{\"name\":\"Menthol\",\"smiles\":\"CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O\",\"formula\":\"C10H20O\",\"reason\":\"Monoterpenoid from peppermint\"},\n{\"name\":\"Carvone\",\"smiles\":\"CC(=C)[C@H]1CC=C(C)C(=O)C1\",\"formula\":\"C10H14O\",\"reason\":\"Monoterpene ketone from caraway\"},\n{\"name\":\"Linalool\",\"smiles\":\"CC(C)=CCC[C@](C)(O)C=C\",\"formula\":\"C10H18O\",\"reason\":\"Monoterpenoid alcohol from coriander\"},\n{\"name\":\"Estragole\",\"smiles\":\"C=CCc1ccc(OC)cc1\",\"formula\":\"C10H12O\",\"reason\":\"Phenylpropene from tarragon and basil\"},\n{\"name\":\"Galangin\",\"smiles\":\"O=c1c(O)c(-c2ccccc2)oc2cc(O)cc(O)c12\",\"formula\":\"C15H10O5\",\"reason\":\"Flavonol from galangal\"},\n{\"name\":\"Pistacide A\",\"smiles\":\"CC1=C(C)C(=O)C2=C(C1=O)C=CC=C2O\",\"formula\":\"C12H10O4\",\"reason\":\"Naphthoquinone from mastic\"},\n{\"name\":\"Zingiberene\",\"smiles\":\"CC1=CCC[C@](C)(C=C[C@H](C)C(C)=C)C1\",\"formula\":\"C15H24\",\"reason\":\"Sesquiterpene from ginger\"},\n{\"name\":\"β-Caryophyllene\",\"smiles\":\"CC1=CCC[C@@]2(C)[C@H](CC[C@@]23CC3)C(C)=C\",\"formula\":\"C15H24\",\"reason\":\"Sesquiterpene from black pepper and clove\"}\n]}\n```",
+  "rows": [
+    {
+      "name": "Curcumin",
+      "smiles": "O=C(/C=C/C1=CC(OC)=C(O)C=C1)CC(=O)/C=C/C2=CC(OC)=C(O)C=C2",
+      "formula": "C21H20O6",
+      "reason": "Bioactive diarylheptanoid from turmeric"
+    },
+    {
+      "name": "Piperine",
+      "smiles": "O=C1C=CC=CC1NC(=O)/C=C/C2=CC=C3OCOC3=C2",
+      "formula": "C17H19NO3",
+      "reason": "Major alkaloid in black pepper"
+    },
+    {
+      "name": "Capsaicin",
+      "smiles": "CC(C)CNC(=O)CCCC/C=C/C1=CC(OC)=C(O)C=C1",
+      "formula": "C18H27NO3",
+      "reason": "Pungent vanilloid from chili peppers"
+    },
+    {
+      "name": "Allicin",
+      "smiles": "C=CCS(=O)SCC=C",
+      "formula": "C6H10OS2",
+      "reason": "Thiosulfinate from garlic"
+    },
+    {
+      "name": "Gingerol",
+      "smiles": "CCCCCC(=O)CC(O)CC1=CC(OC)=C(O)C=C1",
+      "formula": "C17H26O4",
+      "reason": "Phenolic ketone from ginger"
+    },
+    {
+      "name": "Cinnamaldehyde",
+      "smiles": "O=C/C=C/C1=CC=CC=C1",
+      "formula": "C9H8O",
+      "reason": "Phenylpropanoid from cinnamon"
+    },
+    {
+      "name": "Eugenol",
+      "smiles": "COc1cc(CC=C)ccc1O",
+      "formula": "C10H12O2",
+      "reason": "Phenylpropene from clove"
+    },
+    {
+      "name": "Thymoquinone",
+      "smiles": "CC1=C(C)C(=O)C=C(C)C1=O",
+      "formula": "C10H12O2",
+      "reason": "Monoterpene quinone from black cumin"
+    },
+    {
+      "name": "Rosmarinic acid",
+      "smiles": "O=C(O)C(Cc1ccc(O)c(O)c1)OC(=O)/C=C/c2ccc(O)c(O)c2",
+      "formula": "C18H16O8",
+      "reason": "Polyphenolic acid from rosemary"
+    },
+    {
+      "name": "Carvacrol",
+      "smiles": "CC1=C(C)C=C(O)C=C1C(C)C",
+      "formula": "C10H14O",
+      "reason": "Monoterpenoid phenol from oregano"
+    },
+    {
+      "name": "Thymol",
+      "smiles": "CC1=CC(=C(C)C)C=C(C)C1O",
+      "formula": "C10H14O",
+      "reason": "Monoterpenoid phenol from thyme"
+    },
+    {
+      "name": "Myristicin",
+      "smiles": "C=CCc1cc2c(OC)c(OC)c(OC)c2cc1",
+      "formula": "C11H12O3",
+      "reason": "Phenylpropene from nutmeg"
+    },
+    {
+      "name": "Apigenin",
+      "smiles": "O=c1cc(-c2ccc(O)cc2)oc2cc(O)cc(O)c12",
+      "formula": "C15H10O5",
+      "reason": "Flavone from parsley"
+    },
+    {
+      "name": "Luteolin",
+      "smiles": "O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+      "formula": "C15H10O6",
+      "reason": "Flavone from celery seed"
+    },
+    {
+      "name": "Quercetin",
+      "smiles": "O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12",
+      "formula": "C15H10O7",
+      "reason": "Flavonol from capers"
+    },
+    {
+      "name": "Saffanal",
+      "smiles": "CC1=C(C=O)C(C)(C)CC=C1",
+      "formula": "C10H14O",
+      "reason": "Monoterpene aldehyde from saffron"
+    },
+    {
+      "name": "Crocin",
+      "smiles": "OC[C@H]1O[C@@H](O[C@H]2[C@H](O)[C@@H](O)[C@H](OC(=O)/C=C/C=C(C)/C=C/C=C(C)/C(=O)O[C@H]3[C@H](O)[C@@H](O)[C@H](CO)O[C@@H]3CO)O[C@@H]2CO)[C@H](O)[C@@H](O)[C@@H]1O",
+      "formula": "C44H64O24",
+      "reason": "Carotenoid glycoside from saffron"
+    },
+    {
+      "name": "Anethole",
+      "smiles": "COc1ccc(/C=C/C)cc1",
+      "formula": "C10H12O",
+      "reason": "Phenylpropene from anise and fennel"
+    },
+    {
+      "name": "Cuminaldehyde",
+      "smiles": "CC(C)c1ccc(C=O)cc1",
+      "formula": "C10H12O",
+      "reason": "Monoterpenoid aldehyde from cumin"
+    },
+    {
+      "name": "6-Gingerol",
+      "smiles": "CCCC[C@H](O)CC(=O)CCc1ccc(O)c(OC)c1",
+      "formula": "C17H26O4",
+      "reason": "Pungent phenolic from ginger"
+    },
+    {
+      "name": "Sinigrin",
+      "smiles": "S=C=NC[C@H](OS(=O)(=O)O[C@H]1[C@H](O)[C@@H](O)[C@H](O)[C@@H](CO)O1)C#N",
+      "formula": "C10H16N2O9S2",
+      "reason": "Glucosinolate from mustard and horseradish"
+    },
+    {
+      "name": "Allyl isothiocyanate",
+      "smiles": "C=CCN=C=S",
+      "formula": "C4H5NS",
+      "reason": "Organosulfur from mustard seed"
+    },
+    {
+      "name": "Menthol",
+      "smiles": "CC(C)[C@@H]1CC[C@@H](C)C[C@H]1O",
+      "formula": "C10H20O",
+      "reason": "Monoterpenoid from peppermint"
+    },
+    {
+      "name": "Carvone",
+      "smiles": "CC(=C)[C@H]1CC=C(C)C(=O)C1",
+      "formula": "C10H14O",
+      "reason": "Monoterpene ketone from caraway"
+    },
+    {
+      "name": "Linalool",
+      "smiles": "CC(C)=CCC[C@](C)(O)C=C",
+      "formula": "C10H18O",
+      "reason": "Monoterpenoid alcohol from coriander"
+    },
+    {
+      "name": "Estragole",
+      "smiles": "C=CCc1ccc(OC)cc1",
+      "formula": "C10H12O",
+      "reason": "Phenylpropene from tarragon and basil"
+    },
+    {
+      "name": "Galangin",
+      "smiles": "O=c1c(O)c(-c2ccccc2)oc2cc(O)cc(O)c12",
+      "formula": "C15H10O5",
+      "reason": "Flavonol from galangal"
+    },
+    {
+      "name": "Pistacide A",
+      "smiles": "CC1=C(C)C(=O)C2=C(C1=O)C=CC=C2O",
+      "formula": "C12H10O4",
+      "reason": "Naphthoquinone from mastic"
+    },
+    {
+      "name": "Zingiberene",
+      "smiles": "CC1=CCC[C@](C)(C=C[C@H](C)C(C)=C)C1",
+      "formula": "C15H24",
+      "reason": "Sesquiterpene from ginger"
+    },
+    {
+      "name": "β-Caryophyllene",
+      "smiles": "CC1=CCC[C@@]2(C)[C@H](CC[C@@]23CC3)C(C)=C",
+      "formula": "C15H24",
+      "reason": "Sesquiterpene from black pepper and clove"
+    }
+  ]
+}
